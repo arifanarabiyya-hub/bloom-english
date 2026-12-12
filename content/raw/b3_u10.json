@@ -1,0 +1,726 @@
+{
+  "id": "b3-u10",
+  "book": "b3",
+  "unit": 10,
+  "title": "In the park!",
+  "titleTr": "Parkta!",
+  "topic": "In the park; Verbs",
+  "topicTr": "Parkta; Fiiller",
+  "pages": [
+    74,
+    79
+  ],
+  "pdfPages": [
+    75,
+    80
+  ],
+  "objectives": [
+    {
+      "en": "I can name things in a park.",
+      "tr": "Parktaki şeylerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can say rules with must and mustn't.",
+      "tr": "must ve mustn't ile kuralları söyleyebilirim."
+    },
+    {
+      "en": "I can understand signs in the park and the library.",
+      "tr": "Parktaki ve kütüphanedeki işaretleri anlayabilirim."
+    },
+    {
+      "en": "I can read and say long a words with ai, ay and a_e.",
+      "tr": "ai, ay ve a_e ile yazılan uzun 'a' sesli kelimeleri okuyup söyleyebilirim."
+    },
+    {
+      "en": "I can join ideas with and and or.",
+      "tr": "Fikirleri and ve or ile birleştirebilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "path",
+      "tr": "yürüyüş yolu",
+      "emoji": "🛤️",
+      "ex": "You must walk on the path.",
+      "exTr": "Patikada yürümelisin.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "grass",
+      "tr": "çimen",
+      "emoji": "🌱",
+      "ex": "The grass is green.",
+      "exTr": "Çimen yeşil.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "flowers",
+      "tr": "çiçekler",
+      "emoji": "💐",
+      "ex": "Look at the pretty flowers!",
+      "exTr": "Şu güzel çiçeklere bak!",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "bin",
+      "tr": "çöp kutusu",
+      "emoji": "🗑️",
+      "ex": "The bin is next to the bench.",
+      "exTr": "Çöp kutusu bankın yanında.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "trees",
+      "tr": "ağaçlar",
+      "emoji": "🌳",
+      "ex": "There are lots of trees in the park.",
+      "exTr": "Parkta çok ağaç var.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "playground",
+      "tr": "oyun alanı",
+      "emoji": "🛝",
+      "ex": "We play in the playground.",
+      "exTr": "Oyun alanında oynarız.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "fountain",
+      "tr": "fıskiye",
+      "emoji": "⛲",
+      "ex": "There's a big fountain in the park.",
+      "exTr": "Parkta büyük bir fıskiye var.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "litter",
+      "tr": "çöp",
+      "emoji": "🚮",
+      "ex": "Put your litter in the bin.",
+      "exTr": "Çöpünü çöp kutusuna at.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "turn off your mobile phone",
+      "tr": "cep telefonunu kapat",
+      "emoji": "📵",
+      "ex": "You must turn off your mobile phone.",
+      "exTr": "Cep telefonunu kapatmalısın.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "be quiet",
+      "tr": "sessiz ol",
+      "emoji": "🤫",
+      "ex": "You must be quiet in the library.",
+      "exTr": "Kütüphanede sessiz olmalısın.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "walk your dog",
+      "tr": "köpeğini gezdir",
+      "emoji": "🐕",
+      "ex": "You mustn't walk your dog here.",
+      "exTr": "Köpeğini burada gezdirmemelisin.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "wash your hands",
+      "tr": "ellerini yıka",
+      "emoji": "🧼",
+      "ex": "You must wash your hands.",
+      "exTr": "Ellerini yıkamalısın.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "take photos",
+      "tr": "fotoğraf çek",
+      "emoji": "📷",
+      "ex": "You mustn't take photos here.",
+      "exTr": "Burada fotoğraf çekmemelisin.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "shout",
+      "tr": "bağırmak",
+      "emoji": "📢",
+      "ex": "Don't shout in the classroom.",
+      "exTr": "Sınıfta bağırma.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "chase",
+      "tr": "kovalamak",
+      "emoji": "🏃",
+      "ex": "The dog likes to chase the cat.",
+      "exTr": "Köpek kediyi kovalamayı sever.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "catch",
+      "tr": "yakalamak",
+      "emoji": "⚾",
+      "ex": "Catch the ball, Sam!",
+      "exTr": "Topu yakala, Sam!",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "meet",
+      "tr": "karşılaşmak, buluşmak",
+      "emoji": "🤝",
+      "ex": "I meet my friends in the park.",
+      "exTr": "Arkadaşlarımla parkta buluşurum.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "cross",
+      "tr": "karşıya geçmek",
+      "emoji": "🚸",
+      "ex": "We cross the road with Mum.",
+      "exTr": "Annemle karşıdan karşıya geçeriz.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "laugh",
+      "tr": "gülmek",
+      "emoji": "😂",
+      "ex": "My friends laugh at my funny jokes.",
+      "exTr": "Arkadaşlarım komik şakalarıma güler.",
+      "lesson": 5,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "You mustn't pick the flowers.",
+      "tr": "Çiçekleri koparmamalısın."
+    },
+    {
+      "en": "You mustn't walk on the grass.",
+      "tr": "Çimenlere basmamalısın."
+    },
+    {
+      "en": "You must walk on the path.",
+      "tr": "Patikada yürümelisin."
+    },
+    {
+      "en": "You must put litter in the bin.",
+      "tr": "Çöpleri çöp kutusuna atmalısın."
+    },
+    {
+      "en": "We must do our homework.",
+      "tr": "Ödevimizi yapmalıyız."
+    },
+    {
+      "en": "They mustn't talk in class.",
+      "tr": "Derste konuşmamalılar."
+    },
+    {
+      "en": "You must turn off your mobile phone.",
+      "tr": "Cep telefonunu kapatmalısın."
+    },
+    {
+      "en": "You mustn't eat in the library.",
+      "tr": "Kütüphanede yemek yememelisin."
+    },
+    {
+      "en": "Let's go to the playground.",
+      "tr": "Hadi oyun alanına gidelim."
+    },
+    {
+      "en": "You must look in front of you!",
+      "tr": "Önüne bakmalısın!"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b3-u10-g1",
+      "title": "must / mustn't for rules",
+      "explainTr": "Bir kural ya da zorunluluk için 'must' deriz: You must walk on the path. Yasak olan şeyler için 'mustn't' deriz: You mustn't walk on the grass. 'must' herkes için aynı kalır, -s almaz.",
+      "explainAr": "للقاعدة أو الواجب نقول must، وللممنوع نقول mustn't. وتبقى must كما هي مع جميع الضمائر.",
+      "rule": "must + verb · mustn't = must not · Sometimes 'you' means everyone.",
+      "examples": [
+        {
+          "en": "We must do our homework.",
+          "tr": "Ödevimizi yapmalıyız.",
+          "hl": [
+            [
+              "We",
+              "pron"
+            ],
+            [
+              "must",
+              "key"
+            ],
+            [
+              "do",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "They mustn't talk in class.",
+          "tr": "Derste konuşmamalılar.",
+          "hl": [
+            [
+              "They",
+              "pron"
+            ],
+            [
+              "mustn't",
+              "neg"
+            ],
+            [
+              "talk",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "You must turn off your mobile phone.",
+          "tr": "Cep telefonunu kapatmalısın.",
+          "hl": [
+            [
+              "You",
+              "pron"
+            ],
+            [
+              "must",
+              "key"
+            ],
+            [
+              "turn off",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "You mustn't walk on the grass.",
+          "tr": "Çimenlere basmamalısın.",
+          "hl": [
+            [
+              "You",
+              "pron"
+            ],
+            [
+              "mustn't",
+              "neg"
+            ],
+            [
+              "walk",
+              "verb"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "You ___ put litter in the bin.",
+          "options": [
+            "must",
+            "mustn't"
+          ],
+          "answer": "must",
+          "tr": "Çöpleri çöp kutusuna atmalısın."
+        },
+        {
+          "type": "choose",
+          "q": "You ___ pick the flowers in the park.",
+          "options": [
+            "must",
+            "mustn't"
+          ],
+          "answer": "mustn't",
+          "tr": "Parktaki çiçekleri koparmamalısın."
+        },
+        {
+          "type": "choose",
+          "q": "You ___ wash your hands before lunch.",
+          "options": [
+            "must",
+            "mustn't"
+          ],
+          "answer": "must",
+          "tr": "Öğle yemeğinden önce ellerini yıkamalısın."
+        },
+        {
+          "type": "choose",
+          "q": "You ___ shout in the library.",
+          "options": [
+            "must",
+            "mustn't"
+          ],
+          "answer": "mustn't",
+          "tr": "Kütüphanede bağırmamalısın."
+        },
+        {
+          "type": "choose",
+          "q": "We ___ be quiet in the library.",
+          "options": [
+            "must",
+            "mustn't"
+          ],
+          "answer": "must",
+          "tr": "Kütüphanede sessiz olmalıyız."
+        },
+        {
+          "type": "choose",
+          "q": "She must ___ her homework.",
+          "options": [
+            "do",
+            "does",
+            "doing"
+          ],
+          "answer": "do",
+          "tr": "Ödevini yapmalı."
+        },
+        {
+          "type": "choose",
+          "q": "mustn't = must ___",
+          "options": [
+            "not",
+            "no",
+            "now"
+          ],
+          "answer": "not"
+        },
+        {
+          "type": "order",
+          "words": [
+            "You",
+            "must",
+            "walk",
+            "on",
+            "the",
+            "path",
+            "."
+          ],
+          "answer": "You must walk on the path.",
+          "tr": "Patikada yürümelisin."
+        },
+        {
+          "type": "order",
+          "words": [
+            "You",
+            "mustn't",
+            "play",
+            "in",
+            "the",
+            "fountain",
+            "."
+          ],
+          "answer": "You mustn't play in the fountain.",
+          "tr": "Fıskiyede oynamamalısın."
+        },
+        {
+          "type": "tf",
+          "q": "This sign means: You must turn off your mobile phone.",
+          "emoji": "📵",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "This sign means: You must shout.",
+          "emoji": "🔇",
+          "answer": false
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "long-vowel",
+    "title": "Long vowel sound a: ai, ay, a_e",
+    "titleTr": "Uzun 'a' sesi: ai, ay, a_e",
+    "focus": [
+      {
+        "g": "ai",
+        "name": "a-i",
+        "sound": "/eɪ/",
+        "words": [
+          "rain",
+          "train",
+          "paint",
+          "tail"
+        ],
+        "tip": "ai harfleri birlikte 'ey' gibi okunur: rain = 'reyn'."
+      },
+      {
+        "g": "ay",
+        "name": "a-y",
+        "sound": "/eɪ/",
+        "words": [
+          "Monday",
+          "tray",
+          "play",
+          "day"
+        ],
+        "tip": "Kelimenin sonundaki ay de 'ey' diye okunur: day = 'dey'."
+      },
+      {
+        "g": "a_e",
+        "name": "a-magic e",
+        "sound": "/eɪ/",
+        "words": [
+          "case",
+          "race",
+          "cake",
+          "name"
+        ],
+        "tip": "Sondaki e okunmaz ama a'yı 'ey' yapar: case = 'keys'."
+      }
+    ],
+    "chant": [
+      "On a rainy day, I stay and play.",
+      "I paint a train and a cake on a tray.",
+      "Run, run, run! We win the race today!"
+    ],
+    "minimalPairs": [
+      [
+        "man",
+        "main"
+      ],
+      [
+        "pan",
+        "pain"
+      ],
+      [
+        "cap",
+        "cape"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "A day in the park",
+    "lines": [
+      {
+        "who": "Lily",
+        "en": "Look at this park! There's a big fountain and a playground.",
+        "tr": "Şu parka bak! Büyük bir fıskiye ve bir oyun alanı var."
+      },
+      {
+        "who": "Mia",
+        "en": "Oh, pretty flowers! Can I pick them?",
+        "tr": "Ah, güzel çiçekler! Onları koparabilir miyim?"
+      },
+      {
+        "who": "Lily",
+        "en": "No, Mia. You mustn't pick the flowers.",
+        "tr": "Hayır, Mia. Çiçekleri koparmamalısın."
+      },
+      {
+        "who": "Sam",
+        "en": "Let's play football on the grass!",
+        "tr": "Hadi çimenlerde futbol oynayalım!"
+      },
+      {
+        "who": "Mr Brown",
+        "en": "Sorry, children. You mustn't walk on the grass here. You must walk on the path.",
+        "tr": "Üzgünüm çocuklar. Burada çimenlere basmamalısınız. Patikada yürümelisiniz."
+      },
+      {
+        "who": "Sam",
+        "en": "OK, Mr Brown. Can we play in the playground?",
+        "tr": "Tamam, Bay Brown. Oyun alanında oynayabilir miyiz?"
+      },
+      {
+        "who": "Mr Brown",
+        "en": "Yes, you can. But you must put your litter in the bin.",
+        "tr": "Evet, oynayabilirsiniz. Ama çöplerinizi çöp kutusuna atmalısınız."
+      },
+      {
+        "who": "Mia",
+        "en": "I've got some litter. Where's the bin?",
+        "tr": "Bende biraz çöp var. Çöp kutusu nerede?"
+      },
+      {
+        "who": "Lily",
+        "en": "It's next to the fountain. Come on, Mia!",
+        "tr": "Fıskiyenin yanında. Hadi, Mia!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What does Mia want to pick?",
+        "options": [
+          "the flowers",
+          "the grass",
+          "the trees"
+        ],
+        "answer": "the flowers"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'You must walk on the path.'?",
+        "options": [
+          "Mr Brown",
+          "Lily",
+          "Sam"
+        ],
+        "answer": "Mr Brown"
+      },
+      {
+        "type": "mcq",
+        "q": "Where can the children play?",
+        "options": [
+          "in the playground",
+          "on the grass",
+          "in the fountain"
+        ],
+        "answer": "in the playground"
+      },
+      {
+        "type": "mcq",
+        "q": "Where is the bin?",
+        "options": [
+          "next to the fountain",
+          "in the playground",
+          "on the path"
+        ],
+        "answer": "next to the fountain"
+      }
+    ]
+  },
+  "reading": {
+    "title": "The little dog in the park",
+    "kind": "story",
+    "text": [
+      {
+        "en": "One day, Sam and his dog Rex go to the park.",
+        "tr": "Bir gün Sam ve köpeği Rex parka gider."
+      },
+      {
+        "en": "There is a sign next to the path.",
+        "tr": "Patikanın yanında bir işaret var."
+      },
+      {
+        "en": "It says: 'You must walk your dog on the path.'",
+        "tr": "Şöyle yazıyor: 'Köpeğinizi patikada gezdirmelisiniz.'"
+      },
+      {
+        "en": "Sam and Rex walk on the path and they meet Lily.",
+        "tr": "Sam ve Rex patikada yürür ve Lily ile karşılaşırlar."
+      },
+      {
+        "en": "Lily has got a ball. 'Catch the ball, Rex!' she shouts.",
+        "tr": "Lily'nin bir topu var. 'Topu yakala, Rex!' diye bağırır."
+      },
+      {
+        "en": "But Rex doesn't catch the ball. He sees a cat!",
+        "tr": "Ama Rex topu yakalamaz. Bir kedi görür!"
+      },
+      {
+        "en": "Rex chases the cat. They run across the grass and past the flowers.",
+        "tr": "Rex kediyi kovalar. Çimenlerin üzerinden ve çiçeklerin yanından koşarlar."
+      },
+      {
+        "en": "The cat crosses the path and climbs a tree.",
+        "tr": "Kedi patikadan karşıya geçer ve bir ağaca tırmanır."
+      },
+      {
+        "en": "Rex jumps into the fountain! Splash!",
+        "tr": "Rex fıskiyeye atlar! Şap!"
+      },
+      {
+        "en": "Sam and Lily laugh. 'Rex, you mustn't swim in the fountain!'",
+        "tr": "Sam ve Lily güler. 'Rex, fıskiyede yüzmemelisin!'"
+      },
+      {
+        "en": "Rex is wet, but he is very happy.",
+        "tr": "Rex ıslak ama çok mutlu."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Who is Rex?",
+        "options": [
+          "Sam's dog",
+          "Lily's cat",
+          "Sam's friend"
+        ],
+        "answer": "Sam's dog"
+      },
+      {
+        "type": "tf",
+        "q": "Rex catches the ball.",
+        "answer": false
+      },
+      {
+        "type": "tf",
+        "q": "Rex chases a cat.",
+        "answer": true
+      },
+      {
+        "type": "complete",
+        "q": "The cat climbs a ___.",
+        "options": [
+          "tree",
+          "fountain",
+          "bin"
+        ],
+        "answer": "tree"
+      },
+      {
+        "type": "order",
+        "items": [
+          "Sam and Rex meet Lily.",
+          "Rex chases the cat.",
+          "Rex jumps into the fountain."
+        ]
+      },
+      {
+        "type": "mcq",
+        "q": "How does Rex feel at the end?",
+        "options": [
+          "happy",
+          "sad",
+          "angry"
+        ],
+        "answer": "happy"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Use 'and' in a positive sentence.",
+      "promptTr": "Olumlu bir cümlede 'and' kullan.",
+      "frame": "I like ___ and ___.",
+      "model": "I like apples and bananas."
+    },
+    {
+      "prompt": "Use 'or' in a negative sentence.",
+      "promptTr": "Olumsuz bir cümlede 'or' kullan.",
+      "frame": "I don't like ___ or ___.",
+      "model": "I don't like onions or peppers."
+    },
+    {
+      "prompt": "Write four rules for your school.",
+      "promptTr": "Okulun için dört kural yaz.",
+      "frame": "You must ___. You must ___ and ___. You mustn't ___ or ___.",
+      "model": "You must be quiet in the library. You must listen and help your teacher. You mustn't shout or run in the classroom."
+    }
+  ],
+  "extras": [],
+  "notes": "Pages 74-79 (PDF 75-80). Lesson 1 words; Lesson 3 speaking box gives rule phrases (turn off your mobile phone, put litter in the bin, walk on the grass, be quiet, walk your dog, wash your hands, take photos, eat here) – five included as phrase words; Lesson 5 verbs from the story 'The Gingerbread Man' (shout, chase, catch, meet, cross, laugh). Writing focus p.79: and / or. Reading is an original story."
+}

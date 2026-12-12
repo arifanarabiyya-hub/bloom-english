@@ -1,0 +1,713 @@
+{
+  "id": "b2-u06",
+  "book": "b2",
+  "unit": 6,
+  "title": "Let's play after school!",
+  "titleTr": "Okuldan sonra oynayalım!",
+  "topic": "After-school activities",
+  "topicTr": "Okul sonrası etkinlikler",
+  "pages": [
+    48,
+    55
+  ],
+  "pdfPages": [
+    49,
+    56
+  ],
+  "objectives": [
+    {
+      "en": "I can name after-school activities.",
+      "tr": "Okul sonrası etkinliklerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can say what I do every day: I visit my grandma every Tuesday.",
+      "tr": "Her gün ne yaptığımı söyleyebilirim: Her salı büyükannemi ziyaret ederim."
+    },
+    {
+      "en": "I can say what I don't do: I don't watch TV.",
+      "tr": "Yapmadığım şeyleri söyleyebilirim: Televizyon izlemem."
+    },
+    {
+      "en": "I can read and say fl, pl, and bl.",
+      "tr": "fl, pl ve bl seslerini okuyup söyleyebilirim."
+    },
+    {
+      "en": "I can find the verbs (doing words) in a sentence.",
+      "tr": "Cümledeki fiilleri (eylem kelimelerini) bulabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "help my mom",
+      "tr": "anneme yardım etmek",
+      "emoji": "🧹",
+      "ex": "I help my mom every Thursday.",
+      "exTr": "Her perşembe anneme yardım ederim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "do my homework",
+      "tr": "ödevimi yapmak",
+      "emoji": "📝",
+      "ex": "I do my homework after school.",
+      "exTr": "Okuldan sonra ödevimi yaparım.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "visit my grandma",
+      "tr": "büyükannemi ziyaret etmek",
+      "emoji": "👵",
+      "ex": "I visit my grandma every Tuesday.",
+      "exTr": "Her salı büyükannemi ziyaret ederim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "go swimming",
+      "tr": "yüzmeye gitmek",
+      "emoji": "🏊",
+      "ex": "I go swimming every Monday.",
+      "exTr": "Her pazartesi yüzmeye giderim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "have a music lesson",
+      "tr": "müzik dersi almak",
+      "emoji": "🎻",
+      "ex": "I don't have a music lesson.",
+      "exTr": "Müzik dersi almıyorum.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "watch TV",
+      "tr": "televizyon izlemek",
+      "emoji": "📺",
+      "ex": "I don't watch TV on Monday.",
+      "exTr": "Pazartesi televizyon izlemem.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "listen to music",
+      "tr": "müzik dinlemek",
+      "emoji": "🎧",
+      "ex": "I listen to music after school.",
+      "exTr": "Okuldan sonra müzik dinlerim.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "play with friends",
+      "tr": "arkadaşlarla oynamak",
+      "emoji": "🤹",
+      "ex": "I play with friends in the park.",
+      "exTr": "Parkta arkadaşlarımla oynarım.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "read a book",
+      "tr": "kitap okumak",
+      "emoji": "📖",
+      "ex": "I read a book every day.",
+      "exTr": "Her gün kitap okurum.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "write an email",
+      "tr": "e-posta yazmak",
+      "emoji": "📧",
+      "ex": "I write an email to my cousin.",
+      "exTr": "Kuzenime bir e-posta yazarım.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "go to the park",
+      "tr": "parka gitmek",
+      "emoji": "🌳",
+      "ex": "I go to the park on Saturday.",
+      "exTr": "Cumartesi parka giderim.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "draw",
+      "tr": "çizmek",
+      "emoji": "✏️",
+      "ex": "I draw pictures after school.",
+      "exTr": "Okuldan sonra resim çizerim.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "paint",
+      "tr": "boyamak",
+      "emoji": "🎨",
+      "ex": "I paint in the art room.",
+      "exTr": "Resim odasında boyama yaparım.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "write stories",
+      "tr": "hikâye yazmak",
+      "emoji": "✍️",
+      "ex": "I write stories on Sunday.",
+      "exTr": "Pazar günü hikâye yazarım.",
+      "lesson": 5,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I visit my grandma every Tuesday.",
+      "tr": "Her salı büyükannemi ziyaret ederim."
+    },
+    {
+      "en": "I don't have a music lesson.",
+      "tr": "Müzik dersi almıyorum."
+    },
+    {
+      "en": "I go swimming every Thursday.",
+      "tr": "Her perşembe yüzmeye giderim."
+    },
+    {
+      "en": "I don't watch TV.",
+      "tr": "Televizyon izlemem."
+    },
+    {
+      "en": "Can you play after school on Monday?",
+      "tr": "Pazartesi okuldan sonra oynayabilir misin?"
+    },
+    {
+      "en": "Sorry, no. I have a music lesson every Monday.",
+      "tr": "Üzgünüm, hayır. Her pazartesi müzik dersim var."
+    },
+    {
+      "en": "I read a book. I don't ride a bike.",
+      "tr": "Kitap okurum. Bisiklete binmem."
+    },
+    {
+      "en": "After school, I do my homework.",
+      "tr": "Okuldan sonra ödevimi yaparım."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b2-u06-g1",
+      "title": "I visit ... / I don't have ...",
+      "explainTr": "Düzenli olarak (her gün, her pazartesi) yaptığımız şeyleri anlatmak için 'I' + fiil deriz: I visit, I go. Yapmadığımız şeyler için 'I don't' + fiil deriz.",
+      "explainAr": "نتكلم عن عاداتنا بـ I + الفعل مثل I visit, I go. وما لا نفعله بـ I don't + الفعل.",
+      "rule": "I + verb · I don't + verb · every + day",
+      "examples": [
+        {
+          "en": "I visit my grandma every Tuesday.",
+          "tr": "Her salı büyükannemi ziyaret ederim.",
+          "hl": [
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "visit",
+              "verb"
+            ],
+            [
+              "every Tuesday",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "I don't have a music lesson.",
+          "tr": "Müzik dersi almıyorum.",
+          "hl": [
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "don't",
+              "neg"
+            ],
+            [
+              "have",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "I go swimming every Thursday.",
+          "tr": "Her perşembe yüzmeye giderim.",
+          "hl": [
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "go",
+              "verb"
+            ],
+            [
+              "every Thursday",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "I don't watch TV.",
+          "tr": "Televizyon izlemem.",
+          "hl": [
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "don't",
+              "neg"
+            ],
+            [
+              "watch",
+              "verb"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "I ___ my homework after school.",
+          "options": [
+            "do",
+            "go",
+            "watch"
+          ],
+          "answer": "do",
+          "tr": "Okuldan sonra ödevimi yaparım."
+        },
+        {
+          "type": "choose",
+          "q": "I ___ swimming every Monday.",
+          "options": [
+            "go",
+            "do",
+            "help"
+          ],
+          "answer": "go",
+          "tr": "Her pazartesi yüzmeye giderim."
+        },
+        {
+          "type": "choose",
+          "q": "I ___ TV on Sunday.",
+          "options": [
+            "watch",
+            "visit",
+            "read"
+          ],
+          "answer": "watch",
+          "tr": "Pazar günü televizyon izlerim."
+        },
+        {
+          "type": "choose",
+          "q": "I ___ my grandma every Friday.",
+          "options": [
+            "visit",
+            "listen",
+            "write"
+          ],
+          "answer": "visit",
+          "tr": "Her cuma büyükannemi ziyaret ederim."
+        },
+        {
+          "type": "choose",
+          "q": "I ___ to music.",
+          "options": [
+            "listen",
+            "watch",
+            "read"
+          ],
+          "answer": "listen",
+          "tr": "Müzik dinlerim."
+        },
+        {
+          "type": "choose",
+          "q": "I ___ watch TV. 👎",
+          "options": [
+            "don't",
+            "doesn't",
+            "can"
+          ],
+          "answer": "don't",
+          "tr": "Televizyon izlemem."
+        },
+        {
+          "type": "choose",
+          "q": "I have a music lesson ___ Monday.",
+          "options": [
+            "every",
+            "on the",
+            "in"
+          ],
+          "answer": "every",
+          "tr": "Her pazartesi müzik dersim var."
+        },
+        {
+          "type": "order",
+          "words": [
+            "I",
+            "help",
+            "my",
+            "mom",
+            "every",
+            "day",
+            "."
+          ],
+          "answer": "I help my mom every day.",
+          "tr": "Her gün anneme yardım ederim."
+        },
+        {
+          "type": "order",
+          "words": [
+            "I",
+            "don't",
+            "write",
+            "an",
+            "email",
+            "."
+          ],
+          "answer": "I don't write an email.",
+          "tr": "E-posta yazmam."
+        },
+        {
+          "type": "order",
+          "words": [
+            "I",
+            "read",
+            "a",
+            "book",
+            "every",
+            "Wednesday",
+            "."
+          ],
+          "answer": "I read a book every Wednesday.",
+          "tr": "Her çarşamba kitap okurum."
+        },
+        {
+          "type": "tf",
+          "q": "I go swimming.",
+          "emoji": "🏊",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "I watch TV.",
+          "emoji": "📖",
+          "answer": false
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "blend",
+    "title": "Consonant blends: fl, pl, bl",
+    "titleTr": "Ünsüz birleşimleri: fl, pl, bl",
+    "focus": [
+      {
+        "g": "fl",
+        "name": "f-l",
+        "sound": "/fl/",
+        "words": [
+          "flower",
+          "flag",
+          "fly",
+          "floor"
+        ],
+        "tip": "f ve l'yi araya ses koymadan birleştir: flag (fılag deme)."
+      },
+      {
+        "g": "pl",
+        "name": "p-l",
+        "sound": "/pl/",
+        "words": [
+          "plum",
+          "plate",
+          "play",
+          "plane"
+        ],
+        "tip": "p ve l'yi hızlıca birleştir: pley (play)."
+      },
+      {
+        "g": "bl",
+        "name": "b-l",
+        "sound": "/bl/",
+        "words": [
+          "blanket",
+          "blue",
+          "black",
+          "block"
+        ],
+        "tip": "b ve l'yi birlikte söyle: bluu (blue)."
+      }
+    ],
+    "chant": [
+      "A blue flag and a black plate,",
+      "A flower on my blanket, look!",
+      "Play, play, plums on a plate,",
+      "Fl, pl, bl, read my book!"
+    ],
+    "minimalPairs": [
+      [
+        "play",
+        "pay"
+      ],
+      [
+        "blue",
+        "glue"
+      ],
+      [
+        "flag",
+        "bag"
+      ],
+      [
+        "black",
+        "back"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "Can you play after school?",
+    "lines": [
+      {
+        "who": "Sam",
+        "en": "Lily, can you play after school on Monday?",
+        "tr": "Lily, pazartesi okuldan sonra oynayabilir misin?"
+      },
+      {
+        "who": "Lily",
+        "en": "Sorry, no. I go swimming every Monday.",
+        "tr": "Üzgünüm, hayır. Her pazartesi yüzmeye giderim."
+      },
+      {
+        "who": "Sam",
+        "en": "Tuesday?",
+        "tr": "Salı?"
+      },
+      {
+        "who": "Lily",
+        "en": "I visit my grandma every Tuesday.",
+        "tr": "Her salı büyükannemi ziyaret ederim."
+      },
+      {
+        "who": "Sam",
+        "en": "Oh dear. Wednesday?",
+        "tr": "Eyvah. Çarşamba?"
+      },
+      {
+        "who": "Lily",
+        "en": "I don't have a music lesson on Wednesday. Yes, I can play!",
+        "tr": "Çarşamba müzik dersim yok. Evet, oynayabilirim!"
+      },
+      {
+        "who": "Sam",
+        "en": "Great! We can go to the park and play soccer.",
+        "tr": "Harika! Parka gidip futbol oynayabiliriz."
+      },
+      {
+        "who": "Mia",
+        "en": "Can I play with you, too?",
+        "tr": "Ben de sizinle oynayabilir miyim?"
+      }
+    ],
+    "questions": [
+      {
+        "type": "complete",
+        "q": "Lily: \"I go swimming every ___.\"",
+        "options": [
+          "Monday",
+          "Tuesday",
+          "Wednesday"
+        ],
+        "answer": "Monday"
+      },
+      {
+        "type": "complete",
+        "q": "Lily: \"I visit my grandma every ___.\"",
+        "options": [
+          "Tuesday",
+          "Monday",
+          "Wednesday"
+        ],
+        "answer": "Tuesday"
+      },
+      {
+        "type": "tf",
+        "q": "Lily can play on Wednesday.",
+        "answer": true
+      },
+      {
+        "type": "who",
+        "q": "Who says 'Can I play with you, too?'?",
+        "options": [
+          "Mia",
+          "Sam",
+          "Lily"
+        ],
+        "answer": "Mia"
+      }
+    ]
+  },
+  "reading": {
+    "title": "After school",
+    "kind": "description",
+    "text": [
+      {
+        "en": "Hi! I'm Sam. I'm seven.",
+        "tr": "Merhaba! Ben Sam. Yedi yaşındayım."
+      },
+      {
+        "en": "After school, I do my homework.",
+        "tr": "Okuldan sonra ödevimi yaparım."
+      },
+      {
+        "en": "Then I play with my friends in the park.",
+        "tr": "Sonra parkta arkadaşlarımla oynarım."
+      },
+      {
+        "en": "I go swimming every Monday and Thursday.",
+        "tr": "Her pazartesi ve perşembe yüzmeye giderim."
+      },
+      {
+        "en": "I visit my grandpa every Friday. We read a book together.",
+        "tr": "Her cuma büyükbabamı ziyaret ederim. Birlikte kitap okuruz."
+      },
+      {
+        "en": "I don't have a music lesson, but I listen to music.",
+        "tr": "Müzik dersi almıyorum ama müzik dinlerim."
+      },
+      {
+        "en": "On Sunday, I help my mom and dad.",
+        "tr": "Pazar günü annemle babama yardım ederim."
+      },
+      {
+        "en": "I don't watch TV on Sunday.",
+        "tr": "Pazar günü televizyon izlemem."
+      }
+    ],
+    "questions": [
+      {
+        "type": "complete",
+        "q": "Sam: \"After school, I do my ___.\"",
+        "options": [
+          "homework",
+          "music lesson",
+          "email"
+        ],
+        "answer": "homework"
+      },
+      {
+        "type": "complete",
+        "q": "Sam: \"I go swimming every Monday and ___.\"",
+        "options": [
+          "Thursday",
+          "Tuesday",
+          "Sunday"
+        ],
+        "answer": "Thursday"
+      },
+      {
+        "type": "tf",
+        "q": "Sam visits his grandpa on Friday.",
+        "answer": true
+      },
+      {
+        "type": "tf",
+        "q": "Sam has a music lesson.",
+        "answer": false
+      },
+      {
+        "type": "order",
+        "items": [
+          "Sam does his homework.",
+          "Sam plays with his friends in the park."
+        ]
+      },
+      {
+        "type": "complete",
+        "q": "Sam: \"On Sunday, I help my ___.\"",
+        "options": [
+          "mom and dad",
+          "grandpa",
+          "friends"
+        ],
+        "answer": "mom and dad"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Find the verb.",
+      "promptTr": "Fiili bul.",
+      "frame": "I ___ my bike. (ride)",
+      "model": "I ride my bike."
+    },
+    {
+      "prompt": "Write what you do after school.",
+      "promptTr": "Okuldan sonra ne yaptığını yaz.",
+      "frame": "After school, I ___. Then I ___.",
+      "model": "After school, I do my homework. Then I play with friends."
+    },
+    {
+      "prompt": "Write what you do and don't do on one day.",
+      "promptTr": "Bir günde ne yapıp ne yapmadığını yaz.",
+      "frame": "On ___, I ___. I don't ___.",
+      "model": "On Monday, I visit my grandma. I don't go swimming."
+    }
+  ],
+  "extras": [
+    {
+      "kind": "review",
+      "title": "Review 2 (Units 4-6)",
+      "pages": [
+        54,
+        55
+      ],
+      "phrases": [
+        {
+          "en": "Does the giraffe have a long neck? Yes, it does.",
+          "tr": "Zürafanın uzun boynu var mı? Evet, var."
+        },
+        {
+          "en": "Does she have a pizza? No, she doesn't.",
+          "tr": "Onun pizzası var mı? Hayır, yok."
+        },
+        {
+          "en": "What's this in English? It's a board.",
+          "tr": "Bunun İngilizcesi ne? Bu bir tahta."
+        },
+        {
+          "en": "Can you spell it, please? B-o-a-r-d.",
+          "tr": "Heceler misin lütfen? B-o-a-r-d."
+        },
+        {
+          "en": "Thank you. You're welcome.",
+          "tr": "Teşekkür ederim. Rica ederim."
+        },
+        {
+          "en": "I go swimming on Thursday.",
+          "tr": "Perşembe yüzmeye giderim."
+        },
+        {
+          "en": "I don't play soccer on Sunday.",
+          "tr": "Pazar günü futbol oynamam."
+        }
+      ]
+    }
+  ],
+  "notes": "Grammar is first person only (I visit ... / I don't have ...). Reading (Lesson 5) 'What do they do after school?' information texts; extra activity phrases there: go to the park, draw, paint, write stories. Lesson 6 speaking adds ride a bike, play soccer, write an email. Review 2 is p.54-55."
+}

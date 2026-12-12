@@ -1,0 +1,134 @@
+{
+  "id": "b1-u01",
+  "book": "b1",
+  "unit": 1,
+  "title": "What's this?",
+  "titleTr": "Bu ne?",
+  "topic": "School things",
+  "topicTr": "Okul eşyaları",
+  "pages": [8, 13],
+  "pdfPages": [9, 14],
+  "objectives": [
+    { "en": "I can name school things.", "tr": "Okul eşyalarının adlarını söyleyebilirim." },
+    { "en": "I can ask and answer 'What's this?'", "tr": "'What's this?' diye sorup cevap verebilirim." },
+    { "en": "I can say the sounds a, b, c, d.", "tr": "a, b, c, d seslerini söyleyebilirim." },
+    { "en": "I can count the words in a sentence.", "tr": "Bir cümledeki kelimeleri sayabilirim." }
+  ],
+  "words": [
+    { "en": "pen", "tr": "tükenmez kalem", "emoji": "🖊️", "ex": "It's a pen.", "exTr": "Bu bir tükenmez kalem.", "lesson": 1, "src": "book" },
+    { "en": "rubber", "tr": "silgi", "emoji": "", "ex": "It's a pink rubber.", "exTr": "Bu pembe bir silgi.", "lesson": 1, "src": "book" },
+    { "en": "pencil", "tr": "kurşun kalem", "emoji": "✏️", "ex": "What's this? It's a pencil.", "exTr": "Bu ne? Bu bir kurşun kalem.", "lesson": 1, "src": "book" },
+    { "en": "ruler", "tr": "cetvel", "emoji": "📏", "ex": "It's a yellow ruler.", "exTr": "Bu sarı bir cetvel.", "lesson": 1, "src": "book" },
+    { "en": "book", "tr": "kitap", "emoji": "📕", "ex": "It's a red book.", "exTr": "Bu kırmızı bir kitap.", "lesson": 1, "src": "book" },
+    { "en": "bag", "tr": "çanta", "emoji": "🎒", "ex": "This is my bag.", "exTr": "Bu benim çantam.", "lesson": 3, "src": "book" },
+    { "en": "folder", "tr": "dosya", "emoji": "📁", "ex": "It's a blue folder.", "exTr": "Bu mavi bir dosya.", "lesson": 3, "src": "book" },
+    { "en": "door", "tr": "kapı", "emoji": "🚪", "ex": "Open the door.", "exTr": "Kapıyı aç.", "lesson": 3, "src": "book" },
+    { "en": "window", "tr": "pencere", "emoji": "🪟", "ex": "Close the window.", "exTr": "Pencereyi kapat.", "lesson": 3, "src": "book" },
+    { "en": "bookcase", "tr": "kitaplık", "emoji": "📚", "ex": "What's this? It's a bookcase.", "exTr": "Bu ne? Bu bir kitaplık.", "lesson": 3, "src": "book" },
+    { "en": "pencil case", "tr": "kalem kutusu", "emoji": "", "ex": "This is my pencil case.", "exTr": "Bu benim kalem kutum.", "lesson": 5, "src": "book" }
+  ],
+  "sentences": [
+    { "en": "What's this?", "tr": "Bu ne?" },
+    { "en": "It's a pen.", "tr": "Bu bir tükenmez kalem." },
+    { "en": "It's a rubber.", "tr": "Bu bir silgi." },
+    { "en": "Look at this!", "tr": "Şuna bak!" },
+    { "en": "This is my bag.", "tr": "Bu benim çantam." },
+    { "en": "Open the book.", "tr": "Kitabı aç." },
+    { "en": "Close the book.", "tr": "Kitabı kapat." },
+    { "en": "Can I see your bag?", "tr": "Çantanı görebilir miyim?" },
+    { "en": "Here you are.", "tr": "Buyur." },
+    { "en": "That's right.", "tr": "Doğru." }
+  ],
+  "grammar": [
+    {
+      "id": "b1-u01-g1",
+      "title": "What's this? It's a ...",
+      "explainTr": "Bir şeyin ne olduğunu sormak için 'What's this?' deriz. Cevap: 'It's a ...' (Bu bir ...).",
+      "explainAr": "نسأل عن الشيء بـ What's this? والجواب It's a ...",
+      "rule": "What's = What is · It's = It is",
+      "examples": [
+        { "en": "What's this?", "tr": "Bu ne?", "hl": [["What's", "q"], ["this", "key"]] },
+        { "en": "It's a pen.", "tr": "Bu bir tükenmez kalem.", "hl": [["It's", "pron"]] },
+        { "en": "What's this? It's a ruler.", "tr": "Bu ne? Bu bir cetvel.", "hl": [["What's", "q"], ["It's", "pron"]] },
+        { "en": "It's a book.", "tr": "Bu bir kitap.", "hl": [["It's", "pron"]] }
+      ],
+      "items": [
+        { "type": "choose", "q": "___ this? It's a book.", "options": ["What's", "It's", "Is"], "answer": "What's", "tr": "Bu ne? Bu bir kitap." },
+        { "type": "choose", "q": "What's this? ___ a ruler.", "options": ["It's", "What's", "This"], "answer": "It's", "tr": "Bu ne? Bu bir cetvel." },
+        { "type": "choose", "q": "What's ___? It's a pen.", "options": ["this", "it's", "a"], "answer": "this", "tr": "Bu ne? Bu bir tükenmez kalem." },
+        { "type": "choose", "q": "What's this? It's ___ pencil.", "options": ["a", "is", "this"], "answer": "a", "tr": "Bu ne? Bu bir kurşun kalem." },
+        { "type": "tf", "q": "It's a pencil.", "emoji": "✏️", "answer": true },
+        { "type": "tf", "q": "It's a book.", "emoji": "📏", "answer": false },
+        { "type": "tf", "q": "It's a bag.", "emoji": "🎒", "answer": true },
+        { "type": "choose", "q": "What's this? 🚪", "options": ["It's a door.", "It's a window.", "It's a book."], "answer": "It's a door." },
+        { "type": "choose", "q": "What's this? 📁", "options": ["It's a folder.", "It's a pen.", "It's a bag."], "answer": "It's a folder." },
+        { "type": "order", "words": ["What's", "this", "?"], "answer": "What's this?", "tr": "Bu ne?" },
+        { "type": "order", "words": ["It's", "a", "rubber", "."], "answer": "It's a rubber.", "tr": "Bu bir silgi." }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "initial",
+    "title": "Initial sounds: a b c d",
+    "titleTr": "Baş sesler: a b c d",
+    "focus": [
+      { "g": "a", "name": "ay", "sound": "/æ/", "words": ["apple", "ant", "and"], "tip": "Ağzını geniş aç; 'a' ile 'e' arası kısa bir ses: æ" },
+      { "g": "b", "name": "bee", "sound": "/b/", "words": ["bird", "bag", "ball", "book"], "tip": "Dudaklarını kapat ve birden aç: b" },
+      { "g": "c", "name": "see", "sound": "/k/", "words": ["cat", "car", "coat"], "tip": "Bu kelimelerde c harfi 'k' gibi okunur: k" },
+      { "g": "d", "name": "dee", "sound": "/d/", "words": ["dog", "doll", "door", "dad"], "tip": "Dilini üst dişlerinin arkasına değdir: d" }
+    ],
+    "chant": [
+      "Apple, apple, a, a, a.",
+      "A bag and a ball, b, b, b.",
+      "A cat and a car, c, c, c.",
+      "A dog and a door, d, d, d."
+    ],
+    "minimalPairs": [["cat", "bat"]]
+  },
+  "dialogue": {
+    "title": "What's in my bag?",
+    "lines": [
+      { "who": "Sam", "en": "Look, Lily! This is my bag.", "tr": "Bak Lily! Bu benim çantam." },
+      { "who": "Lily", "en": "What's this, Sam?", "tr": "Bu ne, Sam?" },
+      { "who": "Sam", "en": "It's a pencil.", "tr": "Bu bir kurşun kalem." },
+      { "who": "Lily", "en": "And what's this?", "tr": "Peki bu ne?" },
+      { "who": "Sam", "en": "It's a rubber. It's pink.", "tr": "Bu bir silgi. Pembe." },
+      { "who": "Mia", "en": "Look! What's this?", "tr": "Bakın! Bu ne?" },
+      { "who": "Sam", "en": "Oh, Mia! It's my ruler!", "tr": "Ah Mia! O benim cetvelim!" },
+      { "who": "Mia", "en": "Here you are.", "tr": "Buyur." }
+    ],
+    "questions": [
+      { "type": "mcq", "q": "The rubber is ___.", "options": ["pink", "blue", "green"], "answer": "pink" },
+      { "type": "who", "q": "Who says 'It's a pencil.'?", "options": ["Sam", "Lily", "Mia"], "answer": "Sam" },
+      { "type": "mcq", "q": "Sam: Oh, Mia! It's my ___!", "options": ["ruler", "pen", "book"], "answer": "ruler" },
+      { "type": "who", "q": "Who says 'Here you are.'?", "options": ["Mia", "Lily", "Sam"], "answer": "Mia" }
+    ]
+  },
+  "reading": {
+    "title": "My school things",
+    "kind": "description",
+    "text": [
+      { "en": "Hello! My name's Lily.", "tr": "Merhaba! Benim adım Lily." },
+      { "en": "This is my school bag. It's purple.", "tr": "Bu benim okul çantam. Mor renkte." },
+      { "en": "This is my pencil case. It's yellow.", "tr": "Bu benim kalem kutum. Sarı renkte." },
+      { "en": "This is my pencil.", "tr": "Bu benim kurşun kalemim." },
+      { "en": "And this is my ruler. It's green.", "tr": "Bu da benim cetvelim. Yeşil renkte." },
+      { "en": "Look! It's a red rubber.", "tr": "Bak! Bu kırmızı bir silgi." }
+    ],
+    "questions": [
+      { "type": "complete", "q": "The school bag is ___.", "options": ["purple", "yellow", "green"], "answer": "purple" },
+      { "type": "complete", "q": "The pencil case is ___.", "options": ["yellow", "red", "blue"], "answer": "yellow" },
+      { "type": "tf", "q": "The ruler is green.", "answer": true },
+      { "type": "tf", "q": "The rubber is blue.", "answer": false },
+      { "type": "mcq", "q": "What is NOT in the text?", "options": ["a book", "a pencil", "a ruler"], "answer": "a book" },
+      { "type": "order", "items": ["This is my school bag.", "This is my pencil case.", "And this is my ruler."] }
+    ]
+  },
+  "writing": [
+    { "prompt": "Count the words: This is my red pen.", "promptTr": "Kelimeleri say: This is my red pen.", "frame": "___ words", "model": "5 words" },
+    { "prompt": "Write about your school bag.", "promptTr": "Okul çantanı anlat.", "frame": "This is my ___. It's ___.", "model": "This is my bag. It's blue." },
+    { "prompt": "Write about three school things.", "promptTr": "Üç okul eşyanı yaz.", "frame": "This is my ___. This is my ___. This is my ___.", "model": "This is my pen. This is my ruler. This is my book." }
+  ],
+  "extras": [],
+  "notes": "Lesson 1 words: pen, rubber, pencil, ruler, book. Lesson 3 (song 'Open the book!') words: bag, folder, door, window, bookcase. 'pencil case' appears in the Lesson 5 reading (a description by a girl). Writing skill: counting words in a sentence. 'Open/Close the ...' instructions come from the song. All pages readable."
+}

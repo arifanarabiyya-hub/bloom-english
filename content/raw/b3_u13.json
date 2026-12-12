@@ -1,0 +1,163 @@
+{
+  "id": "b3-u13",
+  "book": "b3",
+  "unit": 13,
+  "title": "The Ancient Egyptians",
+  "titleTr": "Eski Mısırlılar",
+  "topic": "Verbs; Adjectives to describe things",
+  "topicTr": "Fiiller; Eşyaları tanımlayan sıfatlar",
+  "pages": [96, 101],
+  "pdfPages": [97, 102],
+  "objectives": [
+    { "en": "I can use new verbs like start, finish, love and hate.", "tr": "start, finish, love ve hate gibi yeni fiilleri kullanabilirim." },
+    { "en": "I can talk about the past with regular verbs (-ed).", "tr": "Düzenli fiillerle (-ed) geçmiş hakkında konuşabilirim." },
+    { "en": "I can say what people didn't do with didn't.", "tr": "İnsanların ne yapmadığını didn't ile söyleyebilirim." },
+    { "en": "I can read and say long o words with ow, oa and o_e.", "tr": "ow, oa ve o_e ile yazılan uzun 'o' sesli kelimeleri okuyup söyleyebilirim." },
+    { "en": "I can write paragraphs with one topic each.", "tr": "Her biri tek konulu paragraflar yazabilirim." }
+  ],
+  "words": [
+    { "en": "start", "tr": "başlamak", "emoji": "🏁", "ex": "School starts at nine o'clock.", "exTr": "Okul saat dokuzda başlar.", "lesson": 1, "src": "book" },
+    { "en": "finish", "tr": "bitirmek", "emoji": "🏆", "ex": "I finished my homework.", "exTr": "Ödevimi bitirdim.", "lesson": 1, "src": "book" },
+    { "en": "love", "tr": "çok sevmek", "emoji": "❤️", "ex": "I love my family.", "exTr": "Ailemi çok seviyorum.", "lesson": 1, "src": "book" },
+    { "en": "hate", "tr": "nefret etmek", "emoji": "😖", "ex": "I hate onions!", "exTr": "Soğandan nefret ederim!", "lesson": 1, "src": "book" },
+    { "en": "want", "tr": "istemek", "emoji": "🙋", "ex": "I want an ice cream.", "exTr": "Bir dondurma istiyorum.", "lesson": 1, "src": "book" },
+    { "en": "use", "tr": "kullanmak", "emoji": "🔨", "ex": "We use a pen to write.", "exTr": "Yazmak için kalem kullanırız.", "lesson": 1, "src": "book" },
+    { "en": "laugh", "tr": "gülmek", "emoji": "😂", "ex": "We laughed at the funny film.", "exTr": "Komik filme güldük.", "lesson": 1, "src": "book" },
+    { "en": "live", "tr": "yaşamak", "emoji": "🏠", "ex": "I live in a flat.", "exTr": "Bir apartman dairesinde yaşıyorum.", "lesson": 1, "src": "book" },
+    { "en": "heavy", "tr": "ağır", "emoji": "🏋️", "ex": "My school bag is heavy.", "exTr": "Okul çantam ağır.", "lesson": 5, "src": "book" },
+    { "en": "light", "tr": "hafif", "emoji": "🪶", "ex": "A feather is very light.", "exTr": "Tüy çok hafiftir.", "lesson": 5, "src": "book" },
+    { "en": "hard", "tr": "sert", "emoji": "🪨", "ex": "This chair is hard.", "exTr": "Bu sandalye sert.", "lesson": 5, "src": "book" },
+    { "en": "soft", "tr": "yumuşak", "emoji": "🧸", "ex": "My teddy bear is soft.", "exTr": "Oyuncak ayım yumuşak.", "lesson": 5, "src": "book" },
+    { "en": "easy", "tr": "kolay", "emoji": "👍", "ex": "One plus one is easy.", "exTr": "Bir artı bir kolaydır.", "lesson": 5, "src": "book" },
+    { "en": "difficult", "tr": "zor", "emoji": "🤯", "ex": "This maths homework is difficult.", "exTr": "Bu matematik ödevi zor.", "lesson": 5, "src": "book" }
+  ],
+  "sentences": [
+    { "en": "They lived 5,000 years ago.", "tr": "5.000 yıl önce yaşadılar." },
+    { "en": "They didn't live in flats.", "tr": "Apartman dairelerinde yaşamadılar." },
+    { "en": "They used pictures, not words.", "tr": "Kelimeler değil, resimler kullandılar." },
+    { "en": "Ancient Egyptians cooked rice.", "tr": "Eski Mısırlılar pirinç pişirirdi." },
+    { "en": "Mum didn't cook it. I cooked it!", "tr": "Annem pişirmedi. Ben pişirdim!" },
+    { "en": "What's for dinner, Mum?", "tr": "Akşam yemeğinde ne var, anne?" },
+    { "en": "It's ready! Let's eat!", "tr": "Hazır! Hadi yiyelim!" },
+    { "en": "I listened to music yesterday.", "tr": "Dün müzik dinledim." },
+    { "en": "I didn't watch TV yesterday.", "tr": "Dün televizyon izlemedim." },
+    { "en": "I'm sorry. I was hungry.", "tr": "Özür dilerim. Açtım." }
+  ],
+  "grammar": [
+    {
+      "id": "b3-u13-g1",
+      "title": "Past simple with regular verbs: affirmative (-ed)",
+      "explainTr": "Geçmişte olan şeyler için düzenli fiillerin sonuna -ed ekleriz: play → played. Fiil e ile bitiyorsa sadece -d ekleriz: live → lived. Bu şekil herkes için aynıdır.",
+      "explainAr": "للماضي نضيف ed إلى الفعل المنتظم مثل played، وإذا انتهى الفعل بحرف e نضيف d فقط مثل lived. والشكل نفسه مع جميع الضمائر.",
+      "rule": "play → played · cook → cooked · live → lived · love → loved",
+      "examples": [
+        { "en": "They lived 5,000 years ago.", "tr": "5.000 yıl önce yaşadılar.", "hl": [["They", "pron"], ["lived", "verb"]] },
+        { "en": "Ellie finished her homework last night.", "tr": "Ellie dün gece ödevini bitirdi.", "hl": [["finished", "verb"]] },
+        { "en": "The children loved the cake at the party.", "tr": "Çocuklar partideki pastaya bayıldı.", "hl": [["loved", "verb"]] },
+        { "en": "I listened to music yesterday.", "tr": "Dün müzik dinledim.", "hl": [["I", "pron"], ["listened", "verb"]] }
+      ],
+      "items": [
+        { "type": "choose", "q": "play → ___", "options": ["played", "plaied", "playd"], "answer": "played" },
+        { "type": "choose", "q": "live → ___", "options": ["lived", "liveed", "livd"], "answer": "lived" },
+        { "type": "choose", "q": "Yesterday I ___ football with my friends.", "options": ["played", "play", "plays"], "answer": "played", "tr": "Dün arkadaşlarımla futbol oynadım." },
+        { "type": "choose", "q": "Dad ___ a book last week.", "options": ["started", "starts", "start"], "answer": "started", "tr": "Babam geçen hafta bir kitaba başladı." },
+        { "type": "choose", "q": "We ___ dinner at seven o'clock last night.", "options": ["cooked", "cook", "cooks"], "answer": "cooked", "tr": "Dün akşam saat yedide akşam yemeği pişirdik." },
+        { "type": "choose", "q": "The Ancient Egyptians ___ pictures, not words.", "options": ["used", "use", "useed"], "answer": "used", "tr": "Eski Mısırlılar kelimeler değil, resimler kullandı." },
+        { "type": "choose", "q": "Lily ___ at the funny clown.", "options": ["laughed", "laughs", "laughing"], "answer": "laughed", "tr": "Lily komik palyaçoya güldü." },
+        { "type": "order", "words": ["I", "watched", "television", "yesterday", "."], "answer": "I watched television yesterday.", "tr": "Dün televizyon izledim." },
+        { "type": "order", "words": ["They", "lived", "in", "small", "houses", "."], "answer": "They lived in small houses.", "tr": "Küçük evlerde yaşadılar." },
+        { "type": "tf", "q": "She cooked pasta.", "emoji": "🍝", "answer": true }
+      ]
+    },
+    {
+      "id": "b3-u13-g2",
+      "title": "Past simple with regular verbs: negative (didn't)",
+      "explainTr": "Geçmişte yapılmayan şeyler için 'didn't' + fiilin yalın hâli deriz. 'didn't'ten sonra -ed eklemeyiz: They didn't live in flats.",
+      "explainAr": "للنفي في الماضي نقول didn't ثم الفعل بلا ed مثل They didn't live in flats.",
+      "rule": "didn't = did not · didn't + verb (no -ed)",
+      "examples": [
+        { "en": "They didn't live in flats.", "tr": "Apartman dairelerinde yaşamadılar.", "hl": [["They", "pron"], ["didn't", "neg"], ["live", "verb"]] },
+        { "en": "Mum didn't cook it. I cooked it!", "tr": "Annem pişirmedi. Ben pişirdim!", "hl": [["didn't", "neg"], ["cook", "verb"], ["cooked", "verb"]] },
+        { "en": "I didn't watch TV yesterday.", "tr": "Dün televizyon izlemedim.", "hl": [["I", "pron"], ["didn't", "neg"], ["watch", "verb"]] }
+      ],
+      "items": [
+        { "type": "choose", "q": "People didn't ___ in houses a very long time ago.", "options": ["live", "lived", "lives"], "answer": "live", "tr": "Çok uzun zaman önce insanlar evlerde yaşamadı." },
+        { "type": "choose", "q": "They ___ television. There wasn't any television!", "options": ["didn't watch", "watched", "don't watched"], "answer": "didn't watch", "tr": "Televizyon izlemediler. Hiç televizyon yoktu!" },
+        { "type": "choose", "q": "He ___ the dinner. He didn't like it.", "options": ["hated", "loved", "didn't hate"], "answer": "hated", "tr": "Akşam yemeğinden nefret etti. Beğenmedi." },
+        { "type": "choose", "q": "I didn't ___ my homework. It was difficult.", "options": ["finish", "finished", "finishes"], "answer": "finish", "tr": "Ödevimi bitirmedim. Zordu." },
+        { "type": "choose", "q": "didn't = did ___", "options": ["not", "no", "now"], "answer": "not" },
+        { "type": "choose", "q": "Sam played football. He ___ the guitar.", "options": ["didn't play", "played", "doesn't played"], "answer": "didn't play", "tr": "Sam futbol oynadı. Gitar çalmadı." },
+        { "type": "order", "words": ["We", "didn't", "cook", "in", "the", "kitchen", "."], "answer": "We didn't cook in the kitchen.", "tr": "Mutfakta yemek pişirmedik." },
+        { "type": "order", "words": ["She", "didn't", "listen", "to", "music", "."], "answer": "She didn't listen to music.", "tr": "Müzik dinlemedi." },
+        { "type": "tf", "q": "The Ancient Egyptians didn't use mobile phones.", "emoji": "📵", "answer": true }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "long-vowel",
+    "title": "Long vowel sound o: ow, oa, o_e",
+    "titleTr": "Uzun 'o' sesi: ow, oa, o_e",
+    "focus": [
+      { "g": "ow", "name": "o-w", "sound": "/əʊ/", "words": ["snow", "elbow", "show", "slow"], "tip": "ow burada 'ou' gibi okunur: snow = 'snou'." },
+      { "g": "oa", "name": "o-a", "sound": "/əʊ/", "words": ["coat", "soap", "boat", "goat"], "tip": "oa birlikte 'ou' okunur, a duyulmaz: boat = 'bout'." },
+      { "g": "o_e", "name": "o-magic e", "sound": "/əʊ/", "words": ["nose", "stone", "home", "bone"], "tip": "Sondaki e okunmaz ama o'yu 'ou' yapar: home = 'houm'." }
+    ],
+    "chant": [
+      "A goat in a coat walks slow, slow, slow.",
+      "It sits on a stone in the white, white snow.",
+      "Go home, little goat, there's snow on your nose!"
+    ],
+    "minimalPairs": [["cot", "coat"], ["hop", "hope"], ["not", "note"]]
+  },
+  "dialogue": {
+    "title": "Our Ancient Egypt project",
+    "lines": [
+      { "who": "Mr Brown", "en": "Today we finished our lesson about the Ancient Egyptians.", "tr": "Bugün Eski Mısırlılar dersimizi bitirdik." },
+      { "who": "Lily", "en": "Yes! I loved it. They lived next to the Nile.", "tr": "Evet! Bayıldım. Nil'in yanında yaşamışlar." },
+      { "who": "Sam", "en": "And they used pictures, not words, to write.", "tr": "Bir de yazmak için kelimeler değil, resimler kullanmışlar." },
+      { "who": "Mr Brown", "en": "That's right. Now show me your projects, please.", "tr": "Doğru. Şimdi bana projelerinizi gösterin lütfen." },
+      { "who": "Sam", "en": "Here's my project. I started it on Monday and I finished it last night.", "tr": "İşte projem. Pazartesi başladım ve dün akşam bitirdim." },
+      { "who": "Lily", "en": "I didn't finish my project. It was difficult!", "tr": "Ben projemi bitirmedim. Zordu!" },
+      { "who": "Mia", "en": "I helped Lily! We painted a big pyramid.", "tr": "Ben Lily'ye yardım ettim! Büyük bir piramit boyadık." },
+      { "who": "Lily", "en": "But Mia used all my paint! We laughed a lot.", "tr": "Ama Mia bütün boyamı kullandı! Çok güldük." },
+      { "who": "Mr Brown", "en": "Well done, girls. You can finish it tomorrow.", "tr": "Aferin kızlar. Yarın bitirebilirsiniz." }
+    ],
+    "questions": [
+      { "type": "mcq", "q": "Where did the Ancient Egyptians live?", "options": ["next to the Nile", "in flats", "in the mountains"], "answer": "next to the Nile" },
+      { "type": "tf", "q": "Sam finished his project.", "answer": true },
+      { "type": "who", "q": "Who didn't finish the project?", "options": ["Lily", "Sam", "Mr Brown"], "answer": "Lily" },
+      { "type": "mcq", "q": "What did Lily and Mia paint?", "options": ["a pyramid", "a river", "a boat"], "answer": "a pyramid" }
+    ]
+  },
+  "reading": {
+    "title": "Children in Ancient Egypt",
+    "kind": "factfile",
+    "text": [
+      { "en": "Homes: Children in Ancient Egypt lived with their families in small houses.", "tr": "Evler: Eski Mısır'da çocuklar aileleriyle küçük evlerde yaşardı." },
+      { "en": "The houses were near the river Nile.", "tr": "Evler Nil Nehri'nin yakınındaydı." },
+      { "en": "Work: Lots of children helped their parents at home and on the farm.", "tr": "İş: Birçok çocuk anne babasına evde ve tarlada yardım ederdi." },
+      { "en": "Some boys learned to read and write at school.", "tr": "Bazı erkek çocuklar okulda okuma yazma öğrenirdi." },
+      { "en": "Writing was very difficult, because they used lots of pictures.", "tr": "Yazmak çok zordu, çünkü bir sürü resim kullanırlardı." },
+      { "en": "Games: After work, the children played with balls and toy animals.", "tr": "Oyunlar: İşten sonra çocuklar toplarla ve oyuncak hayvanlarla oynardı." },
+      { "en": "They loved board games, too.", "tr": "Kutu oyunlarını da çok severlerdi." },
+      { "en": "They didn't watch television and they didn't use computers.", "tr": "Televizyon izlemezler ve bilgisayar kullanmazlardı." },
+      { "en": "Food: Families cooked bread, fish and vegetables.", "tr": "Yemek: Aileler ekmek, balık ve sebze pişirirdi." },
+      { "en": "The children liked sweet fruit, like grapes.", "tr": "Çocuklar üzüm gibi tatlı meyveleri severdi." }
+    ],
+    "questions": [
+      { "type": "mcq", "q": "Where were the houses?", "options": ["near the river Nile", "in the mountains", "next to the sea"], "answer": "near the river Nile" },
+      { "type": "tf", "q": "The children helped their parents.", "answer": true },
+      { "type": "tf", "q": "The children watched television.", "answer": false },
+      { "type": "complete", "q": "Writing was very ___.", "options": ["difficult", "easy", "soft"], "answer": "difficult" },
+      { "type": "mcq", "q": "Which paragraph tells us about toys?", "options": ["Games", "Homes", "Food"], "answer": "Games" },
+      { "type": "complete", "q": "Families cooked bread, fish and ___.", "options": ["vegetables", "pizza", "cereal"], "answer": "vegetables" }
+    ]
+  },
+  "writing": [
+    { "prompt": "Write a paragraph with the topic heading 'Houses'.", "promptTr": "'Houses' başlıklı bir paragraf yaz.", "frame": "Houses: The Ancient Egyptians lived in ___ houses. Today I live in a ___.", "model": "Houses: The Ancient Egyptians lived in small houses. Today I live in a big flat." },
+    { "prompt": "Write a paragraph with the topic heading 'Games'.", "promptTr": "'Games' başlıklı bir paragraf yaz.", "frame": "Games: Children played with ___. They didn't play ___.", "model": "Games: Children played with balls and toy animals. They didn't play computer games." },
+    { "prompt": "Write about what you did and didn't do yesterday.", "promptTr": "Dün ne yaptığını ve ne yapmadığını yaz.", "frame": "Yesterday I ___. I didn't ___.", "model": "Yesterday I listened to music and I cooked with my mum. I didn't watch TV." }
+  ],
+  "extras": [],
+  "notes": "Pages 96-101 (PDF 97-102). Lesson 1 verbs; Lesson 5 adjectives from the information poster 'Papyrus' (heavy, light, hard, soft, easy, difficult). 'laugh' also appeared in Unit 10 Lesson 5; it is listed again here as a Lesson 1 word. Writing focus p.101: one topic per paragraph (topic headings). Reading uses 'learned' (regular, -ed) and is original; facts kept general."
+}

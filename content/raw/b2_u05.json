@@ -1,0 +1,845 @@
+{
+  "id": "b2-u05",
+  "book": "b2",
+  "unit": 5,
+  "title": "We have English!",
+  "titleTr": "İngilizce dersimiz var!",
+  "topic": "School subjects; school rooms",
+  "topicTr": "Okul dersleri; okuldaki yerler",
+  "pages": [
+    40,
+    47
+  ],
+  "pdfPages": [
+    41,
+    48
+  ],
+  "objectives": [
+    {
+      "en": "I can name school subjects and rooms.",
+      "tr": "Okul derslerinin ve okuldaki yerlerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can ask: What do we have on Monday?",
+      "tr": "'Pazartesi hangi dersimiz var?' diye sorabilirim."
+    },
+    {
+      "en": "I can ask: When do we have P.E.?",
+      "tr": "'Beden eğitimi dersimiz ne zaman?' diye sorabilirim."
+    },
+    {
+      "en": "I can use our and their.",
+      "tr": "our (bizim) ve their (onların) kelimelerini kullanabilirim."
+    },
+    {
+      "en": "I can write the days of the week with capital letters.",
+      "tr": "Haftanın günlerini büyük harfle yazabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "art",
+      "tr": "resim (dersi)",
+      "emoji": "🎨",
+      "ex": "We have art on Wednesday.",
+      "exTr": "Çarşamba resim dersimiz var.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "math",
+      "tr": "matematik",
+      "emoji": "➕",
+      "ex": "We have math on Monday.",
+      "exTr": "Pazartesi matematik dersimiz var.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "English",
+      "tr": "İngilizce",
+      "emoji": "🔤",
+      "ex": "We have English today.",
+      "exTr": "Bugün İngilizce dersimiz var.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "science",
+      "tr": "fen bilimleri",
+      "emoji": "🔬",
+      "ex": "When do we have science?",
+      "exTr": "Fen dersimiz ne zaman?",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "P.E.",
+      "tr": "beden eğitimi",
+      "emoji": "🤸",
+      "ex": "We have P.E. on Thursday.",
+      "exTr": "Perşembe beden eğitimi dersimiz var.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "music",
+      "tr": "müzik",
+      "emoji": "🎵",
+      "ex": "I like music.",
+      "exTr": "Müziği severim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "school yard",
+      "tr": "okul bahçesi",
+      "emoji": "",
+      "ex": "We play in the school yard.",
+      "exTr": "Okul bahçesinde oynarız.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "field",
+      "tr": "spor sahası",
+      "emoji": "🏟️",
+      "ex": "We play soccer on the field.",
+      "exTr": "Sahada futbol oynarız.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "art room",
+      "tr": "resim odası",
+      "emoji": "🖌️",
+      "ex": "We paint in the art room.",
+      "exTr": "Resim odasında boyama yaparız.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "computer room",
+      "tr": "bilgisayar odası",
+      "emoji": "🖥️",
+      "ex": "There are ten computers in the computer room.",
+      "exTr": "Bilgisayar odasında on bilgisayar var.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "gym",
+      "tr": "spor salonu",
+      "emoji": "🏀",
+      "ex": "We have P.E. in the gym.",
+      "exTr": "Beden eğitimi dersini spor salonunda yaparız.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "headphones",
+      "tr": "kulaklık",
+      "emoji": "🎧",
+      "ex": "The computers have headphones.",
+      "exTr": "Bilgisayarların kulaklıkları var.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "soccer goal",
+      "tr": "futbol kalesi",
+      "emoji": "🥅",
+      "ex": "We have two soccer goals on the field.",
+      "exTr": "Sahada iki futbol kalemiz var.",
+      "lesson": 6,
+      "src": "book"
+    },
+    {
+      "en": "crayons",
+      "tr": "pastel boya",
+      "emoji": "🖍️",
+      "ex": "We have crayons in the art room.",
+      "exTr": "Resim odasında pastel boyalarımız var.",
+      "lesson": 6,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "What do we have on Monday? We have English.",
+      "tr": "Pazartesi hangi dersimiz var? İngilizce dersimiz var."
+    },
+    {
+      "en": "When do we have P.E.? We have P.E. on Thursday.",
+      "tr": "Beden eğitimi dersimiz ne zaman? Perşembe günü."
+    },
+    {
+      "en": "These are our P.E. bags.",
+      "tr": "Bunlar bizim beden eğitimi çantalarımız."
+    },
+    {
+      "en": "You can wear their clothes.",
+      "tr": "Onların kıyafetlerini giyebilirsin."
+    },
+    {
+      "en": "Don't forget these.",
+      "tr": "Bunları unutma."
+    },
+    {
+      "en": "It's time for soccer.",
+      "tr": "Futbol zamanı."
+    },
+    {
+      "en": "Thank you very much!",
+      "tr": "Çok teşekkür ederim!"
+    },
+    {
+      "en": "What do we have in the art room? We have crayons.",
+      "tr": "Resim odasında neyimiz var? Pastel boyalarımız var."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b2-u05-g1",
+      "title": "What / When do we have ...? We have ...",
+      "explainTr": "Hangi dersimiz olduğunu sormak için 'What do we have ...?', ne zaman olduğunu sormak için 'When do we have ...?' deriz. Cevap 'We have ...' ile başlar.",
+      "explainAr": "نسأل عن الحصة بـ What do we have ...? وعن موعدها بـ When do we have ...? والجواب We have ...",
+      "rule": "What do we have on + day? · When do we have + subject? · We have ... on + day.",
+      "examples": [
+        {
+          "en": "What do we have on Monday?",
+          "tr": "Pazartesi hangi dersimiz var?",
+          "hl": [
+            [
+              "What",
+              "q"
+            ],
+            [
+              "do",
+              "key"
+            ],
+            [
+              "we",
+              "pron"
+            ],
+            [
+              "have",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "We have English.",
+          "tr": "İngilizce dersimiz var.",
+          "hl": [
+            [
+              "We",
+              "pron"
+            ],
+            [
+              "have",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "When do we have P.E.?",
+          "tr": "Beden eğitimi dersimiz ne zaman?",
+          "hl": [
+            [
+              "When",
+              "q"
+            ],
+            [
+              "do",
+              "key"
+            ],
+            [
+              "we",
+              "pron"
+            ],
+            [
+              "have",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "We have P.E. on Thursday.",
+          "tr": "Perşembe beden eğitimi dersimiz var.",
+          "hl": [
+            [
+              "We",
+              "pron"
+            ],
+            [
+              "have",
+              "verb"
+            ],
+            [
+              "on Thursday",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "___ do we have on Tuesday? We have science.",
+          "options": [
+            "What",
+            "When",
+            "Where"
+          ],
+          "answer": "What",
+          "tr": "Salı hangi dersimiz var? Fen dersimiz var."
+        },
+        {
+          "type": "choose",
+          "q": "___ do we have music? On Friday.",
+          "options": [
+            "When",
+            "What",
+            "Who"
+          ],
+          "answer": "When",
+          "tr": "Müzik dersimiz ne zaman? Cuma."
+        },
+        {
+          "type": "choose",
+          "q": "We have art ___ Wednesday.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "on",
+          "tr": "Çarşamba resim dersimiz var."
+        },
+        {
+          "type": "choose",
+          "q": "What ___ we have on Monday?",
+          "options": [
+            "do",
+            "does",
+            "are"
+          ],
+          "answer": "do",
+          "tr": "Pazartesi hangi dersimiz var?"
+        },
+        {
+          "type": "choose",
+          "q": "When do we have math? We ___ math on Monday.",
+          "options": [
+            "have",
+            "has",
+            "are"
+          ],
+          "answer": "have",
+          "tr": "Matematik ne zaman? Pazartesi matematiğimiz var."
+        },
+        {
+          "type": "choose",
+          "q": "Which is correct?",
+          "options": [
+            "We have P.E. on Thursday.",
+            "We have P.E. on thursday."
+          ],
+          "answer": "We have P.E. on Thursday."
+        },
+        {
+          "type": "order",
+          "words": [
+            "What",
+            "do",
+            "we",
+            "have",
+            "on",
+            "Friday",
+            "?"
+          ],
+          "answer": "What do we have on Friday?",
+          "tr": "Cuma hangi dersimiz var?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "When",
+            "do",
+            "we",
+            "have",
+            "English",
+            "?"
+          ],
+          "answer": "When do we have English?",
+          "tr": "İngilizce dersimiz ne zaman?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "We",
+            "have",
+            "music",
+            "on",
+            "Tuesday",
+            "."
+          ],
+          "answer": "We have music on Tuesday.",
+          "tr": "Salı müzik dersimiz var."
+        },
+        {
+          "type": "tf",
+          "q": "We have art.",
+          "emoji": "🎨",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "We have music.",
+          "emoji": "🔬",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "b2-u05-g2",
+      "title": "our / their",
+      "explainTr": "Bize ait olan şeyler için 'our' (bizim), başkalarına ait olan şeyler için 'their' (onların) deriz.",
+      "explainAr": "نقول our لما يخصّنا (لنا)، و their لما يخص الآخرين (لهم).",
+      "rule": "we → our · they → their",
+      "examples": [
+        {
+          "en": "These are our P.E. bags.",
+          "tr": "Bunlar bizim beden eğitimi çantalarımız.",
+          "hl": [
+            [
+              "our",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "You can wear their clothes.",
+          "tr": "Onların kıyafetlerini giyebilirsin.",
+          "hl": [
+            [
+              "their",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "This is our classroom.",
+          "tr": "Bu bizim sınıfımız.",
+          "hl": [
+            [
+              "our",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Those are their bikes.",
+          "tr": "Şunlar onların bisikletleri.",
+          "hl": [
+            [
+              "their",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "We have a new computer. It's ___ computer.",
+          "options": [
+            "our",
+            "their"
+          ],
+          "answer": "our",
+          "tr": "Yeni bir bilgisayarımız var. O bizim bilgisayarımız."
+        },
+        {
+          "type": "choose",
+          "q": "They have red bags. Those are ___ bags.",
+          "options": [
+            "their",
+            "our"
+          ],
+          "answer": "their",
+          "tr": "Onların kırmızı çantaları var. Şunlar onların çantaları."
+        },
+        {
+          "type": "choose",
+          "q": "Lily and I have a cat. It's ___ cat.",
+          "options": [
+            "our",
+            "their"
+          ],
+          "answer": "our",
+          "tr": "Lily'nin ve benim bir kedimiz var. O bizim kedimiz."
+        },
+        {
+          "type": "choose",
+          "q": "Sam and Tom have a ball. It's ___ ball.",
+          "options": [
+            "their",
+            "our"
+          ],
+          "answer": "their",
+          "tr": "Sam ile Tom'un bir topu var. O onların topu."
+        },
+        {
+          "type": "choose",
+          "q": "we → ___",
+          "options": [
+            "our",
+            "their",
+            "his"
+          ],
+          "answer": "our"
+        },
+        {
+          "type": "choose",
+          "q": "they → ___",
+          "options": [
+            "their",
+            "our",
+            "her"
+          ],
+          "answer": "their"
+        },
+        {
+          "type": "choose",
+          "q": "This is ___ teacher, Mr. Brown. (we)",
+          "options": [
+            "our",
+            "their"
+          ],
+          "answer": "our",
+          "tr": "Bu bizim öğretmenimiz, Bay Brown."
+        },
+        {
+          "type": "order",
+          "words": [
+            "These",
+            "are",
+            "our",
+            "T-shirts",
+            "."
+          ],
+          "answer": "These are our T-shirts.",
+          "tr": "Bunlar bizim tişörtlerimiz."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Those",
+            "are",
+            "their",
+            "crayons",
+            "."
+          ],
+          "answer": "Those are their crayons.",
+          "tr": "Şunlar onların pastel boyaları."
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "blend",
+    "title": "Consonant blends: dr, tr, cr",
+    "titleTr": "Ünsüz birleşimleri: dr, tr, cr",
+    "focus": [
+      {
+        "g": "dr",
+        "name": "d-r",
+        "sound": "/dr/",
+        "words": [
+          "drum",
+          "dress",
+          "draw",
+          "drink"
+        ],
+        "tip": "d ve r'yi araya ses koymadan birleştir: dram (dıram deme)."
+      },
+      {
+        "g": "tr",
+        "name": "t-r",
+        "sound": "/tr/",
+        "words": [
+          "truck",
+          "tree",
+          "train",
+          "trip"
+        ],
+        "tip": "t ve r'yi hızlıca birleştir: tri (tree)."
+      },
+      {
+        "g": "cr",
+        "name": "c-r",
+        "sound": "/kr/",
+        "words": [
+          "crayon",
+          "crab",
+          "cry",
+          "crown"
+        ],
+        "tip": "c burada k gibi okunur: kreyon (crayon)."
+      }
+    ],
+    "chant": [
+      "Drum, drum, I can play the drum!",
+      "Truck, truck, under the tree.",
+      "Crab, crab, draw it with a crayon,",
+      "Dr, tr, cr, one, two, three!"
+    ],
+    "minimalPairs": [
+      [
+        "drip",
+        "dip"
+      ],
+      [
+        "tree",
+        "three"
+      ],
+      [
+        "crab",
+        "cab"
+      ],
+      [
+        "truck",
+        "tuck"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "Our new schedule",
+    "lines": [
+      {
+        "who": "Sam",
+        "en": "Lily, what do we have on Monday?",
+        "tr": "Lily, pazartesi hangi dersimiz var?"
+      },
+      {
+        "who": "Lily",
+        "en": "We have math. Then we have English.",
+        "tr": "Matematik var. Sonra İngilizce var."
+      },
+      {
+        "who": "Sam",
+        "en": "When do we have P.E.?",
+        "tr": "Beden eğitimi dersimiz ne zaman?"
+      },
+      {
+        "who": "Lily",
+        "en": "We have P.E. on Wednesday, in the gym.",
+        "tr": "Çarşamba, spor salonunda."
+      },
+      {
+        "who": "Sam",
+        "en": "Oh good! I love P.E. And when do we have art?",
+        "tr": "Ah güzel! Beden eğitimini çok severim. Peki resim dersimiz ne zaman?"
+      },
+      {
+        "who": "Lily",
+        "en": "On Friday. Look, these are our new crayons.",
+        "tr": "Cuma günü. Bak, bunlar bizim yeni pastel boyalarımız."
+      },
+      {
+        "who": "Mr. Brown",
+        "en": "And those are their crayons. They're for class 2B.",
+        "tr": "Şunlar da onların pastel boyaları. 2B sınıfı için."
+      },
+      {
+        "who": "Sam",
+        "en": "OK, Mr. Brown. Thank you very much!",
+        "tr": "Tamam Bay Brown. Çok teşekkür ederiz!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What do they have on Monday?",
+        "options": [
+          "math and English",
+          "P.E. and art",
+          "science and music"
+        ],
+        "answer": "math and English"
+      },
+      {
+        "type": "mcq",
+        "q": "When do they have P.E.?",
+        "options": [
+          "on Wednesday",
+          "on Monday",
+          "on Friday"
+        ],
+        "answer": "on Wednesday"
+      },
+      {
+        "type": "tf",
+        "q": "They have art on Friday.",
+        "answer": true
+      },
+      {
+        "type": "who",
+        "q": "Who says 'Those are their crayons.'?",
+        "options": [
+          "Mr. Brown",
+          "Lily",
+          "Sam"
+        ],
+        "answer": "Mr. Brown"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Our music room",
+    "kind": "description",
+    "text": [
+      {
+        "en": "At our school we have a big music room.",
+        "tr": "Okulumuzda büyük bir müzik odası var."
+      },
+      {
+        "en": "It's downstairs, next to the gym.",
+        "tr": "Alt katta, spor salonunun yanında."
+      },
+      {
+        "en": "We have ten drums and a CD player.",
+        "tr": "On davulumuz ve bir CD çalarımız var."
+      },
+      {
+        "en": "There are lots of pictures on the walls.",
+        "tr": "Duvarlarda bir sürü resim var."
+      },
+      {
+        "en": "We can sing and play the drums here.",
+        "tr": "Burada şarkı söyleyip davul çalabiliriz."
+      },
+      {
+        "en": "We have headphones, so we can listen to music, too.",
+        "tr": "Kulaklıklarımız var, böylece müzik de dinleyebiliriz."
+      },
+      {
+        "en": "We have music every Monday and Thursday.",
+        "tr": "Her pazartesi ve perşembe müzik dersimiz var."
+      },
+      {
+        "en": "It's our favorite room!",
+        "tr": "Bu bizim en sevdiğimiz oda!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where is the music room?",
+        "options": [
+          "next to the gym",
+          "next to the art room",
+          "upstairs"
+        ],
+        "answer": "next to the gym"
+      },
+      {
+        "type": "complete",
+        "q": "They have ten ___.",
+        "options": [
+          "drums",
+          "computers",
+          "crayons"
+        ],
+        "answer": "drums"
+      },
+      {
+        "type": "tf",
+        "q": "There are lots of pictures on the walls.",
+        "answer": true
+      },
+      {
+        "type": "tf",
+        "q": "They have music on Monday and Friday.",
+        "answer": false
+      },
+      {
+        "type": "mcq",
+        "q": "What can they listen to with headphones?",
+        "options": [
+          "music",
+          "the teacher",
+          "the drums"
+        ],
+        "answer": "music"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write the days with capital letters.",
+      "promptTr": "Günleri büyük harfle yaz.",
+      "frame": "We have math on ___.",
+      "model": "We have math on Tuesday."
+    },
+    {
+      "prompt": "Write about your school subjects.",
+      "promptTr": "Okul derslerini yaz.",
+      "frame": "On Monday we have ___. On ___ we have ___.",
+      "model": "On Monday we have English. On Friday we have music."
+    },
+    {
+      "prompt": "Write about a room at your school.",
+      "promptTr": "Okulundaki bir odayı anlat.",
+      "frame": "In the ___ we have ___.",
+      "model": "In the art room we have crayons."
+    }
+  ],
+  "extras": [
+    {
+      "kind": "art",
+      "title": "Art Time! Self-portraits",
+      "pages": [
+        46,
+        47
+      ],
+      "phrases": [
+        {
+          "en": "artist",
+          "tr": "sanatçı"
+        },
+        {
+          "en": "hand mirror",
+          "tr": "el aynası"
+        },
+        {
+          "en": "skin",
+          "tr": "ten"
+        },
+        {
+          "en": "face",
+          "tr": "yüz"
+        },
+        {
+          "en": "background",
+          "tr": "arka plan"
+        },
+        {
+          "en": "A self-portrait is a picture you draw of yourself.",
+          "tr": "Otoportre, kendini çizdiğin bir resimdir."
+        },
+        {
+          "en": "This is my self-portrait. My hair is long. My eyes are blue.",
+          "tr": "Bu benim otoportrem. Saçım uzun. Gözlerim mavi."
+        },
+        {
+          "en": "Look in a mirror.",
+          "tr": "Aynaya bak."
+        }
+      ]
+    }
+  ],
+  "notes": "Reading (Lesson 5) is a school web page about a computer room; Lesson 6 speaking uses on the field / in the classroom / in the art room / in the computer room with soccer goals, board, crayons, computers. Art Time (p.46-47) follows this unit: self-portraits, project a self-portrait."
+}

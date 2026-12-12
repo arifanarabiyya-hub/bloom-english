@@ -1,0 +1,152 @@
+{
+  "id": "b1-u14",
+  "book": "b1",
+  "unit": 14,
+  "title": "Action Boy can run!",
+  "titleTr": "Action Boy koşabilir!",
+  "topic": "Verbs",
+  "topicTr": "Eylemler",
+  "pages": [102, 107],
+  "pdfPages": [103, 108],
+  "objectives": [
+    { "en": "I can name action words.", "tr": "Hareket bildiren kelimeleri söyleyebilirim." },
+    { "en": "I can say what someone can and can't do.", "tr": "Birinin neyi yapabildiğini ve yapamadığını söyleyebilirim." },
+    { "en": "I can ask 'Can he ...?' and answer.", "tr": "'... yapabilir mi?' diye sorup cevap verebilirim." },
+    { "en": "I can read words like dog, fox, log.", "tr": "dog, fox, log gibi kelimeleri okuyabilirim." }
+  ],
+  "words": [
+    { "en": "run", "tr": "koşmak", "emoji": "🏃", "ex": "I can run.", "exTr": "Koşabilirim.", "lesson": 1, "src": "book" },
+    { "en": "fly", "tr": "uçmak", "emoji": "🕊️", "ex": "Birds can fly.", "exTr": "Kuşlar uçabilir.", "lesson": 1, "src": "book" },
+    { "en": "walk", "tr": "yürümek", "emoji": "🚶", "ex": "Mia can walk.", "exTr": "Mia yürüyebilir.", "lesson": 1, "src": "book" },
+    { "en": "talk", "tr": "konuşmak", "emoji": "🗣️", "ex": "My teddy can't talk.", "exTr": "Oyuncak ayım konuşamaz.", "lesson": 1, "src": "book" },
+    { "en": "swim", "tr": "yüzmek", "emoji": "🏊", "ex": "Fish can swim.", "exTr": "Balıklar yüzebilir.", "lesson": 1, "src": "book" },
+    { "en": "climb", "tr": "tırmanmak", "emoji": "🧗", "ex": "Monkeys can climb.", "exTr": "Maymunlar tırmanabilir.", "lesson": 1, "src": "book" },
+    { "en": "write", "tr": "yazmak", "emoji": "✍️", "ex": "I can write my name.", "exTr": "Adımı yazabilirim.", "lesson": 3, "src": "book" },
+    { "en": "draw", "tr": "resim çizmek", "emoji": "🖍️", "ex": "She can draw a cat.", "exTr": "O bir kedi çizebilir.", "lesson": 3, "src": "book" },
+    { "en": "sing", "tr": "şarkı söylemek", "emoji": "🎤", "ex": "He can sing.", "exTr": "O şarkı söyleyebilir.", "lesson": 3, "src": "book" },
+    { "en": "dance", "tr": "dans etmek", "emoji": "💃", "ex": "Lily can dance.", "exTr": "Lily dans edebilir.", "lesson": 3, "src": "book" },
+    { "en": "cook", "tr": "yemek yapmak", "emoji": "🍳", "ex": "Mum can cook.", "exTr": "Annem yemek yapabilir.", "lesson": 3, "src": "book" }
+  ],
+  "sentences": [
+    { "en": "He can run.", "tr": "O koşabilir." },
+    { "en": "He can fly.", "tr": "O uçabilir." },
+    { "en": "He can't talk.", "tr": "O konuşamaz." },
+    { "en": "Can he play football?", "tr": "O futbol oynayabilir mi?" },
+    { "en": "Yes, he can.", "tr": "Evet, oynayabilir." },
+    { "en": "Can he talk? No, he can't.", "tr": "O konuşabilir mi? Hayır, konuşamaz." },
+    { "en": "Nice to meet you.", "tr": "Tanıştığımıza memnun oldum." },
+    { "en": "He's a toy.", "tr": "O bir oyuncak." },
+    { "en": "It's got four legs. It can run.", "tr": "Dört bacağı var. Koşabilir." },
+    { "en": "Is it a lion? Yes, it is.", "tr": "Aslan mı? Evet, aslan." }
+  ],
+  "grammar": [
+    {
+      "id": "b1-u14-g1",
+      "title": "He can / can't ...",
+      "explainTr": "Birinin yapabildiği şey için 'can', yapamadığı şey için 'can't' deriz. 'can'den sonra eylem gelir: He can fly.",
+      "explainAr": "نقول can لما يستطيع الشخص فعله، و can't لما لا يستطيع. ويأتي الفعل بعد can مثل He can fly.",
+      "rule": "can't = cannot · He can + fly · He can't + talk",
+      "examples": [
+        { "en": "He can fly.", "tr": "O uçabilir.", "hl": [["He", "pron"], ["can", "key"], ["fly", "verb"]] },
+        { "en": "He can't talk.", "tr": "O konuşamaz.", "hl": [["He", "pron"], ["can't", "neg"], ["talk", "verb"]] },
+        { "en": "I can swim.", "tr": "Yüzebilirim.", "hl": [["I", "pron"], ["can", "key"], ["swim", "verb"]] },
+        { "en": "She can't climb.", "tr": "O tırmanamaz.", "hl": [["She", "pron"], ["can't", "neg"], ["climb", "verb"]] }
+      ],
+      "items": [
+        { "type": "choose", "q": "A bird ___ fly. (✓)", "options": ["can", "can't"], "answer": "can", "tr": "Bir kuş uçabilir." },
+        { "type": "choose", "q": "A fish ___ walk. (✗)", "options": ["can't", "can"], "answer": "can't", "tr": "Bir balık yürüyemez." },
+        { "type": "choose", "q": "A monkey ___ climb. (✓)", "options": ["can", "can't"], "answer": "can", "tr": "Bir maymun tırmanabilir." },
+        { "type": "choose", "q": "My teddy ___ talk. (✗)", "options": ["can't", "can"], "answer": "can't", "tr": "Oyuncak ayım konuşamaz." },
+        { "type": "choose", "q": "He can ___.", "options": ["swim", "swims", "swimming"], "answer": "swim", "tr": "O yüzebilir." },
+        { "type": "choose", "q": "can't = ___", "options": ["cannot", "can", "can it"], "answer": "cannot", "tr": "can't = yapamaz" },
+        { "type": "order", "words": ["She", "can", "dance", "."], "answer": "She can dance.", "tr": "O dans edebilir." },
+        { "type": "order", "words": ["He", "can't", "fly", "."], "answer": "He can't fly.", "tr": "O uçamaz." },
+        { "type": "order", "words": ["I", "can", "write", "my", "name", "."], "answer": "I can write my name.", "tr": "Adımı yazabilirim." },
+        { "type": "tf", "q": "It can fly.", "emoji": "🕊️", "answer": true },
+        { "type": "tf", "q": "It can fly.", "emoji": "🐟", "answer": false }
+      ]
+    },
+    {
+      "id": "b1-u14-g2",
+      "title": "Can he ...? Yes, he can. / No, he can't.",
+      "explainTr": "Birinin bir şeyi yapıp yapamadığını sormak için cümleye 'Can' ile başlarız: Can he talk? Cevap: 'Yes, he can.' ya da 'No, he can't.'",
+      "explainAr": "لنسأل هل يستطيع شخص فعل شيء نبدأ بـ Can مثل ?Can he talk والجواب Yes, he can أو No, he can't.",
+      "rule": "Can he / she / it + verb? → Yes, he can. / No, he can't.",
+      "examples": [
+        { "en": "Can he play football?", "tr": "O futbol oynayabilir mi?", "hl": [["Can", "q"], ["he", "pron"], ["play", "verb"]] },
+        { "en": "Yes, he can.", "tr": "Evet, oynayabilir.", "hl": [["he", "pron"], ["can", "key"]] },
+        { "en": "Can he talk?", "tr": "O konuşabilir mi?", "hl": [["Can", "q"], ["he", "pron"], ["talk", "verb"]] },
+        { "en": "No, he can't.", "tr": "Hayır, konuşamaz.", "hl": [["he", "pron"], ["can't", "neg"]] },
+        { "en": "Can she swim? Yes, she can.", "tr": "O yüzebilir mi? Evet, yüzebilir.", "hl": [["Can", "q"], ["she", "pron"], ["swim", "verb"], ["can", "key"]] }
+      ],
+      "items": [
+        { "type": "choose", "q": "___ she swim? Yes, she can.", "options": ["Can", "Is", "Do"], "answer": "Can", "tr": "O yüzebilir mi? Evet, yüzebilir." },
+        { "type": "choose", "q": "Can a fish walk? No, it ___.", "options": ["can't", "can", "isn't"], "answer": "can't", "tr": "Bir balık yürüyebilir mi? Hayır, yürüyemez." },
+        { "type": "choose", "q": "Can a bird fly? Yes, it ___.", "options": ["can", "can't", "is"], "answer": "can", "tr": "Bir kuş uçabilir mi? Evet, uçabilir." },
+        { "type": "choose", "q": "Can he sing? (✓)", "options": ["Yes, he can.", "No, he can't.", "Yes, he is."], "answer": "Yes, he can.", "tr": "O şarkı söyleyebilir mi? Evet, söyleyebilir." },
+        { "type": "choose", "q": "Can she fly? (✗)", "options": ["No, she can't.", "Yes, she can.", "No, she isn't."], "answer": "No, she can't.", "tr": "O uçabilir mi? Hayır, uçamaz." },
+        { "type": "order", "words": ["Can", "he", "climb", "?"], "answer": "Can he climb?", "tr": "O tırmanabilir mi?" },
+        { "type": "order", "words": ["Can", "she", "cook", "?"], "answer": "Can she cook?", "tr": "O yemek yapabilir mi?" },
+        { "type": "order", "words": ["No,", "he", "can't", "."], "answer": "No, he can't.", "tr": "Hayır, yapamaz." },
+        { "type": "tf", "q": "Can it swim? Yes, it can.", "emoji": "🐟", "answer": true }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "cvc",
+    "title": "CVC words: o",
+    "titleTr": "Üç harfli kelimeler: o",
+    "focus": [
+      { "g": "o", "name": "o", "sound": "/ɒ/", "words": ["dog", "fox", "log", "box", "hot"], "tip": "Ağzını yuvarlak aç, kısa bir 'o' sesi çıkar: o" }
+    ],
+    "chant": [
+      "Hot dog, hot dog, o, o, o!",
+      "A fox and a box, o, o, o!",
+      "Dog, fox, log — o, o, o!"
+    ],
+    "minimalPairs": [["dog", "dig"], ["log", "leg"], ["hot", "hat"]]
+  },
+  "dialogue": {
+    "title": "Super Cat",
+    "lines": [
+      { "who": "Sam", "en": "Look, Lily! This is my toy. Her name's Super Cat.", "tr": "Bak Lily! Bu benim oyuncağım. Adı Süper Kedi." },
+      { "who": "Lily", "en": "Can she fly?", "tr": "O uçabilir mi?" },
+      { "who": "Sam", "en": "Yes, she can! Look!", "tr": "Evet, uçabilir! Bak!" },
+      { "who": "Lily", "en": "Can she swim?", "tr": "Yüzebilir mi?" },
+      { "who": "Sam", "en": "No, she can't. She's a cat!", "tr": "Hayır, yüzemez. O bir kedi!" },
+      { "who": "Mia", "en": "Can she sing?", "tr": "Şarkı söyleyebilir mi?" },
+      { "who": "Sam", "en": "No, she can't. But she can dance!", "tr": "Hayır, söyleyemez. Ama dans edebilir!" }
+    ],
+    "questions": [
+      { "type": "mcq", "q": "Can Super Cat fly?", "options": ["Yes, she can.", "No, she can't."], "answer": "Yes, she can." },
+      { "type": "mcq", "q": "What can Super Cat do?", "options": ["fly and dance", "swim", "sing"], "answer": "fly and dance" },
+      { "type": "who", "q": "Who says 'Can she sing?'", "options": ["Mia", "Lily", "Sam"], "answer": "Mia" }
+    ]
+  },
+  "reading": {
+    "title": "What is it?",
+    "kind": "description",
+    "text": [
+      { "en": "This animal is brown and little.", "tr": "Bu hayvan kahverengi ve küçük." },
+      { "en": "It can climb.", "tr": "Tırmanabilir." },
+      { "en": "It can run.", "tr": "Koşabilir." },
+      { "en": "It can't fly.", "tr": "Uçamaz." },
+      { "en": "It can't talk.", "tr": "Konuşamaz." },
+      { "en": "It's a monkey!", "tr": "Bu bir maymun!" }
+    ],
+    "questions": [
+      { "type": "mcq", "q": "What animal is it?", "options": ["a monkey", "a parrot", "a fish"], "answer": "a monkey" },
+      { "type": "tf", "q": "It can climb.", "answer": true },
+      { "type": "tf", "q": "It can fly.", "answer": false },
+      { "type": "complete", "q": "This animal is brown and ___.", "options": ["little", "big", "tall"], "answer": "little" },
+      { "type": "mcq", "q": "What can't it do?", "options": ["talk", "run", "climb"], "answer": "talk" }
+    ]
+  },
+  "writing": [
+    { "prompt": "Write the short form.", "promptTr": "Kısa halini yaz.", "frame": "cannot = ___", "model": "can't" },
+    { "prompt": "Write what you can and can't do.", "promptTr": "Neyi yapabildiğini ve yapamadığını yaz.", "frame": "I can ___. I can't ___.", "model": "I can swim. I can't fly." },
+    { "prompt": "Write about an animal.", "promptTr": "Bir hayvanı anlat.", "frame": "It's a ___. It can ___. It can't ___.", "model": "It's a fish. It can swim. It can't walk." }
+  ],
+  "extras": [],
+  "notes": "All pages (PDF 103-108) readable. Skills reading: animal descriptions with can/can't; writing preparation: contraction can't = cannot."
+}

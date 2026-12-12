@@ -1,0 +1,962 @@
+{
+  "id": "b1-u07",
+  "book": "b1",
+  "unit": 7,
+  "title": "Are these his trousers?",
+  "titleTr": "Bunlar onun pantolonu mu?",
+  "topic": "My clothes",
+  "topicTr": "Kıyafetlerim",
+  "pages": [
+    52,
+    57
+  ],
+  "pdfPages": [
+    53,
+    58
+  ],
+  "objectives": [
+    {
+      "en": "I can name clothes.",
+      "tr": "Kıyafetlerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can use 'his' and 'her'.",
+      "tr": "'his' ve 'her' kelimelerini kullanabilirim."
+    },
+    {
+      "en": "I can ask 'Are these his socks?' and answer.",
+      "tr": "'Are these his socks?' diye sorup cevap verebilirim."
+    },
+    {
+      "en": "I can say the alphabet.",
+      "tr": "Alfabeyi söyleyebilirim."
+    },
+    {
+      "en": "I can say what colour my clothes are.",
+      "tr": "Kıyafetlerimin rengini söyleyebilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "dress",
+      "tr": "elbise",
+      "emoji": "👗",
+      "ex": "This is her dress.",
+      "exTr": "Bu onun elbisesi.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "socks",
+      "tr": "çorap",
+      "emoji": "🧦",
+      "ex": "These are his socks.",
+      "exTr": "Bunlar onun çorapları.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "T-shirt",
+      "tr": "tişört",
+      "emoji": "👕",
+      "ex": "This is my T-shirt.",
+      "exTr": "Bu benim tişörtüm.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "trousers",
+      "tr": "pantolon",
+      "emoji": "👖",
+      "ex": "Are these your trousers?",
+      "exTr": "Bu senin pantolonun mu?",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "shorts",
+      "tr": "şort",
+      "emoji": "🩳",
+      "ex": "These are his shorts.",
+      "exTr": "Bu onun şortu.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "shoes",
+      "tr": "ayakkabı",
+      "emoji": "👟",
+      "ex": "These are my shoes.",
+      "exTr": "Bunlar benim ayakkabılarım.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "coat",
+      "tr": "mont, palto",
+      "emoji": "🧥",
+      "ex": "This is her coat. It's red.",
+      "exTr": "Bu onun montu. Kırmızı.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "hat",
+      "tr": "şapka",
+      "emoji": "👒",
+      "ex": "This is his hat.",
+      "exTr": "Bu onun şapkası.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "cardigan",
+      "tr": "hırka",
+      "emoji": "",
+      "ex": "Is this your cardigan?",
+      "exTr": "Bu senin hırkan mı?",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "tracksuit",
+      "tr": "eşofman",
+      "emoji": "",
+      "ex": "This is my tracksuit.",
+      "exTr": "Bu benim eşofmanım.",
+      "lesson": 3,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "This is her dress.",
+      "tr": "Bu onun elbisesi."
+    },
+    {
+      "en": "These are his shorts.",
+      "tr": "Bu onun şortu."
+    },
+    {
+      "en": "Are these her socks?",
+      "tr": "Bunlar onun çorapları mı?"
+    },
+    {
+      "en": "Yes, they are.",
+      "tr": "Evet, öyle."
+    },
+    {
+      "en": "No, they aren't.",
+      "tr": "Hayır, değil."
+    },
+    {
+      "en": "What colour are these trousers?",
+      "tr": "Bu pantolon ne renk?"
+    },
+    {
+      "en": "They're pink.",
+      "tr": "Pembe."
+    },
+    {
+      "en": "What colour is this coat?",
+      "tr": "Bu mont ne renk?"
+    },
+    {
+      "en": "It's red.",
+      "tr": "Kırmızı."
+    },
+    {
+      "en": "Put it in his basket.",
+      "tr": "Onu onun sepetine koy."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-u07-g1",
+      "title": "his / her",
+      "explainTr": "Bir erkeğin ya da erkek çocuğun eşyası için 'his', bir kadının ya da kızın eşyası için 'her' deriz. Türkçede ikisi de 'onun' demektir.",
+      "explainAr": "نقول his لأشياء الولد أو الرجل (له)، و her لأشياء البنت أو المرأة (لها).",
+      "rule": "he → his · she → her",
+      "examples": [
+        {
+          "en": "This is her dress.",
+          "tr": "Bu onun elbisesi.",
+          "hl": [
+            [
+              "her",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "These are his shorts.",
+          "tr": "Bu onun şortu.",
+          "hl": [
+            [
+              "These are",
+              "be"
+            ],
+            [
+              "his",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "This is his T-shirt.",
+          "tr": "Bu onun tişörtü.",
+          "hl": [
+            [
+              "his",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "These are her shoes.",
+          "tr": "Bunlar onun ayakkabıları.",
+          "hl": [
+            [
+              "These are",
+              "be"
+            ],
+            [
+              "her",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "This is Lily. This is ___ dress.",
+          "options": [
+            "her",
+            "his"
+          ],
+          "answer": "her",
+          "tr": "Bu Lily. Bu onun elbisesi."
+        },
+        {
+          "type": "choose",
+          "q": "This is Sam. These are ___ socks.",
+          "options": [
+            "his",
+            "her"
+          ],
+          "answer": "his",
+          "tr": "Bu Sam. Bunlar onun çorapları."
+        },
+        {
+          "type": "choose",
+          "q": "This is Grandpa. This is ___ hat.",
+          "options": [
+            "his",
+            "her"
+          ],
+          "answer": "his",
+          "tr": "Bu dede. Bu onun şapkası."
+        },
+        {
+          "type": "choose",
+          "q": "This is Mum. This is ___ coat.",
+          "options": [
+            "her",
+            "his"
+          ],
+          "answer": "her",
+          "tr": "Bu annem. Bu onun montu."
+        },
+        {
+          "type": "choose",
+          "q": "This is my brother. These are ___ shoes.",
+          "options": [
+            "his",
+            "her"
+          ],
+          "answer": "his",
+          "tr": "Bu benim erkek kardeşim. Bunlar onun ayakkabıları."
+        },
+        {
+          "type": "choose",
+          "q": "This is Mia. ___ T-shirt is pink.",
+          "options": [
+            "Her",
+            "His"
+          ],
+          "answer": "Her",
+          "tr": "Bu Mia. Onun tişörtü pembe."
+        },
+        {
+          "type": "order",
+          "words": [
+            "This",
+            "is",
+            "her",
+            "cardigan",
+            "."
+          ],
+          "answer": "This is her cardigan.",
+          "tr": "Bu onun hırkası."
+        },
+        {
+          "type": "order",
+          "words": [
+            "These",
+            "are",
+            "his",
+            "trousers",
+            "."
+          ],
+          "answer": "These are his trousers.",
+          "tr": "Bu onun pantolonu."
+        }
+      ]
+    },
+    {
+      "id": "b1-u07-g2",
+      "title": "Are these ...? Yes, they are. / No, they aren't.",
+      "explainTr": "Birden fazla şey için 'Are these ...?' (Bunlar ... mı?) diye sorarız. Cevap: 'Yes, they are.' (Evet) ya da 'No, they aren't.' (Hayır).",
+      "explainAr": "نسأل عن أكثر من شيء بـ Are these ...? والجواب Yes, they are أو No, they aren't.",
+      "rule": "aren't = are not",
+      "examples": [
+        {
+          "en": "Are these her socks?",
+          "tr": "Bunlar onun çorapları mı?",
+          "hl": [
+            [
+              "Are",
+              "be"
+            ],
+            [
+              "these",
+              "key"
+            ],
+            [
+              "her",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Yes, they are.",
+          "tr": "Evet, öyle.",
+          "hl": [
+            [
+              "they",
+              "pron"
+            ],
+            [
+              "are",
+              "be"
+            ]
+          ]
+        },
+        {
+          "en": "Are these his trousers?",
+          "tr": "Bu onun pantolonu mu?",
+          "hl": [
+            [
+              "Are",
+              "be"
+            ],
+            [
+              "these",
+              "key"
+            ],
+            [
+              "his",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "No, they aren't.",
+          "tr": "Hayır, değil.",
+          "hl": [
+            [
+              "they",
+              "pron"
+            ],
+            [
+              "aren't",
+              "neg"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "___ these his shoes?",
+          "options": [
+            "Are",
+            "Is",
+            "What's"
+          ],
+          "answer": "Are",
+          "tr": "Bunlar onun ayakkabıları mı?"
+        },
+        {
+          "type": "choose",
+          "q": "Are these her socks? Yes, they ___.",
+          "options": [
+            "are",
+            "is",
+            "aren't"
+          ],
+          "answer": "are",
+          "tr": "Bunlar onun çorapları mı? Evet, öyle."
+        },
+        {
+          "type": "choose",
+          "q": "Are these his shorts? No, they ___.",
+          "options": [
+            "aren't",
+            "are",
+            "isn't"
+          ],
+          "answer": "aren't",
+          "tr": "Bu onun şortu mu? Hayır, değil."
+        },
+        {
+          "type": "choose",
+          "q": "___ this your coat? Yes, it is.",
+          "options": [
+            "Is",
+            "Are"
+          ],
+          "answer": "Is",
+          "tr": "Bu senin montun mu? Evet, öyle."
+        },
+        {
+          "type": "choose",
+          "q": "Are these your trousers? 👍",
+          "options": [
+            "Yes, they are.",
+            "No, they aren't.",
+            "Yes, it is."
+          ],
+          "answer": "Yes, they are."
+        },
+        {
+          "type": "tf",
+          "q": "These are socks.",
+          "emoji": "🧦",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "These are shorts.",
+          "emoji": "👖",
+          "answer": false
+        },
+        {
+          "type": "order",
+          "words": [
+            "Are",
+            "these",
+            "his",
+            "trousers",
+            "?"
+          ],
+          "answer": "Are these his trousers?",
+          "tr": "Bu onun pantolonu mu?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "No,",
+            "they",
+            "aren't",
+            "."
+          ],
+          "answer": "No, they aren't.",
+          "tr": "Hayır, değil."
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "initial",
+    "title": "The alphabet",
+    "titleTr": "Alfabe",
+    "focus": [
+      {
+        "g": "a",
+        "name": "ay",
+        "sound": "/æ/",
+        "words": [
+          "apple",
+          "ant",
+          "and"
+        ],
+        "tip": "Harfin adı 'ey' diye okunur."
+      },
+      {
+        "g": "b",
+        "name": "bee",
+        "sound": "/b/",
+        "words": [
+          "bird",
+          "bag",
+          "ball"
+        ],
+        "tip": "Harfin adı 'bi' diye okunur."
+      },
+      {
+        "g": "c",
+        "name": "see",
+        "sound": "/k/",
+        "words": [
+          "cat",
+          "car",
+          "coat"
+        ],
+        "tip": "Harfin adı 'si' diye okunur."
+      },
+      {
+        "g": "d",
+        "name": "dee",
+        "sound": "/d/",
+        "words": [
+          "dog",
+          "doll",
+          "dress"
+        ],
+        "tip": "Harfin adı 'di' diye okunur."
+      },
+      {
+        "g": "e",
+        "name": "ee",
+        "sound": "/e/",
+        "words": [
+          "egg",
+          "elephant",
+          "elf"
+        ],
+        "tip": "Harfin adı 'i' diye okunur."
+      },
+      {
+        "g": "f",
+        "name": "ef",
+        "sound": "/f/",
+        "words": [
+          "fig",
+          "fish",
+          "face"
+        ],
+        "tip": "Harfin adı 'ef' diye okunur."
+      },
+      {
+        "g": "g",
+        "name": "jee",
+        "sound": "/g/",
+        "words": [
+          "goat",
+          "game",
+          "green"
+        ],
+        "tip": "Harfin adı 'ci' diye okunur."
+      },
+      {
+        "g": "h",
+        "name": "aitch",
+        "sound": "/h/",
+        "words": [
+          "hat",
+          "hand",
+          "hello"
+        ],
+        "tip": "Harfin adı 'eyç' diye okunur."
+      },
+      {
+        "g": "i",
+        "name": "eye",
+        "sound": "/ɪ/",
+        "words": [
+          "ink",
+          "in",
+          "it"
+        ],
+        "tip": "Harfin adı 'ay' diye okunur."
+      },
+      {
+        "g": "j",
+        "name": "jay",
+        "sound": "/dʒ/",
+        "words": [
+          "jam",
+          "jump",
+          "juice"
+        ],
+        "tip": "Harfin adı 'cey' diye okunur."
+      },
+      {
+        "g": "k",
+        "name": "kay",
+        "sound": "/k/",
+        "words": [
+          "kite",
+          "king",
+          "key"
+        ],
+        "tip": "Harfin adı 'key' diye okunur."
+      },
+      {
+        "g": "l",
+        "name": "el",
+        "sound": "/l/",
+        "words": [
+          "lion",
+          "leg",
+          "lemon"
+        ],
+        "tip": "Harfin adı 'el' diye okunur."
+      },
+      {
+        "g": "m",
+        "name": "em",
+        "sound": "/m/",
+        "words": [
+          "mum",
+          "man",
+          "map"
+        ],
+        "tip": "Harfin adı 'em' diye okunur."
+      },
+      {
+        "g": "n",
+        "name": "en",
+        "sound": "/n/",
+        "words": [
+          "nurse",
+          "nose",
+          "net"
+        ],
+        "tip": "Harfin adı 'en' diye okunur."
+      },
+      {
+        "g": "o",
+        "name": "oh",
+        "sound": "/ɒ/",
+        "words": [
+          "orange",
+          "on",
+          "octopus"
+        ],
+        "tip": "Harfin adı 'ou' diye okunur."
+      },
+      {
+        "g": "p",
+        "name": "pee",
+        "sound": "/p/",
+        "words": [
+          "pen",
+          "pink",
+          "pencil"
+        ],
+        "tip": "Harfin adı 'pi' diye okunur."
+      },
+      {
+        "g": "q",
+        "name": "kyoo",
+        "sound": "/kw/",
+        "words": [
+          "queen",
+          "quiz",
+          "quiet"
+        ],
+        "tip": "Harfin adı 'kyu' diye okunur."
+      },
+      {
+        "g": "r",
+        "name": "ar",
+        "sound": "/r/",
+        "words": [
+          "rabbit",
+          "red",
+          "ruler"
+        ],
+        "tip": "Harfin adı 'ar' diye okunur."
+      },
+      {
+        "g": "s",
+        "name": "es",
+        "sound": "/s/",
+        "words": [
+          "sofa",
+          "socks",
+          "six"
+        ],
+        "tip": "Harfin adı 'es' diye okunur."
+      },
+      {
+        "g": "t",
+        "name": "tee",
+        "sound": "/t/",
+        "words": [
+          "teddy",
+          "T-shirt",
+          "tree"
+        ],
+        "tip": "Harfin adı 'ti' diye okunur."
+      },
+      {
+        "g": "u",
+        "name": "yoo",
+        "sound": "/ʌ/",
+        "words": [
+          "umbrella",
+          "uncle",
+          "under"
+        ],
+        "tip": "Harfin adı 'yu' diye okunur."
+      },
+      {
+        "g": "v",
+        "name": "vee",
+        "sound": "/v/",
+        "words": [
+          "van",
+          "vet",
+          "vest"
+        ],
+        "tip": "Harfin adı 'vi' diye okunur."
+      },
+      {
+        "g": "w",
+        "name": "double-u",
+        "sound": "/w/",
+        "words": [
+          "window",
+          "web",
+          "wet"
+        ],
+        "tip": "Harfin adı 'dabıl yu' diye okunur."
+      },
+      {
+        "g": "x",
+        "name": "ex",
+        "sound": "/ks/",
+        "words": [
+          "box",
+          "fox",
+          "six"
+        ],
+        "tip": "Harfin adı 'eks' diye okunur. x çoğunlukla kelimenin sonunda duyulur: bo-ks, fo-ks.",
+        "pos": "final"
+      },
+      {
+        "g": "y",
+        "name": "why",
+        "sound": "/j/",
+        "words": [
+          "yo-yo",
+          "yellow",
+          "yes"
+        ],
+        "tip": "Harfin adı 'uay' diye okunur (w sesiyle). Kelimenin başında 'y' sesi verir: yes."
+      },
+      {
+        "g": "z",
+        "name": "zed",
+        "sound": "/z/",
+        "words": [
+          "zebra",
+          "zoo",
+          "zip"
+        ],
+        "tip": "İngiliz İngilizcesinde harfin adı 'zed' diye okunur."
+      }
+    ],
+    "chant": [
+      "A, B, C, D, E, F, G,",
+      "H, I, J, K, sing with me!",
+      "L, M, N, O, P, Q, R, S, T, U, V,",
+      "W, X, Y and Z!"
+    ],
+    "minimalPairs": []
+  },
+  "dialogue": {
+    "title": "Are these your socks?",
+    "lines": [
+      {
+        "who": "Lily",
+        "en": "Sam, are these your socks?",
+        "tr": "Sam, bunlar senin çorapların mı?"
+      },
+      {
+        "who": "Sam",
+        "en": "No, they aren't. They're Mia's socks.",
+        "tr": "Hayır, değil. Onlar Mia'nın çorapları."
+      },
+      {
+        "who": "Lily",
+        "en": "Mia, are these your socks?",
+        "tr": "Mia, bunlar senin çorapların mı?"
+      },
+      {
+        "who": "Mia",
+        "en": "Yes, they are! They're pink.",
+        "tr": "Evet, benim! Pembeler."
+      },
+      {
+        "who": "Sam",
+        "en": "Lily, is this your hat?",
+        "tr": "Lily, bu senin şapkan mı?"
+      },
+      {
+        "who": "Lily",
+        "en": "Yes, it is. Thank you, Sam.",
+        "tr": "Evet, benim. Teşekkürler, Sam."
+      },
+      {
+        "who": "Mia",
+        "en": "And these are Sam's shoes!",
+        "tr": "Bunlar da Sam'in ayakkabıları!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "The socks are ___.",
+        "options": [
+          "pink",
+          "blue",
+          "green"
+        ],
+        "answer": "pink"
+      },
+      {
+        "type": "mcq",
+        "q": "They're ___ socks.",
+        "options": [
+          "Mia's",
+          "Sam's",
+          "Lily's"
+        ],
+        "answer": "Mia's"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'Lily, is this your hat?'?",
+        "options": [
+          "Sam",
+          "Lily",
+          "Mia"
+        ],
+        "answer": "Sam"
+      },
+      {
+        "type": "mcq",
+        "q": "It's ___ hat.",
+        "options": [
+          "Lily's",
+          "Sam's",
+          "Mia's"
+        ],
+        "answer": "Lily's"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Where's Sam's tracksuit?",
+    "kind": "story",
+    "text": [
+      {
+        "en": "Sam's tracksuit is green.",
+        "tr": "Sam'in eşofmanı yeşil."
+      },
+      {
+        "en": "Where's Sam's tracksuit? It isn't in his bag.",
+        "tr": "Sam'in eşofmanı nerede? Çantasında değil."
+      },
+      {
+        "en": "Is it under the sofa? No, it isn't.",
+        "tr": "Kanepenin altında mı? Hayır, değil."
+      },
+      {
+        "en": "Look! Mia's teddy is in a green tracksuit!",
+        "tr": "Bak! Mia'nın oyuncak ayısı yeşil bir eşofman giymiş!"
+      },
+      {
+        "en": "Oh, Mia! That's Sam's tracksuit!",
+        "tr": "Ah Mia! O, Sam'in eşofmanı!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "complete",
+        "q": "Sam's tracksuit is ___.",
+        "options": [
+          "green",
+          "red",
+          "blue"
+        ],
+        "answer": "green"
+      },
+      {
+        "type": "tf",
+        "q": "The tracksuit is in Sam's bag.",
+        "answer": false
+      },
+      {
+        "type": "tf",
+        "q": "Mia's teddy is in Sam's tracksuit.",
+        "answer": true
+      },
+      {
+        "type": "mcq",
+        "q": "Where's Sam's tracksuit?",
+        "options": [
+          "on Mia's teddy",
+          "under the sofa",
+          "in Sam's bag"
+        ],
+        "answer": "on Mia's teddy"
+      },
+      {
+        "type": "complete",
+        "q": "It's ___ teddy.",
+        "options": [
+          "Mia's",
+          "Sam's",
+          "Lily's"
+        ],
+        "answer": "Mia's"
+      },
+      {
+        "type": "order",
+        "items": [
+          "Where's Sam's tracksuit?",
+          "Is it under the sofa?",
+          "Look! Mia's teddy is in a green tracksuit!"
+        ]
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write the short form: What is this?",
+      "promptTr": "Kısa biçimini yaz: What is this?",
+      "frame": "___ this?",
+      "model": "What's this?"
+    },
+    {
+      "prompt": "Write the short form: It is my hat.",
+      "promptTr": "Kısa biçimini yaz: It is my hat.",
+      "frame": "___ my hat.",
+      "model": "It's my hat."
+    },
+    {
+      "prompt": "Write about your favourite clothes.",
+      "promptTr": "En sevdiğin kıyafeti anlat.",
+      "frame": "This is my favourite ___. It's ___.",
+      "model": "This is my favourite T-shirt. It's yellow."
+    }
+  ],
+  "extras": [],
+  "notes": "Lesson 1 words: dress, socks, T-shirt, trousers, shorts. Lesson 3 (song 'Every day!') words: shoes, coat, hat, cardigan, tracksuit. Lesson 4 phonics is the whole alphabet (letter names and order, ABC song), so phonics.type is 'other' and all 26 letters are listed. Lesson 5 is a caption story (Max likes orange clothes). Speaking: What colour are these trousers? They're pink. / What colour is this coat? It's red. Writing skill: contractions with 's (What's, Where's, It's, She's, He's). 'Put it in his basket.' is from the Lesson 1 story. All pages readable."
+}

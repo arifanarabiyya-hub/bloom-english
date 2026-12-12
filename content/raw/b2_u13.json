@@ -1,0 +1,644 @@
+{
+  "id": "b2-u13",
+  "book": "b2",
+  "unit": 13,
+  "title": "Look at all the animals!",
+  "titleTr": "Şu hayvanlara bak!",
+  "topic": "Farm animals; Adjectives",
+  "topicTr": "Çiftlik hayvanları; Sıfatlar",
+  "pages": [
+    104,
+    111
+  ],
+  "pdfPages": [
+    105,
+    112
+  ],
+  "objectives": [
+    {
+      "en": "I can name farm animals.",
+      "tr": "Çiftlik hayvanlarının adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can compare two things: bigger, smaller, taller, shorter.",
+      "tr": "İki şeyi karşılaştırabilirim: daha büyük, daha küçük, daha uzun, daha kısa."
+    },
+    {
+      "en": "I can describe animals: loud, quiet, fast, slow.",
+      "tr": "Hayvanları anlatabilirim: gürültülü, sessiz, hızlı, yavaş."
+    },
+    {
+      "en": "I can read words with ee.",
+      "tr": "ee harfli kelimeleri okuyabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "cow",
+      "tr": "inek",
+      "emoji": "🐄",
+      "ex": "The cow is black and white.",
+      "exTr": "İnek siyah beyaz.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "goat",
+      "tr": "keçi",
+      "emoji": "🐐",
+      "ex": "The goat is hungry.",
+      "exTr": "Keçi aç.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "horse",
+      "tr": "at",
+      "emoji": "🐴",
+      "ex": "I can ride a horse.",
+      "exTr": "Ata binebilirim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "sheep",
+      "tr": "koyun",
+      "emoji": "🐑",
+      "ex": "There are ten sheep on the farm.",
+      "exTr": "Çiftlikte on koyun var.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "donkey",
+      "tr": "eşek",
+      "emoji": "🫏",
+      "ex": "The donkey is gray.",
+      "exTr": "Eşek gri.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "goose",
+      "tr": "kaz",
+      "emoji": "🪿",
+      "ex": "The goose is white.",
+      "exTr": "Kaz beyaz.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "loud",
+      "tr": "gürültülü, yüksek sesli",
+      "emoji": "📢",
+      "ex": "The goose is loud.",
+      "exTr": "Kaz çok gürültülü.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "quiet",
+      "tr": "sessiz",
+      "emoji": "🤫",
+      "ex": "Be quiet, please.",
+      "exTr": "Sessiz olun, lütfen.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "fast",
+      "tr": "hızlı",
+      "emoji": "⚡",
+      "ex": "The horse is fast.",
+      "exTr": "At hızlı.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "slow",
+      "tr": "yavaş",
+      "emoji": "🐢",
+      "ex": "The cow is slow.",
+      "exTr": "İnek yavaş.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "friendly",
+      "tr": "cana yakın, dost canlısı",
+      "emoji": "😊",
+      "ex": "The dog is friendly.",
+      "exTr": "Köpek cana yakın.",
+      "lesson": 6,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Look at all the animals!",
+      "tr": "Şu hayvanlara bak!"
+    },
+    {
+      "en": "This cow is bigger than that cow.",
+      "tr": "Bu inek şu inekten daha büyük."
+    },
+    {
+      "en": "This sheep is smaller than that sheep.",
+      "tr": "Bu koyun şu koyundan daha küçük."
+    },
+    {
+      "en": "The boy is shorter than the girl.",
+      "tr": "Oğlan kızdan daha kısa."
+    },
+    {
+      "en": "The girl is taller than the boy.",
+      "tr": "Kız oğlandan daha uzun."
+    },
+    {
+      "en": "The horse is faster than the goat.",
+      "tr": "At keçiden daha hızlı."
+    },
+    {
+      "en": "It's nervous. What is it?",
+      "tr": "Tedirgin. Bu ne?"
+    },
+    {
+      "en": "It's the horse.",
+      "tr": "Bu at."
+    },
+    {
+      "en": "This is a cow and this is a goat.",
+      "tr": "Bu bir inek, bu da bir keçi."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b2-u13-g1",
+      "title": "Comparatives: bigger / smaller / taller / shorter than",
+      "explainTr": "İki şeyi karşılaştırırken big, small gibi kelimelerin sonuna -er ekleriz ve 'than' (-den/-dan) deriz: 'The cow is bigger than the goat.' big kelimesi 'bigger' olur.",
+      "explainAr": "للمقارنة بين شيئين نضيف er إلى الصفة ونقول than: The cow is bigger than the goat. وكلمة big تصبح bigger.",
+      "rule": "small → smaller than · tall → taller than · short → shorter than · big → bigger than",
+      "examples": [
+        {
+          "en": "This cow is bigger than that cow.",
+          "tr": "Bu inek şu inekten daha büyük.",
+          "hl": [
+            [
+              "is",
+              "be"
+            ],
+            [
+              "bigger than",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "This sheep is smaller than that sheep.",
+          "tr": "Bu koyun şu koyundan daha küçük.",
+          "hl": [
+            [
+              "is",
+              "be"
+            ],
+            [
+              "smaller than",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "The girl is taller than the boy.",
+          "tr": "Kız oğlandan daha uzun.",
+          "hl": [
+            [
+              "is",
+              "be"
+            ],
+            [
+              "taller than",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "The goose is louder than the hen.",
+          "tr": "Kaz tavuktan daha gürültülü.",
+          "hl": [
+            [
+              "is",
+              "be"
+            ],
+            [
+              "louder than",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "The horse is ___ than the goat.",
+          "options": [
+            "bigger",
+            "big",
+            "biger"
+          ],
+          "answer": "bigger",
+          "tr": "At keçiden daha büyük."
+        },
+        {
+          "type": "choose",
+          "q": "The goat is smaller ___ the cow.",
+          "options": [
+            "than",
+            "that",
+            "then"
+          ],
+          "answer": "than",
+          "tr": "Keçi inekten daha küçük."
+        },
+        {
+          "type": "choose",
+          "q": "Dad is ___ than me.",
+          "options": [
+            "taller",
+            "tall",
+            "tallest"
+          ],
+          "answer": "taller",
+          "tr": "Babam benden daha uzun."
+        },
+        {
+          "type": "choose",
+          "q": "A mouse is ___ than a horse.",
+          "options": [
+            "smaller",
+            "bigger",
+            "taller"
+          ],
+          "answer": "smaller",
+          "tr": "Fare attan daha küçük."
+        },
+        {
+          "type": "choose",
+          "q": "A cow is ___ than a sheep.",
+          "options": [
+            "bigger",
+            "smaller",
+            "shorter"
+          ],
+          "answer": "bigger",
+          "tr": "İnek koyundan daha büyük."
+        },
+        {
+          "type": "choose",
+          "q": "Lily is tall. Mia is little. Mia is ___ than Lily.",
+          "options": [
+            "shorter",
+            "taller",
+            "bigger"
+          ],
+          "answer": "shorter",
+          "tr": "Lily uzun. Mia küçük. Mia, Lily'den daha kısa."
+        },
+        {
+          "type": "choose",
+          "q": "A horse is ___ than a cow. 🐎",
+          "options": [
+            "faster",
+            "slower",
+            "smaller"
+          ],
+          "answer": "faster",
+          "tr": "At inekten daha hızlı."
+        },
+        {
+          "type": "order",
+          "words": [
+            "The",
+            "sheep",
+            "is",
+            "smaller",
+            "than",
+            "the",
+            "cow",
+            "."
+          ],
+          "answer": "The sheep is smaller than the cow.",
+          "tr": "Koyun inekten daha küçük."
+        },
+        {
+          "type": "order",
+          "words": [
+            "The",
+            "girl",
+            "is",
+            "taller",
+            "than",
+            "the",
+            "boy",
+            "."
+          ],
+          "answer": "The girl is taller than the boy.",
+          "tr": "Kız oğlandan daha uzun."
+        },
+        {
+          "type": "tf",
+          "q": "An elephant is smaller than a goat.",
+          "emoji": "🐘",
+          "answer": false
+        },
+        {
+          "type": "tf",
+          "q": "A goose is bigger than a mouse.",
+          "emoji": "🪿",
+          "answer": true
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "long-vowel",
+    "title": "Long vowels: ee",
+    "titleTr": "Uzun ünlüler: ee",
+    "focus": [
+      {
+        "g": "ee",
+        "name": "double e",
+        "sound": "/iː/",
+        "words": [
+          "tree",
+          "green",
+          "three",
+          "cheese",
+          "feet",
+          "sheep"
+        ],
+        "tip": "ee uzun bir 'ii' sesi verir: tree = 'trii', feet = 'fiit'."
+      }
+    ],
+    "chant": [
+      "Three green trees, see, see, see!",
+      "A sheep eats cheese under the tree.",
+      "Wash your feet, one, two, three!"
+    ],
+    "minimalPairs": [
+      [
+        "ship",
+        "sheep"
+      ],
+      [
+        "fit",
+        "feet"
+      ],
+      [
+        "sit",
+        "seat"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "At the farm",
+    "lines": [
+      {
+        "who": "Sam",
+        "en": "Look, Lily! A cow and a goat.",
+        "tr": "Bak Lily! Bir inek ve bir keçi."
+      },
+      {
+        "who": "Lily",
+        "en": "The cow is bigger than the goat.",
+        "tr": "İnek keçiden daha büyük."
+      },
+      {
+        "who": "Sam",
+        "en": "Yes. And the goat is smaller than the horse.",
+        "tr": "Evet. Keçi de attan daha küçük."
+      },
+      {
+        "who": "Mia",
+        "en": "Listen to the goose! It's loud!",
+        "tr": "Kazı dinleyin! Çok gürültülü!"
+      },
+      {
+        "who": "Lily",
+        "en": "Mia, you're taller than the goose!",
+        "tr": "Mia, sen kazdan daha uzunsun!"
+      },
+      {
+        "who": "Mia",
+        "en": "Yes! But I'm shorter than Sam.",
+        "tr": "Evet! Ama Sam'den daha kısayım."
+      },
+      {
+        "who": "Sam",
+        "en": "Look at the donkey. It's very slow.",
+        "tr": "Eşeğe bakın. Çok yavaş."
+      },
+      {
+        "who": "Lily",
+        "en": "And the horse is fast. It's faster than the donkey!",
+        "tr": "At da hızlı. Eşekten daha hızlı!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Which animal is bigger than the goat?",
+        "options": [
+          "the cow",
+          "the goose",
+          "Mia"
+        ],
+        "answer": "the cow"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'It's loud!'?",
+        "options": [
+          "Mia",
+          "Lily",
+          "Sam"
+        ],
+        "answer": "Mia"
+      },
+      {
+        "type": "mcq",
+        "q": "Which animal is slow?",
+        "options": [
+          "the donkey",
+          "the horse",
+          "the goose"
+        ],
+        "answer": "the donkey"
+      },
+      {
+        "type": "mcq",
+        "q": "Mia is shorter than ___.",
+        "options": [
+          "Sam",
+          "the goose",
+          "the goat"
+        ],
+        "answer": "Sam"
+      }
+    ]
+  },
+  "reading": {
+    "title": "A trip to Green Hill Farm",
+    "kind": "letter",
+    "text": [
+      {
+        "en": "Dear Parents,",
+        "tr": "Sevgili Veliler,"
+      },
+      {
+        "en": "Class 2B has a trip to Green Hill Farm on Friday.",
+        "tr": "2B sınıfının cuma günü Green Hill Çiftliği'ne bir gezisi var."
+      },
+      {
+        "en": "There are lots of animals on the farm: cows, sheep, goats, and horses.",
+        "tr": "Çiftlikte çok hayvan var: inekler, koyunlar, keçiler ve atlar."
+      },
+      {
+        "en": "The children can feed the goats and the sheep.",
+        "tr": "Çocuklar keçileri ve koyunları besleyebilir."
+      },
+      {
+        "en": "The farmer is very friendly.",
+        "tr": "Çiftçi çok cana yakın."
+      },
+      {
+        "en": "The bus goes at eight o'clock, so please come to school at seven forty-five.",
+        "tr": "Otobüs saat sekizde kalkıyor, bu yüzden lütfen sekize çeyrek kala okulda olun."
+      },
+      {
+        "en": "Please bring a lunchbox and boots.",
+        "tr": "Lütfen bir beslenme çantası ve bot getirin."
+      },
+      {
+        "en": "Best wishes, Mr. Brown",
+        "tr": "En iyi dileklerimle, Mr. Brown"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "When is the trip?",
+        "options": [
+          "on Friday",
+          "on Wednesday",
+          "on Monday"
+        ],
+        "answer": "on Friday"
+      },
+      {
+        "type": "tf",
+        "q": "The children can feed the goats.",
+        "answer": true
+      },
+      {
+        "type": "complete",
+        "q": "Please bring a lunchbox and ___.",
+        "options": [
+          "boots",
+          "a scarf",
+          "a kite"
+        ],
+        "answer": "boots"
+      },
+      {
+        "type": "mcq",
+        "q": "What time does the bus go?",
+        "options": [
+          "at eight o'clock",
+          "at seven forty-five",
+          "at nine o'clock"
+        ],
+        "answer": "at eight o'clock"
+      },
+      {
+        "type": "tf",
+        "q": "The farmer is scared.",
+        "answer": false
+      },
+      {
+        "type": "mcq",
+        "q": "Who writes the letter?",
+        "options": [
+          "Mr. Brown",
+          "the farmer",
+          "Lily"
+        ],
+        "answer": "Mr. Brown"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Join the two sentences with 'and'.",
+      "promptTr": "İki cümleyi 'and' ile birleştir.",
+      "frame": "This is a horse. This is a donkey. → This is a horse ___ this is a donkey.",
+      "model": "This is a horse and this is a donkey."
+    },
+    {
+      "prompt": "Compare two animals.",
+      "promptTr": "İki hayvanı karşılaştır.",
+      "frame": "The ___ is bigger than the ___. The ___ is faster than the ___.",
+      "model": "The horse is bigger than the sheep. The horse is faster than the cow."
+    },
+    {
+      "prompt": "Write about a visit to a farm.",
+      "promptTr": "Bir çiftlik gezisini anlat.",
+      "frame": "At the farm, there is a ___ and there are ___. The ___ is ___.",
+      "model": "At the farm, there is a donkey and there are three goats. The donkey is slow."
+    }
+  ],
+  "extras": [
+    {
+      "kind": "fluency",
+      "title": "Fluency Time! 5: At a party",
+      "pages": [
+        110,
+        111
+      ],
+      "phrases": [
+        {
+          "en": "Welcome to the party. Come in.",
+          "tr": "Partiye hoş geldin. İçeri gel."
+        },
+        {
+          "en": "This is for you.",
+          "tr": "Bu senin için."
+        },
+        {
+          "en": "Thank you.",
+          "tr": "Teşekkür ederim."
+        },
+        {
+          "en": "Everyone's in the living room.",
+          "tr": "Herkes oturma odasında."
+        },
+        {
+          "en": "Thank you for having me.",
+          "tr": "Beni ağırladığınız için teşekkürler."
+        },
+        {
+          "en": "You're welcome.",
+          "tr": "Rica ederim."
+        },
+        {
+          "en": "See you soon.",
+          "tr": "Yakında görüşürüz."
+        },
+        {
+          "en": "kitchen, dining room, living room, upstairs, downstairs",
+          "tr": "mutfak, yemek odası, oturma odası, üst kat, alt kat"
+        }
+      ]
+    }
+  ],
+  "notes": "Book pages 104-109 = Unit 13; 110-111 = Fluency Time 5 (At a party; craft: a present). Lesson 6 speaking box lists nervous, hungry, friendly, thirsty, hot, scared; nervous and scared were already taught in Unit 2 and hungry/thirsty/hot earlier, so only 'friendly' is added as a word. The song uses louder/faster than as further comparatives."
+}

@@ -1,0 +1,299 @@
+b1-u00: shared picture removed: Sunday (calendar)
+b1-u00: shared picture removed: Monday (calendar)
+b1-u00: shared picture removed: Tuesday (calendar)
+b1-u00: shared picture removed: Wednesday (calendar)
+b1-u00: shared picture removed: Thursday (calendar)
+b1-u00: shared picture removed: Friday (calendar)
+b1-u00: shared picture removed: Saturday (calendar)
+b1-u00: no picture: Sunday
+b1-u00: no picture: Monday
+b1-u00: no picture: Tuesday
+b1-u00: no picture: Wednesday
+b1-u00: no picture: Thursday
+b1-u00: no picture: Friday
+b1-u00: no picture: Saturday
+b1-u00: tf without picture dropped: I'm three.
+b1-u00: tf without picture dropped: I'm ten.
+b1-u01: no picture: rubber
+b1-u01: no picture: pencil case
+b1-u01: choose without gap What's this?
+b1-u01: choose without gap What's this?
+b1-u02: shared picture removed: toy (teddy-bear)
+b1-u02: no picture: toy
+b1-u02: choose without gap Is this your ball?
+b1-u02: choose without gap Is this your car?
+b1-u03: no picture: tail
+b1-u04: shared picture removed: pupil (child)
+b1-u04: shared picture removed: housewife (house)
+b1-u04: no picture: pupil
+b1-u04: no picture: housewife
+b1-u04: choose without gap Is he a fireman?
+b1-u04: choose without gap Is she a doctor?
+b1-u05: shared picture removed: pool (person-swimming)
+b1-u05: no picture: seesaw
+b1-u05: no picture: swing
+b1-u05: no picture: pool
+b1-u05: no picture: armbands
+b1-u05: no picture: climbing frame
+b1-u06: shared picture removed: mum (woman)
+b1-u06: shared picture removed: dad (man)
+b1-u06: shared picture removed: aunt (woman)
+b1-u06: shared picture removed: uncle (man)
+b1-u06: shared picture removed: cousin (child)
+b1-u06: no picture: mum
+b1-u06: no picture: dad
+b1-u06: no picture: aunt
+b1-u06: no picture: uncle
+b1-u06: no picture: cousin
+b1-u07: shared picture removed: cardigan (coat)
+b1-u07: no picture: cardigan
+b1-u07: no picture: tracksuit
+b1-u07: choose without gap Are these your trousers?
+b1-u08: shared picture removed: kitchen (cooking)
+b1-u08: shared picture removed: bedroom (bed)
+b1-u08: shared picture removed: garden (deciduous-tree)
+b1-u08: shared picture removed: front door (door)
+b1-u08: no picture: kitchen
+b1-u08: no picture: bedroom
+b1-u08: no picture: garden
+b1-u08: no picture: front door
+b1-u09: shared picture removed: drinks (beverage-box)
+b1-u09: no picture: drinks
+b1-u10: no picture: long
+b1-u10: no picture: short
+b1-u10: no picture: straight
+b1-u11: no picture: big
+b1-u11: no picture: tall
+b1-u11: no picture: little
+b1-u12: choose without gap Do you like bread?
+b1-u12: choose without gap Do you like carrots?
+b1-u13: no picture: rug
+b1-u13: no picture: cupboard
+b1-u13: no picture: shelf
+b1-u13: no picture: pillow
+b1-u13: no picture: blanket
+b1-u14: choose without gap Can he sing?
+b1-u14: choose without gap Can she fly?
+b1-u15: no picture: ice lolly
+b1-u15: no picture: spade
+b2-u00: shared picture removed: mom (woman)
+b2-u00: shared picture removed: dad (man)
+b2-u00: shared picture removed: brother (boy)
+b2-u00: shared picture removed: sister (girl)
+b2-u00: shared picture removed: aunt (woman)
+b2-u00: shared picture removed: uncle (man)
+b2-u00: shared picture removed: cousin (child)
+b2-u00: shared picture removed: Monday (calendar)
+b2-u00: shared picture removed: Tuesday (calendar)
+b2-u00: shared picture removed: Wednesday (calendar)
+b2-u00: shared picture removed: Thursday (calendar)
+b2-u00: shared picture removed: Friday (calendar)
+b2-u00: shared picture removed: Saturday (calendar)
+b2-u00: shared picture removed: Sunday (calendar)
+b2-u00: no picture: mom
+b2-u00: no picture: dad
+b2-u00: no picture: brother
+b2-u00: no picture: sister
+b2-u00: no picture: aunt
+b2-u00: no picture: uncle
+b2-u00: no picture: cousin
+b2-u00: no picture: long
+b2-u00: no picture: short
+b2-u00: no picture: curly
+b2-u00: no picture: straight
+b2-u00: no picture: Monday
+b2-u00: no picture: Tuesday
+b2-u00: no picture: Wednesday
+b2-u00: no picture: Thursday
+b2-u00: no picture: Friday
+b2-u00: no picture: Saturday
+b2-u00: no picture: Sunday
+b2-u00: choose without gap 10 + 3 = ?
+b2-u01: shared picture removed: classroom (school)
+b2-u01: shared picture removed: coat hook (coat)
+b2-u01: shared picture removed: pencil case (pencil)
+b2-u01: shared picture removed: poster (framed-picture)
+b2-u01: shared picture removed: drawers (file-cabinet)
+b2-u01: shared picture removed: swimming pool (person-swimming)
+b2-u01: no picture: classroom
+b2-u01: no picture: table
+b2-u01: no picture: coat hook
+b2-u01: no picture: pencil case
+b2-u01: no picture: board
+b2-u01: no picture: poster
+b2-u01: no picture: drawers
+b2-u01: no picture: swimming pool
+b2-u02: shared picture removed: thirsty (cup-with-straw)
+b2-u02: no picture: thirsty
+b2-u03: shared picture removed: play soccer (soccer-ball)
+b2-u03: no picture: play soccer
+b2-u03: no picture: swing
+b2-u04: shared picture removed: cheese sandwich (sandwich)
+b2-u04: no picture: cheese sandwich
+b2-u04: no picture: figs
+b2-u05: shared picture removed: art (artist-palette)
+b2-u05: shared picture removed: P.E. (person-cartwheeling)
+b2-u05: shared picture removed: school yard (school)
+b2-u05: no picture: art
+b2-u05: no picture: P.E.
+b2-u05: no picture: school yard
+b2-u05: choose without gap Which is correct?
+b2-u06: shared picture removed: visit my grandma (old-woman)
+b2-u06: shared picture removed: go swimming (person-swimming)
+b2-u06: shared picture removed: listen to music (headphone)
+b2-u06: shared picture removed: go to the park (deciduous-tree)
+b2-u06: shared picture removed: draw (pencil)
+b2-u06: no picture: visit my grandma
+b2-u06: no picture: go swimming
+b2-u06: no picture: listen to music
+b2-u06: no picture: go to the park
+b2-u06: no picture: draw
+b2-u07: shared picture removed: tie (necktie)
+b2-u07: no picture: tie
+b2-u08: shared picture removed: go to school (school)
+b2-u08: shared picture removed: have dinner (fork-and-knife-with-plate)
+b2-u08: shared picture removed: in the afternoon (sun)
+b2-u08: shared picture removed: have lunch (sandwich)
+b2-u08: shared picture removed: sink (rock)
+b2-u08: shared picture removed: air (balloon)
+b2-u08: no picture: go to school
+b2-u08: no picture: have dinner
+b2-u08: no picture: in the afternoon
+b2-u08: no picture: have lunch
+b2-u08: no picture: sink
+b2-u08: no picture: air
+b2-u09: choose without gap Does she work in a hospital?
+b2-u09: choose without gap Does he work in a zoo?
+b2-u10: shared picture removed: sunny (sun)
+b2-u10: shared picture removed: wear coats (coat)
+b2-u10: shared picture removed: go outside (deciduous-tree)
+b2-u10: shared picture removed: go ice skating (ice-skate)
+b2-u10: no picture: sunny
+b2-u10: no picture: wear coats
+b2-u10: no picture: go outside
+b2-u10: no picture: go ice skating
+b2-u11: shared picture removed: shirt (necktie)
+b2-u11: shared picture removed: pants (jeans)
+b2-u11: shared picture removed: bend (person-cartwheeling)
+b2-u11: no picture: skirt
+b2-u11: no picture: shirt
+b2-u11: no picture: pants
+b2-u11: no picture: bend
+b2-u12: shared picture removed: invitation (love-letter)
+b2-u12: shared picture removed: wash the car (automobile)
+b2-u12: no picture: invitation
+b2-u12: no picture: wash the car
+b2-u13: shared picture removed: friendly (smiling-face-with-smiling-eyes)
+b2-u13: no picture: friendly
+b2-u14: shared picture removed: bad (angry-face)
+b2-u14: shared picture removed: photo (framed-picture)
+b2-u14: no picture: bad
+b2-u14: no picture: dry
+b2-u14: no picture: fridge
+b2-u14: no picture: photo
+b2-u14: no picture: messy
+b2-u14: no picture: floor
+b2-u14: no picture: dirty
+b2-u15: shared picture removed: men (man)
+b2-u15: shared picture removed: women (woman)
+b2-u15: shared picture removed: children (child)
+b2-u15: no picture: men
+b2-u15: no picture: women
+b2-u15: no picture: children
+b3-u00: shared picture removed: sister (girl)
+b3-u00: shared picture removed: cousin (child)
+b3-u00: shared picture removed: January (snowflake)
+b3-u00: shared picture removed: March (seedling)
+b3-u00: shared picture removed: April (tulip)
+b3-u00: shared picture removed: June (sun)
+b3-u00: shared picture removed: September (backpack)
+b3-u00: no picture: sister
+b3-u00: no picture: cousin
+b3-u00: no picture: January
+b3-u00: no picture: March
+b3-u00: no picture: April
+b3-u00: no picture: June
+b3-u00: no picture: September
+b3-u01: shared picture removed: spring (tulip)
+b3-u01: shared picture removed: summer (sun)
+b3-u01: shared picture removed: autumn (fallen-leaf)
+b3-u01: shared picture removed: winter (snowflake)
+b3-u01: shared picture removed: season (fallen-leaf)
+b3-u01: no picture: spring
+b3-u01: no picture: summer
+b3-u01: no picture: autumn
+b3-u01: no picture: winter
+b3-u01: no picture: season
+b3-u02: shared picture removed: take photos (camera)
+b3-u02: no picture: take photos
+b3-u02: no picture: visit family
+b3-u03: shared picture removed: comics (books)
+b3-u03: no picture: comics
+b3-u04: shared picture removed: polluted (wastebasket)
+b3-u04: no picture: polluted
+b3-u04: no picture: ugly
+b3-u05: shared picture removed: funny (face-with-tears-of-joy)
+b3-u05: no picture: funny
+b3-u06: shared picture removed: brush my teeth (toothbrush)
+b3-u06: shared picture removed: have breakfast (bowl-with-spoon)
+b3-u06: shared picture removed: catch the bus (bus)
+b3-u06: shared picture removed: then (right-arrow)
+b3-u06: shared picture removed: every day (calendar)
+b3-u06: no picture: brush my teeth
+b3-u06: no picture: have breakfast
+b3-u06: no picture: catch the bus
+b3-u06: no picture: then
+b3-u06: no picture: every day
+b3-u07: shared picture removed: library (books)
+b3-u07: shared picture removed: shopping mall (shopping-bags)
+b3-u07: shared picture removed: sports centre (person-lifting-weights)
+b3-u07: shared picture removed: swimming pool (person-swimming)
+b3-u07: shared picture removed: play (performing-arts)
+b3-u07: shared picture removed: actor (performing-arts)
+b3-u07: no picture: library
+b3-u07: no picture: shopping mall
+b3-u07: no picture: sports centre
+b3-u07: no picture: swimming pool
+b3-u07: no picture: play
+b3-u07: no picture: actor
+b3-u09: shared picture removed: lake (national-park)
+b3-u09: shared picture removed: wide (left-right-arrow)
+b3-u09: shared picture removed: old (classical-building)
+b3-u09: no picture: lake
+b3-u09: no picture: waterfall
+b3-u09: no picture: wide
+b3-u09: no picture: deep
+b3-u09: no picture: old
+b3-u10: shared picture removed: grass (seedling)
+b3-u10: shared picture removed: bin (wastebasket)
+b3-u10: shared picture removed: wash your hands (soap)
+b3-u10: shared picture removed: take photos (camera)
+b3-u10: no picture: grass
+b3-u10: no picture: bin
+b3-u10: no picture: wash your hands
+b3-u10: no picture: take photos
+b3-u11: shared picture removed: along (right-arrow)
+b3-u11: shared picture removed: between (left-right-arrow)
+b3-u11: no picture: along
+b3-u11: no picture: between
+b3-u12: shared picture removed: old (old-man)
+b3-u12: shared picture removed: young (child)
+b3-u12: shared picture removed: pretty (girl)
+b3-u12: shared picture removed: mean (angry-face)
+b3-u12: no picture: old
+b3-u12: no picture: young
+b3-u12: no picture: pretty
+b3-u12: no picture: short
+b3-u12: no picture: mean
+b3-u13: shared picture removed: start (chequered-flag)
+b3-u13: no picture: start
+b3-u14: shared picture removed: frying pan (cooking)
+b3-u14: no picture: frying pan
+b3-u14: no picture: matches
+b3-u15: shared picture removed: sun cream (lotion-bottle)
+b3-u15: shared picture removed: toothpaste (toothbrush)
+b3-u15: shared picture removed: tomorrow (calendar)
+b3-u15: no picture: sun cream
+b3-u15: no picture: towel
+b3-u15: no picture: toothpaste
+b3-u15: no picture: tomorrow

@@ -1,0 +1,746 @@
+{
+  "id": "b1-u08",
+  "book": "b1",
+  "unit": 8,
+  "title": "Where's Grandma?",
+  "titleTr": "Büyükanne nerede?",
+  "topic": "My house",
+  "topicTr": "Evim",
+  "pages": [
+    58,
+    63
+  ],
+  "pdfPages": [
+    59,
+    64
+  ],
+  "objectives": [
+    {
+      "en": "I can name the rooms in a house.",
+      "tr": "Evdeki odaların adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can ask where people are.",
+      "tr": "İnsanların nerede olduğunu sorabilirim."
+    },
+    {
+      "en": "I can say 'Yes, they are.' and 'No, they aren't.'",
+      "tr": "'Evet, öyleler.' ve 'Hayır, değiller.' diyebilirim."
+    },
+    {
+      "en": "I can say the sh sound.",
+      "tr": "sh sesini söyleyebilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "kitchen",
+      "tr": "mutfak",
+      "emoji": "🍳",
+      "ex": "Mum is in the kitchen.",
+      "exTr": "Annem mutfakta.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "living room",
+      "tr": "oturma odası",
+      "emoji": "🛋️",
+      "ex": "Is Dad in the living room?",
+      "exTr": "Babam oturma odasında mı?",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "dining room",
+      "tr": "yemek odası",
+      "emoji": "🍽️",
+      "ex": "The table is in the dining room.",
+      "exTr": "Masa yemek odasında.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "bedroom",
+      "tr": "yatak odası",
+      "emoji": "🛏️",
+      "ex": "This is my bedroom.",
+      "exTr": "Bu benim yatak odam.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "bathroom",
+      "tr": "banyo",
+      "emoji": "🛁",
+      "ex": "Where's the bathroom?",
+      "exTr": "Banyo nerede?",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "garden",
+      "tr": "bahçe",
+      "emoji": "🌳",
+      "ex": "They're in the garden.",
+      "exTr": "Onlar bahçede.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "upstairs",
+      "tr": "üst kat",
+      "emoji": "⬆️",
+      "ex": "The bedrooms are upstairs.",
+      "exTr": "Yatak odaları üst katta.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "downstairs",
+      "tr": "alt kat",
+      "emoji": "⬇️",
+      "ex": "The kitchen is downstairs.",
+      "exTr": "Mutfak alt katta.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "house",
+      "tr": "ev",
+      "emoji": "🏠",
+      "ex": "This is my house.",
+      "exTr": "Bu benim evim.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "flat",
+      "tr": "daire",
+      "emoji": "🏢",
+      "ex": "This is my flat.",
+      "exTr": "Bu benim dairem.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "front door",
+      "tr": "ön kapı",
+      "emoji": "🚪",
+      "ex": "The front door is red.",
+      "exTr": "Ön kapı kırmızı.",
+      "lesson": 3,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Where's Grandma?",
+      "tr": "Büyükanne nerede?"
+    },
+    {
+      "en": "She's in the dining room.",
+      "tr": "O yemek odasında."
+    },
+    {
+      "en": "Is she in the kitchen?",
+      "tr": "O mutfakta mı?"
+    },
+    {
+      "en": "No, she isn't.",
+      "tr": "Hayır, değil."
+    },
+    {
+      "en": "Where are Dad and Billy?",
+      "tr": "Babam ve Billy nerede?"
+    },
+    {
+      "en": "They're in the dining room too.",
+      "tr": "Onlar da yemek odasında."
+    },
+    {
+      "en": "Are they in the living room?",
+      "tr": "Onlar oturma odasında mı?"
+    },
+    {
+      "en": "No, they aren't.",
+      "tr": "Hayır, değiller."
+    },
+    {
+      "en": "Yes, they are.",
+      "tr": "Evet, öyleler."
+    },
+    {
+      "en": "Where are the bedrooms? They're upstairs.",
+      "tr": "Yatak odaları nerede? Üst katta."
+    },
+    {
+      "en": "Where's the kitchen? It's downstairs.",
+      "tr": "Mutfak nerede? Alt katta."
+    },
+    {
+      "en": "Well done!",
+      "tr": "Aferin!"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-u08-g1",
+      "title": "Where's ...? / Where are ...?",
+      "explainTr": "Bir kişinin yerini sormak için 'Where's ...?', birden çok kişi için 'Where are ...?' deriz. Cevap: 'She's / He's in the ...' ya da 'They're in the ...'",
+      "explainAr": "نسأل عن مكان شخص واحد بـ ?... Where's وعن أكثر من شخص بـ ?... Where are. والجواب: ... She's / He's in the أو ... They're in the",
+      "rule": "Where's = Where is · they're = they are",
+      "examples": [
+        {
+          "en": "Where's Grandma?",
+          "tr": "Büyükanne nerede?",
+          "hl": [
+            [
+              "Where's",
+              "q"
+            ]
+          ]
+        },
+        {
+          "en": "She's in the dining room.",
+          "tr": "O yemek odasında.",
+          "hl": [
+            [
+              "She's",
+              "pron"
+            ],
+            [
+              "in",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Where are Mum and Dad?",
+          "tr": "Annem ve babam nerede?",
+          "hl": [
+            [
+              "Where",
+              "q"
+            ],
+            [
+              "are",
+              "be"
+            ]
+          ]
+        },
+        {
+          "en": "They're in the garden.",
+          "tr": "Onlar bahçede.",
+          "hl": [
+            [
+              "They're",
+              "pron"
+            ],
+            [
+              "in",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "___ Grandma? She's in the kitchen.",
+          "options": [
+            "Where's",
+            "Where are",
+            "Are"
+          ],
+          "answer": "Where's",
+          "tr": "Büyükanne nerede? O mutfakta."
+        },
+        {
+          "type": "choose",
+          "q": "___ Mum and Dad? They're in the garden.",
+          "options": [
+            "Where's",
+            "Where are",
+            "Is"
+          ],
+          "answer": "Where are",
+          "tr": "Annem ve babam nerede? Onlar bahçede."
+        },
+        {
+          "type": "choose",
+          "q": "Where's Sam? ___ in the bedroom.",
+          "options": [
+            "He's",
+            "They're",
+            "She's"
+          ],
+          "answer": "He's",
+          "tr": "Sam nerede? O yatak odasında."
+        },
+        {
+          "type": "choose",
+          "q": "Where are Lily and Mia? ___ in the living room.",
+          "options": [
+            "She's",
+            "They're",
+            "He's"
+          ],
+          "answer": "They're",
+          "tr": "Lily ve Mia nerede? Onlar oturma odasında."
+        },
+        {
+          "type": "choose",
+          "q": "Where's Lily? ___ in the bathroom.",
+          "options": [
+            "She's",
+            "He's",
+            "They're"
+          ],
+          "answer": "She's",
+          "tr": "Lily nerede? O banyoda."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Where's",
+            "Dad",
+            "?"
+          ],
+          "answer": "Where's Dad?",
+          "tr": "Babam nerede?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "They're",
+            "in",
+            "the",
+            "kitchen",
+            "."
+          ],
+          "answer": "They're in the kitchen.",
+          "tr": "Onlar mutfakta."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Where",
+            "are",
+            "the",
+            "bedrooms",
+            "?"
+          ],
+          "answer": "Where are the bedrooms?",
+          "tr": "Yatak odaları nerede?"
+        },
+        {
+          "type": "tf",
+          "q": "It's a bathroom.",
+          "emoji": "🛁",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "It's a kitchen.",
+          "emoji": "🛏️",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "b1-u08-g2",
+      "title": "Is she in the ...? / Are they in the ...?",
+      "explainTr": "Bir kişi için 'Is she / he in the ...?', birden çok kişi için 'Are they in the ...?' diye sorarız. Kısa cevaplar: 'Yes, she is. / No, she isn't.' ve 'Yes, they are. / No, they aren't.'",
+      "explainAr": "نسأل عن شخص واحد بـ ?... Is she / he in the وعن أكثر من شخص بـ ?... Are they in the. والأجوبة القصيرة: Yes, she is / No, she isn't و Yes, they are / No, they aren't",
+      "rule": "Is she ...? Yes, she is. / No, she isn't. · Are they ...? Yes, they are. / No, they aren't.",
+      "examples": [
+        {
+          "en": "Is she in the kitchen?",
+          "tr": "O mutfakta mı?",
+          "hl": [
+            [
+              "Is",
+              "be"
+            ],
+            [
+              "she",
+              "pron"
+            ]
+          ]
+        },
+        {
+          "en": "No, she isn't.",
+          "tr": "Hayır, değil.",
+          "hl": [
+            [
+              "she",
+              "pron"
+            ],
+            [
+              "isn't",
+              "neg"
+            ]
+          ]
+        },
+        {
+          "en": "Are they in the living room?",
+          "tr": "Onlar oturma odasında mı?",
+          "hl": [
+            [
+              "Are",
+              "be"
+            ],
+            [
+              "they",
+              "pron"
+            ]
+          ]
+        },
+        {
+          "en": "No, they aren't.",
+          "tr": "Hayır, değiller.",
+          "hl": [
+            [
+              "they",
+              "pron"
+            ],
+            [
+              "aren't",
+              "neg"
+            ]
+          ]
+        },
+        {
+          "en": "Yes, they are.",
+          "tr": "Evet, öyleler.",
+          "hl": [
+            [
+              "they",
+              "pron"
+            ],
+            [
+              "are",
+              "be"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "___ Grandma in the kitchen? No, she isn't.",
+          "options": [
+            "Is",
+            "Are",
+            "Where's"
+          ],
+          "answer": "Is",
+          "tr": "Büyükanne mutfakta mı? Hayır, değil."
+        },
+        {
+          "type": "choose",
+          "q": "___ Mum and Dad in the garden? Yes, they are.",
+          "options": [
+            "Is",
+            "Are",
+            "They're"
+          ],
+          "answer": "Are",
+          "tr": "Annem ve babam bahçede mi? Evet, öyleler."
+        },
+        {
+          "type": "choose",
+          "q": "Is Sam in the bedroom? Yes, he ___.",
+          "options": [
+            "is",
+            "are",
+            "isn't"
+          ],
+          "answer": "is",
+          "tr": "Sam yatak odasında mı? Evet, öyle."
+        },
+        {
+          "type": "choose",
+          "q": "Are they in the bathroom? No, they ___.",
+          "options": [
+            "aren't",
+            "isn't",
+            "are"
+          ],
+          "answer": "aren't",
+          "tr": "Onlar banyoda mı? Hayır, değiller."
+        },
+        {
+          "type": "choose",
+          "q": "Is she in the living room? No, she ___.",
+          "options": [
+            "isn't",
+            "aren't",
+            "is"
+          ],
+          "answer": "isn't",
+          "tr": "O oturma odasında mı? Hayır, değil."
+        },
+        {
+          "type": "choose",
+          "q": "Are Lily and Sam in the garden? Yes, ___ are.",
+          "options": [
+            "they",
+            "she",
+            "he"
+          ],
+          "answer": "they",
+          "tr": "Lily ve Sam bahçede mi? Evet, öyleler."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Is",
+            "she",
+            "in",
+            "the",
+            "kitchen",
+            "?"
+          ],
+          "answer": "Is she in the kitchen?",
+          "tr": "O mutfakta mı?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "Are",
+            "they",
+            "in",
+            "the",
+            "garden",
+            "?"
+          ],
+          "answer": "Are they in the garden?",
+          "tr": "Onlar bahçede mi?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "No,",
+            "they",
+            "aren't",
+            "."
+          ],
+          "answer": "No, they aren't.",
+          "tr": "Hayır, değiller."
+        },
+        {
+          "type": "tf",
+          "q": "They're in the garden.",
+          "emoji": "🌳",
+          "answer": true
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "digraph",
+    "title": "Digraphs: sh",
+    "titleTr": "İki harf, bir ses: sh",
+    "focus": [
+      {
+        "g": "sh",
+        "name": "s-h",
+        "sound": "/ʃ/",
+        "words": [
+          "shoes",
+          "sheep",
+          "fish",
+          "ship",
+          "shop"
+        ],
+        "tip": "Türkçedeki 'ş' sesi gibi: şşş"
+      }
+    ],
+    "chant": [
+      "Look at the sheep! Look at the fish!",
+      "Red shoes, blue shoes, sh, sh, sh!",
+      "A ship, a shop, sh, sh, sh!"
+    ],
+    "minimalPairs": [
+      [
+        "she",
+        "see"
+      ],
+      [
+        "ship",
+        "sip"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "Where's Mia?",
+    "lines": [
+      {
+        "who": "Sam",
+        "en": "Where's Mia?",
+        "tr": "Mia nerede?"
+      },
+      {
+        "who": "Lily",
+        "en": "Is she in the bedroom?",
+        "tr": "Yatak odasında mı?"
+      },
+      {
+        "who": "Sam",
+        "en": "No, she isn't.",
+        "tr": "Hayır, değil."
+      },
+      {
+        "who": "Lily",
+        "en": "Is she in the garden?",
+        "tr": "Bahçede mi?"
+      },
+      {
+        "who": "Sam",
+        "en": "No, she isn't. Where are your mum and dad?",
+        "tr": "Hayır, değil. Annenle baban nerede?"
+      },
+      {
+        "who": "Lily",
+        "en": "They're in the kitchen.",
+        "tr": "Onlar mutfakta."
+      },
+      {
+        "who": "Sam",
+        "en": "Look! Mia is in the bathroom!",
+        "tr": "Bak! Mia banyoda!"
+      },
+      {
+        "who": "Mia",
+        "en": "Hello, Sam! Hello, Lily!",
+        "tr": "Merhaba Sam! Merhaba Lily!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where are Mum and Dad?",
+        "options": [
+          "in the kitchen",
+          "in the garden",
+          "in the bedroom"
+        ],
+        "answer": "in the kitchen"
+      },
+      {
+        "type": "mcq",
+        "q": "Where's Mia?",
+        "options": [
+          "in the bathroom",
+          "in the bedroom",
+          "in the garden"
+        ],
+        "answer": "in the bathroom"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'Is she in the garden?'",
+        "options": [
+          "Lily",
+          "Sam",
+          "Mia"
+        ],
+        "answer": "Lily"
+      }
+    ]
+  },
+  "reading": {
+    "title": "My house",
+    "kind": "description",
+    "text": [
+      {
+        "en": "This is my house.",
+        "tr": "Bu benim evim."
+      },
+      {
+        "en": "The kitchen is downstairs.",
+        "tr": "Mutfak alt katta."
+      },
+      {
+        "en": "The living room is downstairs too.",
+        "tr": "Oturma odası da alt katta."
+      },
+      {
+        "en": "The bedrooms are upstairs.",
+        "tr": "Yatak odaları üst katta."
+      },
+      {
+        "en": "My bedroom is blue.",
+        "tr": "Benim yatak odam mavi."
+      },
+      {
+        "en": "The garden is big and green.",
+        "tr": "Bahçe büyük ve yeşil."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where's the kitchen?",
+        "options": [
+          "downstairs",
+          "upstairs",
+          "in the garden"
+        ],
+        "answer": "downstairs"
+      },
+      {
+        "type": "tf",
+        "q": "The bedrooms are downstairs.",
+        "answer": false
+      },
+      {
+        "type": "complete",
+        "q": "My bedroom is ___.",
+        "options": [
+          "blue",
+          "red",
+          "green"
+        ],
+        "answer": "blue"
+      },
+      {
+        "type": "tf",
+        "q": "The garden is green.",
+        "answer": true
+      },
+      {
+        "type": "order",
+        "items": [
+          "the kitchen",
+          "the bedrooms",
+          "the garden"
+        ]
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write about your home.",
+      "promptTr": "Evini anlat.",
+      "frame": "This is my ___. The kitchen is ___.",
+      "model": "This is my house. The kitchen is downstairs."
+    },
+    {
+      "prompt": "Where is your family? Write.",
+      "promptTr": "Ailen nerede? Yaz.",
+      "frame": "___ is in the ___.",
+      "model": "Mum is in the kitchen."
+    },
+    {
+      "prompt": "Write the word. Circle the vowels a, e, i, o, u.",
+      "promptTr": "Kelimeyi yaz. Sesli harfleri (a, e, i, o, u) daire içine al.",
+      "frame": "h _ _ s _",
+      "model": "house"
+    }
+  ],
+  "extras": [],
+  "notes": "All pages (PDF 59-64) clearly readable. Skills lesson reading is a webpage description of a flat; writing prep focuses on identifying vowels. The book's song/story/reading text was not copied."
+}

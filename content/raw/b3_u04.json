@@ -1,0 +1,162 @@
+{
+  "id": "b3-u04",
+  "book": "b3",
+  "unit": 4,
+  "title": "We're having fun at the beach!",
+  "titleTr": "Sahilde eğleniyoruz!",
+  "topic": "Water sports; Adjectives to describe places",
+  "topicTr": "Su sporları; Yerleri anlatan sıfatlar",
+  "pages": [30, 35],
+  "pdfPages": [31, 36],
+  "objectives": [
+    { "en": "I can name water sports.", "tr": "Su sporlarının adlarını söyleyebilirim." },
+    { "en": "I can say what people are doing now.", "tr": "İnsanların şu anda ne yaptığını söyleyebilirim." },
+    { "en": "I can say what people aren't doing.", "tr": "İnsanların ne yapmadığını söyleyebilirim." },
+    { "en": "I can describe places with words like clean and dangerous.", "tr": "Yerleri temiz, tehlikeli gibi kelimelerle anlatabilirim." },
+    { "en": "I can read words ending in all.", "tr": "all ile biten kelimeleri okuyabilirim." }
+  ],
+  "words": [
+    { "en": "swim", "tr": "yüzmek", "emoji": "🏊", "ex": "I'm swimming in the sea.", "exTr": "Denizde yüzüyorum.", "lesson": 1, "src": "book" },
+    { "en": "sail", "tr": "yelkenliyle gezmek", "emoji": "⛵", "ex": "Dad and Sam are sailing in a small boat.", "exTr": "Babam ve Sam küçük bir yelkenliyle geziyor.", "lesson": 1, "src": "book" },
+    { "en": "dive", "tr": "dalmak (tüplü dalış)", "emoji": "🤿", "ex": "She's diving with the fish.", "exTr": "Balıklarla birlikte dalıyor.", "lesson": 1, "src": "book" },
+    { "en": "surf", "tr": "sörf yapmak", "emoji": "🏄", "ex": "He's surfing. He's very good!", "exTr": "Sörf yapıyor. Çok iyi!", "lesson": 1, "src": "book" },
+    { "en": "kayak", "tr": "kano yapmak", "emoji": "🛶", "ex": "We're kayaking on the river.", "exTr": "Nehirde kano yapıyoruz.", "lesson": 1, "src": "book" },
+    { "en": "windsurf", "tr": "rüzgâr sörfü yapmak", "emoji": "🌬️", "ex": "Uncle Ali is windsurfing.", "exTr": "Ali amca rüzgâr sörfü yapıyor.", "lesson": 1, "src": "book" },
+    { "en": "snorkel", "tr": "şnorkelle yüzmek", "emoji": "🐠", "ex": "Lily is snorkelling. She can see fish.", "exTr": "Lily şnorkelle yüzüyor. Balıkları görebiliyor.", "lesson": 1, "src": "book" },
+    { "en": "waterski", "tr": "su kayağı yapmak", "emoji": "🚤", "ex": "Can you waterski?", "exTr": "Su kayağı yapabilir misin?", "lesson": 1, "src": "book" },
+    { "en": "polluted", "tr": "kirli (kirlenmiş)", "emoji": "🗑️", "ex": "Fish can't live in polluted water.", "exTr": "Balıklar kirli suda yaşayamaz.", "lesson": 5, "src": "book" },
+    { "en": "clean", "tr": "temiz", "emoji": "✨", "ex": "The beach is very clean.", "exTr": "Sahil çok temiz.", "lesson": 5, "src": "book" },
+    { "en": "dangerous", "tr": "tehlikeli", "emoji": "⚠️", "ex": "Sharks are dangerous.", "exTr": "Köpekbalıkları tehlikelidir.", "lesson": 5, "src": "book" },
+    { "en": "safe", "tr": "güvenli", "emoji": "✅", "ex": "This beach is safe for children.", "exTr": "Bu sahil çocuklar için güvenli.", "lesson": 5, "src": "book" },
+    { "en": "beautiful", "tr": "güzel", "emoji": "🌺", "ex": "What a beautiful beach!", "exTr": "Ne güzel bir sahil!", "lesson": 5, "src": "book" },
+    { "en": "ugly", "tr": "çirkin", "emoji": "", "ex": "That old wall is ugly.", "exTr": "Şu eski duvar çirkin.", "lesson": 5, "src": "book" }
+  ],
+  "sentences": [
+    { "en": "We're having fun at the beach!", "tr": "Sahilde eğleniyoruz!" },
+    { "en": "I'm swimming.", "tr": "Yüzüyorum." },
+    { "en": "I'm not swimming.", "tr": "Yüzmüyorum." },
+    { "en": "He's surfing.", "tr": "O sörf yapıyor." },
+    { "en": "She isn't snorkelling.", "tr": "O şnorkelle yüzmüyor." },
+    { "en": "We're sailing.", "tr": "Yelkenliyle geziyoruz." },
+    { "en": "They aren't waterskiing.", "tr": "Onlar su kayağı yapmıyor." },
+    { "en": "The boy isn't eating an ice cream. He's eating a sandwich.", "tr": "Çocuk dondurma yemiyor. Sandviç yiyor." },
+    { "en": "What do you like doing at the beach?", "tr": "Sahilde ne yapmayı seversin?" },
+    { "en": "I like snorkelling.", "tr": "Şnorkelle yüzmeyi severim." }
+  ],
+  "grammar": [
+    {
+      "id": "b3-u04-g1",
+      "title": "Present continuous: I'm swimming / She isn't snorkelling",
+      "explainTr": "Şu anda olan şeyleri anlatırken am / is / are + fiil-ing kullanırız. Olumsuz için 'not' ekleriz: I'm not, isn't, aren't.",
+      "explainAr": "نصف ما يحدث الآن بـ am / is / are + الفعل مع ing. وفي النفي نضيف not: I'm not, isn't, aren't.",
+      "rule": "I'm + verb-ing · He / She's + verb-ing · We / They're + verb-ing · I'm not · isn't · aren't",
+      "examples": [
+        { "en": "I'm swimming.", "tr": "Yüzüyorum.", "hl": [["I'm", "be"], ["swimming", "verb"]] },
+        { "en": "He's surfing.", "tr": "O sörf yapıyor.", "hl": [["He's", "be"], ["surfing", "verb"]] },
+        { "en": "She isn't snorkelling.", "tr": "O şnorkelle yüzmüyor.", "hl": [["isn't", "neg"], ["snorkelling", "verb"]] },
+        { "en": "They aren't diving.", "tr": "Onlar dalmıyor.", "hl": [["aren't", "neg"], ["diving", "verb"]] }
+      ],
+      "items": [
+        { "type": "choose", "q": "Look! Sam ___ swimming.", "options": ["is", "are", "am"], "answer": "is", "tr": "Bak! Sam yüzüyor." },
+        { "type": "choose", "q": "We ___ sailing in a small boat.", "options": ["are", "is", "am"], "answer": "are", "tr": "Küçük bir teknede yelken açıyoruz." },
+        { "type": "choose", "q": "I ___ surfing. I'm reading my book.", "options": ["am not", "is not", "are not"], "answer": "am not", "tr": "Sörf yapmıyorum. Kitabımı okuyorum." },
+        { "type": "choose", "q": "Mia ___ swimming. She's playing with her ball.", "options": ["isn't", "aren't", "am not"], "answer": "isn't" },
+        { "type": "choose", "q": "The boys ___ diving. They're kayaking.", "options": ["aren't", "isn't", "am not"], "answer": "aren't" },
+        { "type": "choose", "q": "Mum is ___ on the beach.", "options": ["sitting", "sit", "sits"], "answer": "sitting", "tr": "Annem sahilde oturuyor." },
+        { "type": "order", "words": ["He's", "windsurfing", "in", "the", "sea", "."], "answer": "He's windsurfing in the sea.", "tr": "Denizde rüzgâr sörfü yapıyor." },
+        { "type": "order", "words": ["They", "aren't", "waterskiing", "."], "answer": "They aren't waterskiing.", "tr": "Onlar su kayağı yapmıyor." },
+        { "type": "tf", "q": "He's surfing.", "emoji": "🏄", "answer": true },
+        { "type": "tf", "q": "She's sailing.", "emoji": "🏊", "answer": false }
+      ]
+    },
+    {
+      "id": "b3-u04-g2",
+      "title": "Spelling: verb + ing",
+      "explainTr": "Çoğu fiile sadece -ing ekleriz: sail → sailing. Sonu e ile bitenlerde e düşer: dive → diving. Bazı kısa fiillerde son harf iki kez yazılır: swim → swimming.",
+      "explainAr": "نضيف ing لمعظم الأفعال: sail → sailing. إذا انتهى الفعل بـ e نحذفها: dive → diving. وفي بعض الأفعال القصيرة نكرر الحرف الأخير: swim → swimming.",
+      "rule": "sail → sailing · dive → diving · swim → swimming · run → running",
+      "examples": [
+        { "en": "sail → sailing", "tr": "yelken açmak", "hl": [["sailing", "key"]] },
+        { "en": "dive → diving", "tr": "dalmak", "hl": [["diving", "key"]] },
+        { "en": "swim → swimming", "tr": "yüzmek", "hl": [["swimming", "key"]] },
+        { "en": "take → taking", "tr": "almak / çekmek", "hl": [["taking", "key"]] }
+      ],
+      "items": [
+        { "type": "choose", "q": "swim + ing = ___", "options": ["swimming", "swiming", "swimeing"], "answer": "swimming" },
+        { "type": "choose", "q": "dive + ing = ___", "options": ["diving", "diveing", "divving"], "answer": "diving" },
+        { "type": "choose", "q": "sail + ing = ___", "options": ["sailing", "sailling", "saileing"], "answer": "sailing" },
+        { "type": "choose", "q": "take + ing = ___", "options": ["taking", "takeing", "takking"], "answer": "taking" },
+        { "type": "choose", "q": "run + ing = ___", "options": ["running", "runing", "runeing"], "answer": "running" },
+        { "type": "choose", "q": "I like ___. (cook)", "options": ["cooking", "cookking", "cookeing"], "answer": "cooking", "tr": "Yemek pişirmeyi severim." },
+        { "type": "choose", "q": "Do you like ___ your bike? (ride)", "options": ["riding", "rideing", "ridding"], "answer": "riding", "tr": "Bisiklete binmeyi sever misin?" },
+        { "type": "choose", "q": "We're ___ at the beach. (play)", "options": ["playing", "plaing", "playying"], "answer": "playing" },
+        { "type": "order", "words": ["I", "like", "writing", "emails", "."], "answer": "I like writing emails.", "tr": "E-posta yazmayı severim." }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "other",
+    "title": "all endings",
+    "titleTr": "all ile biten kelimeler",
+    "focus": [
+      { "g": "all", "name": "a-l-l", "sound": "/ɔːl/", "words": ["ball", "mall", "wall", "tall", "small"], "tip": "Uzun ve yuvarlak bir 'ool' sesi: bool, tool. 'al' diye okuma." }
+    ],
+    "chant": [
+      "A tall boy and a small ball,",
+      "They play by the wall in the mall.",
+      "Bounce, bounce — catch the ball!"
+    ],
+    "minimalPairs": [["ball", "bell"], ["tall", "tell"], ["wall", "well"]]
+  },
+  "dialogue": {
+    "title": "A sunny day at the beach",
+    "lines": [
+      { "who": "Lily", "en": "Look, Sam! That man is windsurfing.", "tr": "Bak Sam! Şu adam rüzgâr sörfü yapıyor." },
+      { "who": "Sam", "en": "Wow! And those girls are kayaking.", "tr": "Vay! Şu kızlar da kano yapıyor." },
+      { "who": "Lily", "en": "Where's Mia?", "tr": "Mia nerede?" },
+      { "who": "Sam", "en": "She isn't in the sea. She's playing with her ball.", "tr": "Denizde değil. Topuyla oynuyor." },
+      { "who": "Mia", "en": "I'm not playing now. I'm eating an ice cream!", "tr": "Şimdi oynamıyorum. Dondurma yiyorum!" },
+      { "who": "Lily", "en": "Ha ha! I love this beach. It's clean and beautiful.", "tr": "Ha ha! Bu sahili çok seviyorum. Temiz ve güzel." },
+      { "who": "Sam", "en": "And it's safe for children.", "tr": "Ve çocuklar için güvenli." },
+      { "who": "Lily", "en": "Let's go snorkelling! I want to see the fish.", "tr": "Hadi şnorkelle yüzelim! Balıkları görmek istiyorum." },
+      { "who": "Sam", "en": "Great idea! Come on!", "tr": "Harika fikir! Hadi gel!" }
+    ],
+    "questions": [
+      { "type": "mcq", "q": "What is Mia doing at the end?", "options": ["eating an ice cream", "swimming", "kayaking"], "answer": "eating an ice cream" },
+      { "type": "mcq", "q": "What are the girls doing?", "options": ["kayaking", "windsurfing", "snorkelling"], "answer": "kayaking" },
+      { "type": "who", "q": "Who says 'It's clean and beautiful.'?", "options": ["Lily", "Sam", "Mia"], "answer": "Lily" },
+      { "type": "mcq", "q": "What do Lily and Sam want to do?", "options": ["go snorkelling", "go sailing", "play volleyball"], "answer": "go snorkelling" }
+    ]
+  },
+  "reading": {
+    "title": "Sunny Bay Holidays",
+    "kind": "poster",
+    "text": [
+      { "en": "Are you looking for a great holiday?", "tr": "Harika bir tatil mi arıyorsunuz?" },
+      { "en": "Come to Sunny Bay!", "tr": "Sunny Bay'e gelin!" },
+      { "en": "Our beach is clean and beautiful, and the sea is blue.", "tr": "Sahilimiz temiz ve güzel, deniz de masmavi." },
+      { "en": "It's safe for children, too.", "tr": "Çocuklar için de güvenli." },
+      { "en": "Look at the photos!", "tr": "Fotoğraflara bakın!" },
+      { "en": "In this photo, a family is sailing in a small red boat.", "tr": "Bu fotoğrafta bir aile küçük kırmızı bir teknede yelken açıyor." },
+      { "en": "In that photo, two boys are snorkelling and looking at fish.", "tr": "Şu fotoğrafta iki çocuk şnorkelle yüzüyor ve balıklara bakıyor." },
+      { "en": "You can surf, windsurf and kayak with our teachers.", "tr": "Öğretmenlerimizle sörf, rüzgâr sörfü ve kano yapabilirsiniz." },
+      { "en": "Please don't swim at night. It's dangerous.", "tr": "Lütfen gece yüzmeyin. Tehlikeli." },
+      { "en": "Help us! Please put your rubbish in the bin.", "tr": "Bize yardım edin! Lütfen çöpünüzü çöp kutusuna atın." },
+      { "en": "We don't want a polluted beach.", "tr": "Kirli bir sahil istemiyoruz." }
+    ],
+    "questions": [
+      { "type": "mcq", "q": "What colour is the boat in the photo?", "options": ["red", "blue", "white"], "answer": "red" },
+      { "type": "tf", "q": "The beach at Sunny Bay is polluted.", "answer": false },
+      { "type": "complete", "q": "Two boys are ___ in the photo.", "options": ["snorkelling", "sailing", "surfing"], "answer": "snorkelling" },
+      { "type": "tf", "q": "It's dangerous to swim at night.", "answer": true },
+      { "type": "mcq", "q": "Where do you put your rubbish?", "options": ["in the bin", "in the sea", "on the beach"], "answer": "in the bin" }
+    ]
+  },
+  "writing": [
+    { "prompt": "Write the -ing form.", "promptTr": "Fiillerin -ing hâlini yaz.", "frame": "swim → ___ · dive → ___ · surf → ___ · take → ___", "model": "swim → swimming · dive → diving · surf → surfing · take → taking" },
+    { "prompt": "Write a postcard from the beach.", "promptTr": "Sahilden bir kartpostal yaz.", "frame": "Dear ___, I'm at the beach. It's ___. I'm ___. Mum is ___. Love, ___", "model": "Dear Grandma, I'm at the beach. It's sunny and beautiful. I'm snorkelling and swimming. Mum is reading a book. Love, Elif" },
+    { "prompt": "Write what you like doing at the beach.", "promptTr": "Sahilde ne yapmayı sevdiğini yaz.", "frame": "I like ___. I don't like ___.", "model": "I like surfing. I don't like sailing." }
+  ],
+  "extras": [],
+  "notes": "Lesson 2 'Let's learn' box also shows ing spelling changes (sail-sailing, swim-swimming, dive-diving, play-playing, run-running, ride-riding); Lesson 6 writing practises the same, so it is grammar g2. Lesson 3 speaking adds eat a sandwich / eat an ice cream / wear a hat / wear sunglasses / look at a bird / look at a fish. Lesson 5 reading is a holiday brochure 'Dolphin Dreams' (not copied)."
+}

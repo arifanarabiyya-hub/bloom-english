@@ -1,0 +1,835 @@
+{
+  "id": "b2-u07",
+  "book": "b2",
+  "unit": 7,
+  "title": "Let's buy presents!",
+  "titleTr": "Hadi hediye alalım!",
+  "topic": "Special days",
+  "topicTr": "Özel günler",
+  "pages": [
+    56,
+    63
+  ],
+  "pdfPages": [
+    57,
+    64
+  ],
+  "objectives": [
+    {
+      "en": "I can name things for a birthday party.",
+      "tr": "Doğum günü partisi için eşyaların adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can say what I like and don't like.",
+      "tr": "Neyi sevip neyi sevmediğimi söyleyebilirim."
+    },
+    {
+      "en": "I can ask: What does he like?",
+      "tr": "'O neyi sever?' diye sorabilirim."
+    },
+    {
+      "en": "I can say: He likes candy. She doesn't like balloons.",
+      "tr": "'O şekeri sever. O balonları sevmez.' diyebilirim."
+    },
+    {
+      "en": "I can ask for things in a store.",
+      "tr": "Bir dükkânda bir şey isteyebilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "chocolate",
+      "tr": "çikolata",
+      "emoji": "🍫",
+      "ex": "He likes chocolate.",
+      "exTr": "O çikolatayı sever.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "candy",
+      "tr": "şeker",
+      "emoji": "🍬",
+      "ex": "I don't like candy.",
+      "exTr": "Şekeri sevmem.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "balloon",
+      "tr": "balon",
+      "emoji": "🎈",
+      "ex": "I like balloons.",
+      "exTr": "Balonları severim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "present",
+      "tr": "hediye",
+      "emoji": "🎁",
+      "ex": "Let's buy presents!",
+      "exTr": "Hadi hediye alalım!",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "cake",
+      "tr": "pasta",
+      "emoji": "🎂",
+      "ex": "She likes cake.",
+      "exTr": "O pastayı sever.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "card",
+      "tr": "kart",
+      "emoji": "💌",
+      "ex": "This card is for my mom.",
+      "exTr": "Bu kart annem için.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "neighbor",
+      "tr": "komşu",
+      "emoji": "🏘️",
+      "ex": "Our neighbors are very kind.",
+      "exTr": "Komşularımız çok nazik.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "pastries",
+      "tr": "hamur işleri (kurabiye, çörek)",
+      "emoji": "🥐",
+      "ex": "Mr. Brown likes pastries.",
+      "exTr": "Bay Brown hamur tatlılarını sever.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "nuts",
+      "tr": "kuruyemiş / fındık",
+      "emoji": "🥜",
+      "ex": "He doesn't like nuts.",
+      "exTr": "O kuruyemiş sevmez.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "tie",
+      "tr": "kravat",
+      "emoji": "👔",
+      "ex": "Let's buy a tie for Dad.",
+      "exTr": "Babam için bir kravat alalım.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "buy",
+      "tr": "satın almak",
+      "emoji": "🛍️",
+      "ex": "What can we buy?",
+      "exTr": "Ne alabiliriz?",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "flowers",
+      "tr": "çiçekler",
+      "emoji": "💐",
+      "ex": "My mom likes flowers.",
+      "exTr": "Annem çiçekleri sever.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "animals",
+      "tr": "hayvanlar",
+      "emoji": "🐾",
+      "ex": "She likes animals.",
+      "exTr": "O hayvanları sever.",
+      "lesson": 6,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "What do you like? I like balloons.",
+      "tr": "Neyi seversin? Balonları severim."
+    },
+    {
+      "en": "I don't like candy.",
+      "tr": "Şekeri sevmem."
+    },
+    {
+      "en": "What does he like? He likes chocolate.",
+      "tr": "O neyi sever? Çikolatayı sever."
+    },
+    {
+      "en": "He doesn't like balloons.",
+      "tr": "O balonları sevmez."
+    },
+    {
+      "en": "Let's buy presents!",
+      "tr": "Hadi hediye alalım!"
+    },
+    {
+      "en": "It's his birthday tomorrow.",
+      "tr": "Yarın onun doğum günü."
+    },
+    {
+      "en": "Thank you for my presents!",
+      "tr": "Hediyelerim için teşekkürler!"
+    },
+    {
+      "en": "Good idea!",
+      "tr": "İyi fikir!"
+    },
+    {
+      "en": "don't = do not · doesn't = does not",
+      "tr": "don't = do not · doesn't = does not"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b2-u07-g1",
+      "title": "What do you like? I like / don't like ...",
+      "explainTr": "Birine neyi sevdiğini sormak için 'What do you like?' deriz. Cevap: 'I like ...' (severim) ya da 'I don't like ...' (sevmem).",
+      "explainAr": "نسأل ماذا تحب بـ What do you like? والجواب I like ... أو I don't like ...",
+      "rule": "I like ... · I don't like ... · don't = do not",
+      "examples": [
+        {
+          "en": "What do you like? I like balloons.",
+          "tr": "Neyi seversin? Balonları severim.",
+          "hl": [
+            [
+              "What",
+              "q"
+            ],
+            [
+              "do",
+              "key"
+            ],
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "like",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "I don't like candy.",
+          "tr": "Şekeri sevmem.",
+          "hl": [
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "don't",
+              "neg"
+            ],
+            [
+              "like",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "I like cake.",
+          "tr": "Pastayı severim.",
+          "hl": [
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "like",
+              "verb"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "What do you like? I ___ chocolate. 👍",
+          "options": [
+            "like",
+            "don't like",
+            "likes"
+          ],
+          "answer": "like",
+          "tr": "Neyi seversin? Çikolatayı severim."
+        },
+        {
+          "type": "choose",
+          "q": "I ___ nuts. 👎",
+          "options": [
+            "don't like",
+            "like",
+            "doesn't like"
+          ],
+          "answer": "don't like",
+          "tr": "Kuruyemiş sevmem."
+        },
+        {
+          "type": "choose",
+          "q": "What ___ you like?",
+          "options": [
+            "do",
+            "does",
+            "are"
+          ],
+          "answer": "do",
+          "tr": "Neyi seversin?"
+        },
+        {
+          "type": "choose",
+          "q": "I don't like candy. = I ___ like candy.",
+          "options": [
+            "do not",
+            "does not",
+            "am not"
+          ],
+          "answer": "do not"
+        },
+        {
+          "type": "order",
+          "words": [
+            "What",
+            "do",
+            "you",
+            "like",
+            "?"
+          ],
+          "answer": "What do you like?",
+          "tr": "Neyi seversin?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "I",
+            "like",
+            "balloons",
+            "and",
+            "cake",
+            "."
+          ],
+          "answer": "I like balloons and cake.",
+          "tr": "Balonları ve pastayı severim."
+        },
+        {
+          "type": "order",
+          "words": [
+            "I",
+            "don't",
+            "like",
+            "pastries",
+            "."
+          ],
+          "answer": "I don't like pastries.",
+          "tr": "Hamur tatlılarını sevmem."
+        },
+        {
+          "type": "tf",
+          "q": "I like balloons. 😀",
+          "emoji": "🎈",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "id": "b2-u07-g2",
+      "title": "What does he like? He likes / doesn't like ...",
+      "explainTr": "Bir erkek ya da kız için 'What does he/she like?' diye sorarız. Cevapta 'likes' sonuna -s alır. Olumsuzu: 'He doesn't like ...'",
+      "explainAr": "نسأل عن الولد أو البنت بـ What does he/she like? وفي الجواب نضيف s: He likes. والنفي He doesn't like.",
+      "rule": "He / She likes ... · He / She doesn't like ... · doesn't = does not",
+      "examples": [
+        {
+          "en": "What does he like? He likes chocolate.",
+          "tr": "O neyi sever? Çikolatayı sever.",
+          "hl": [
+            [
+              "What",
+              "q"
+            ],
+            [
+              "does",
+              "key"
+            ],
+            [
+              "He",
+              "pron"
+            ],
+            [
+              "likes",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "He doesn't like balloons.",
+          "tr": "O balonları sevmez.",
+          "hl": [
+            [
+              "He",
+              "pron"
+            ],
+            [
+              "doesn't",
+              "neg"
+            ],
+            [
+              "like",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "She likes cake.",
+          "tr": "O pastayı sever.",
+          "hl": [
+            [
+              "She",
+              "pron"
+            ],
+            [
+              "likes",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "She doesn't like candy.",
+          "tr": "O şekeri sevmez.",
+          "hl": [
+            [
+              "She",
+              "pron"
+            ],
+            [
+              "doesn't",
+              "neg"
+            ],
+            [
+              "like",
+              "verb"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "What ___ he like?",
+          "options": [
+            "does",
+            "do",
+            "is"
+          ],
+          "answer": "does",
+          "tr": "O neyi sever?"
+        },
+        {
+          "type": "choose",
+          "q": "He ___ trains and cars.",
+          "options": [
+            "likes",
+            "like",
+            "don't like"
+          ],
+          "answer": "likes",
+          "tr": "O trenleri ve arabaları sever."
+        },
+        {
+          "type": "choose",
+          "q": "She ___ like balloons. 👎",
+          "options": [
+            "doesn't",
+            "don't",
+            "isn't"
+          ],
+          "answer": "doesn't",
+          "tr": "O balonları sevmez."
+        },
+        {
+          "type": "choose",
+          "q": "Mia ___ chocolate. 👍",
+          "options": [
+            "likes",
+            "like",
+            "doesn't like"
+          ],
+          "answer": "likes",
+          "tr": "Mia çikolatayı sever."
+        },
+        {
+          "type": "choose",
+          "q": "Sam doesn't ___ nuts.",
+          "options": [
+            "like",
+            "likes"
+          ],
+          "answer": "like",
+          "tr": "Sam kuruyemiş sevmez."
+        },
+        {
+          "type": "choose",
+          "q": "He doesn't like candy. = He ___ like candy.",
+          "options": [
+            "does not",
+            "do not",
+            "is not"
+          ],
+          "answer": "does not"
+        },
+        {
+          "type": "order",
+          "words": [
+            "What",
+            "does",
+            "she",
+            "like",
+            "?"
+          ],
+          "answer": "What does she like?",
+          "tr": "O neyi sever?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "She",
+            "likes",
+            "flowers",
+            "."
+          ],
+          "answer": "She likes flowers.",
+          "tr": "O çiçekleri sever."
+        },
+        {
+          "type": "order",
+          "words": [
+            "He",
+            "doesn't",
+            "like",
+            "cake",
+            "."
+          ],
+          "answer": "He doesn't like cake.",
+          "tr": "O pastayı sevmez."
+        },
+        {
+          "type": "tf",
+          "q": "He likes chocolate. 😀",
+          "emoji": "🍫",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "She likes cake. 😀",
+          "emoji": "🍬",
+          "answer": false
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "blend",
+    "title": "Consonant blends: cl, gl, sl",
+    "titleTr": "Ünsüz birleşimleri: cl, gl, sl",
+    "focus": [
+      {
+        "g": "cl",
+        "name": "c-l",
+        "sound": "/kl/",
+        "words": [
+          "cloud",
+          "clock",
+          "class",
+          "clap"
+        ],
+        "tip": "c burada k gibi okunur; k ve l'yi birleştir: klak (clock)."
+      },
+      {
+        "g": "gl",
+        "name": "g-l",
+        "sound": "/gl/",
+        "words": [
+          "gloves",
+          "glue",
+          "glass"
+        ],
+        "tip": "g ve l'yi araya ses koymadan birleştir: gluu (glue)."
+      },
+      {
+        "g": "sl",
+        "name": "s-l",
+        "sound": "/sl/",
+        "words": [
+          "slide",
+          "slippers",
+          "sleep",
+          "slow"
+        ],
+        "tip": "s ve l'yi birlikte söyle: slayd (slide). 'Sılayd' deme."
+      }
+    ],
+    "chant": [
+      "Clap, clap, look at the clock,",
+      "Glue and gloves in a big, blue box.",
+      "Slippers on, down the slide,",
+      "Cl, gl, sl, side by side!"
+    ],
+    "minimalPairs": [
+      [
+        "clock",
+        "lock"
+      ],
+      [
+        "glass",
+        "grass"
+      ],
+      [
+        "slide",
+        "side"
+      ],
+      [
+        "class",
+        "glass"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "A present for Mia",
+    "lines": [
+      {
+        "who": "Lily",
+        "en": "It's Mia's birthday tomorrow. Let's buy presents!",
+        "tr": "Yarın Mia'nın doğum günü. Hadi hediye alalım!"
+      },
+      {
+        "who": "Sam",
+        "en": "Good idea! What does she like?",
+        "tr": "İyi fikir! O neyi sever?"
+      },
+      {
+        "who": "Lily",
+        "en": "She likes animals and flowers.",
+        "tr": "Hayvanları ve çiçekleri sever."
+      },
+      {
+        "who": "Sam",
+        "en": "Does she like balloons?",
+        "tr": "Balonları sever mi?"
+      },
+      {
+        "who": "Lily",
+        "en": "No, she doesn't. She's scared of balloons!",
+        "tr": "Hayır, sevmez. Balonlardan korkar!"
+      },
+      {
+        "who": "Sam",
+        "en": "OK. I like candy. Does Mia like candy?",
+        "tr": "Tamam. Ben şekeri severim. Mia şeker sever mi?"
+      },
+      {
+        "who": "Lily",
+        "en": "No, she doesn't. But she likes chocolate.",
+        "tr": "Hayır, sevmez. Ama çikolatayı sever."
+      },
+      {
+        "who": "Sam",
+        "en": "Let's buy chocolate and a card with a cat on it!",
+        "tr": "Çikolata ve üstünde kedi olan bir kart alalım!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Whose birthday is it tomorrow?",
+        "options": [
+          "Mia's",
+          "Sam's",
+          "Lily's"
+        ],
+        "answer": "Mia's"
+      },
+      {
+        "type": "tf",
+        "q": "Mia likes balloons.",
+        "answer": false
+      },
+      {
+        "type": "complete",
+        "q": "Mia doesn't like candy, but she likes ___.",
+        "options": [
+          "chocolate",
+          "nuts",
+          "pastries"
+        ],
+        "answer": "chocolate"
+      },
+      {
+        "type": "who",
+        "q": "Who likes candy?",
+        "options": [
+          "Sam",
+          "Mia",
+          "Lily"
+        ],
+        "answer": "Sam"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Make a birthday card",
+    "kind": "poster",
+    "text": [
+      {
+        "en": "Make a birthday card for your friend!",
+        "tr": "Arkadaşın için bir doğum günü kartı yap!"
+      },
+      {
+        "en": "Think about your friend. What does he like?",
+        "tr": "Arkadaşını düşün. O neyi sever?"
+      },
+      {
+        "en": "Does he like animals? Does he like soccer?",
+        "tr": "Hayvanları sever mi? Futbolu sever mi?"
+      },
+      {
+        "en": "Fold a square piece of paper in half.",
+        "tr": "Kare bir kartonu ikiye katla."
+      },
+      {
+        "en": "Draw a cake and balloons on the front.",
+        "tr": "Ön yüzüne bir pasta ve balonlar çiz."
+      },
+      {
+        "en": "Color the picture red, blue, and yellow.",
+        "tr": "Resmi kırmızı, mavi ve sarıya boya."
+      },
+      {
+        "en": "Open the card and write: Happy birthday!",
+        "tr": "Kartı aç ve yaz: Doğum günün kutlu olsun!"
+      },
+      {
+        "en": "Write your name. Then give the card to your friend.",
+        "tr": "Adını yaz. Sonra kartı arkadaşına ver."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Who is the card for?",
+        "options": [
+          "your friend",
+          "your mom",
+          "your teacher"
+        ],
+        "answer": "your friend"
+      },
+      {
+        "type": "complete",
+        "q": "Draw a cake and ___ on the front.",
+        "options": [
+          "balloons",
+          "flowers",
+          "animals"
+        ],
+        "answer": "balloons"
+      },
+      {
+        "type": "tf",
+        "q": "You write 'Happy birthday!' inside the card.",
+        "answer": true
+      },
+      {
+        "type": "order",
+        "items": [
+          "Fold the card in half.",
+          "Draw a cake and balloons.",
+          "Write 'Happy birthday!'",
+          "Give the card to your friend."
+        ]
+      },
+      {
+        "type": "tf",
+        "q": "You color the picture green and pink.",
+        "answer": false
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write the long form.",
+      "promptTr": "Uzun biçimini yaz.",
+      "frame": "She doesn't like fish. = She ___ like fish.",
+      "model": "She does not like fish."
+    },
+    {
+      "prompt": "Write about what your mom likes.",
+      "promptTr": "Annenin neleri sevdiğini yaz.",
+      "frame": "My mom likes ___. She doesn't like ___.",
+      "model": "My mom likes flowers. She doesn't like candy."
+    },
+    {
+      "prompt": "Write a present for your mom.",
+      "promptTr": "Annen için bir hediye yaz.",
+      "frame": "Let's buy ___ for my mom. She likes ___.",
+      "model": "Let's buy a cake for my mom. She likes cake."
+    }
+  ],
+  "extras": [
+    {
+      "kind": "fluency",
+      "title": "Shopping",
+      "pages": [
+        62,
+        63
+      ],
+      "phrases": [
+        {
+          "en": "Can I help you?",
+          "tr": "Yardımcı olabilir miyim?"
+        },
+        {
+          "en": "I want four apples, please.",
+          "tr": "Dört elma istiyorum, lütfen."
+        },
+        {
+          "en": "Anything else?",
+          "tr": "Başka bir şey?"
+        },
+        {
+          "en": "No, thanks.",
+          "tr": "Hayır, teşekkürler."
+        },
+        {
+          "en": "How much is it?",
+          "tr": "Ne kadar?"
+        },
+        {
+          "en": "Two dollars, please.",
+          "tr": "İki dolar, lütfen."
+        },
+        {
+          "en": "Here you are.",
+          "tr": "Buyurun."
+        },
+        {
+          "en": "Yes, I want the red car, please.",
+          "tr": "Evet, kırmızı arabayı istiyorum, lütfen."
+        }
+      ]
+    }
+  ],
+  "notes": "Fluency Time 3 (p.62-63, Shopping; craft: a market stall) follows Unit 7 and precedes Unit 8, so it is included here as an extra. Reading (Lesson 5) is instructions 'Make a card for your mom'; Lesson 6 speaking uses tennis, art, chocolate, animals. Writing skill: long and short forms (don't = do not, doesn't = does not)."
+}

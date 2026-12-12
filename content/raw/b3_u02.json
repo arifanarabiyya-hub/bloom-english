@@ -1,0 +1,843 @@
+{
+  "id": "b3-u02",
+  "book": "b3",
+  "unit": 2,
+  "title": "My weekend",
+  "titleTr": "Hafta sonum",
+  "topic": "Hobbies",
+  "topicTr": "Hobiler",
+  "pages": [
+    14,
+    19
+  ],
+  "pdfPages": [
+    15,
+    20
+  ],
+  "objectives": [
+    {
+      "en": "I can name hobbies.",
+      "tr": "Hobilerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can say what I like and don't like doing.",
+      "tr": "Yapmayı sevdiğim ve sevmediğim şeyleri söyleyebilirim."
+    },
+    {
+      "en": "I can ask 'Does he like ...?' and answer.",
+      "tr": "'Does he like ...?' diye sorup cevap verebilirim."
+    },
+    {
+      "en": "I can read words with magic e.",
+      "tr": "Sihirli e'li kelimeleri okuyabilirim."
+    },
+    {
+      "en": "I can write short forms like I'm and doesn't.",
+      "tr": "I'm ve doesn't gibi kısa biçimleri yazabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "read comics",
+      "tr": "çizgi roman okumak",
+      "emoji": "📖",
+      "ex": "I like reading comics.",
+      "exTr": "Çizgi roman okumayı severim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "skateboard",
+      "tr": "kaykay yapmak",
+      "emoji": "🛹",
+      "ex": "Sam likes skateboarding in the park.",
+      "exTr": "Sam parkta kaykay yapmayı sever.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "do gymnastics",
+      "tr": "jimnastik yapmak",
+      "emoji": "🤸",
+      "ex": "Can you do gymnastics?",
+      "exTr": "Jimnastik yapabilir misin?",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "play chess",
+      "tr": "satranç oynamak",
+      "emoji": "♟️",
+      "ex": "Grandpa likes playing chess.",
+      "exTr": "Dedem satranç oynamayı sever.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "fish",
+      "tr": "balık tutmak",
+      "emoji": "🎣",
+      "ex": "Dad likes fishing.",
+      "exTr": "Babam balık tutmayı sever.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "play basketball",
+      "tr": "basketbol oynamak",
+      "emoji": "🏀",
+      "ex": "They play basketball after school.",
+      "exTr": "Okuldan sonra basketbol oynarlar.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "take photos",
+      "tr": "fotoğraf çekmek",
+      "emoji": "📷",
+      "ex": "I like taking photos.",
+      "exTr": "Fotoğraf çekmeyi severim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "play volleyball",
+      "tr": "voleybol oynamak",
+      "emoji": "🏐",
+      "ex": "We play volleyball on the beach.",
+      "exTr": "Sahilde voleybol oynarız.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "play the guitar",
+      "tr": "gitar çalmak",
+      "emoji": "🎸",
+      "ex": "My uncle can play the guitar.",
+      "exTr": "Amcam gitar çalabilir.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "shop",
+      "tr": "alışveriş yapmak",
+      "emoji": "🛍️",
+      "ex": "I don't like shopping.",
+      "exTr": "Alışveriş yapmayı sevmem.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "cook",
+      "tr": "yemek pişirmek",
+      "emoji": "🍳",
+      "ex": "Grandma likes cooking.",
+      "exTr": "Büyükannem yemek pişirmeyi sever.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "paint",
+      "tr": "resim yapmak (boyamak)",
+      "emoji": "🎨",
+      "ex": "Lily likes painting flowers.",
+      "exTr": "Lily çiçek resmi yapmayı sever.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "play the piano",
+      "tr": "piyano çalmak",
+      "emoji": "🎹",
+      "ex": "Does she like playing the piano?",
+      "exTr": "Piyano çalmayı sever mi?",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "visit family",
+      "tr": "akrabaları ziyaret etmek",
+      "emoji": "👨‍👩‍👧",
+      "ex": "We visit family at the weekend.",
+      "exTr": "Hafta sonu akrabalarımızı ziyaret ederiz.",
+      "lesson": 5,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I like reading.",
+      "tr": "Okumayı severim."
+    },
+    {
+      "en": "I don't like fishing.",
+      "tr": "Balık tutmayı sevmem."
+    },
+    {
+      "en": "Do you like playing chess?",
+      "tr": "Satranç oynamayı sever misin?"
+    },
+    {
+      "en": "Yes, I do. / No, I don't.",
+      "tr": "Evet, severim. / Hayır, sevmem."
+    },
+    {
+      "en": "He doesn't like skateboarding.",
+      "tr": "O kaykay yapmayı sevmez."
+    },
+    {
+      "en": "Does he like playing chess?",
+      "tr": "O satranç oynamayı sever mi?"
+    },
+    {
+      "en": "Yes, he does. / No, he doesn't.",
+      "tr": "Evet, sever. / Hayır, sevmez."
+    },
+    {
+      "en": "What do you like doing?",
+      "tr": "Ne yapmayı seversin?"
+    },
+    {
+      "en": "I want a penfriend.",
+      "tr": "Bir mektup arkadaşı istiyorum."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b3-u02-g1",
+      "title": "I like / I don't like + verb-ing",
+      "explainTr": "Sevdiğimiz şeyleri söylerken 'like' ve fiilin -ing hâlini kullanırız: I like reading. Sevmediklerimiz için 'don't like' deriz.",
+      "explainAr": "نعبّر عمّا نحب فعله بـ like ثم الفعل مع ing مثل: I like reading. ولما لا نحب نقول don't like.",
+      "rule": "I / You / We / They like + verb-ing · don't like + verb-ing · Do you like ...? Yes, I do. / No, I don't.",
+      "examples": [
+        {
+          "en": "I like playing basketball.",
+          "tr": "Basketbol oynamayı severim.",
+          "hl": [
+            [
+              "I",
+              "pron"
+            ],
+            [
+              "like",
+              "verb"
+            ],
+            [
+              "playing",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "I don't like shopping.",
+          "tr": "Alışveriş yapmayı sevmem.",
+          "hl": [
+            [
+              "don't",
+              "neg"
+            ],
+            [
+              "like",
+              "verb"
+            ],
+            [
+              "shopping",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Do you like cooking?",
+          "tr": "Yemek pişirmeyi sever misin?",
+          "hl": [
+            [
+              "Do",
+              "q"
+            ],
+            [
+              "you",
+              "pron"
+            ],
+            [
+              "cooking",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Yes, I do.",
+          "tr": "Evet, severim.",
+          "hl": [
+            [
+              "do",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "I like ___ comics.",
+          "options": [
+            "reading",
+            "read",
+            "reads"
+          ],
+          "answer": "reading",
+          "tr": "Çizgi roman okumayı severim."
+        },
+        {
+          "type": "choose",
+          "q": "We don't like ___.",
+          "options": [
+            "fishing",
+            "fish",
+            "fishes"
+          ],
+          "answer": "fishing",
+          "tr": "Balık tutmayı sevmeyiz."
+        },
+        {
+          "type": "choose",
+          "q": "___ you like painting? Yes, I do.",
+          "options": [
+            "Do",
+            "Does",
+            "Are"
+          ],
+          "answer": "Do"
+        },
+        {
+          "type": "choose",
+          "q": "Do they like playing chess? No, they ___.",
+          "options": [
+            "don't",
+            "doesn't",
+            "aren't"
+          ],
+          "answer": "don't"
+        },
+        {
+          "type": "choose",
+          "q": "I ___ like shopping. It's boring!",
+          "options": [
+            "don't",
+            "doesn't",
+            "not"
+          ],
+          "answer": "don't",
+          "tr": "Alışveriş yapmayı sevmem. Sıkıcı!"
+        },
+        {
+          "type": "choose",
+          "q": "They ___ taking photos.",
+          "options": [
+            "like",
+            "likes",
+            "liking"
+          ],
+          "answer": "like"
+        },
+        {
+          "type": "order",
+          "words": [
+            "I",
+            "like",
+            "taking",
+            "photos",
+            "."
+          ],
+          "answer": "I like taking photos.",
+          "tr": "Fotoğraf çekmeyi severim."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Do",
+            "you",
+            "like",
+            "cooking",
+            "?"
+          ],
+          "answer": "Do you like cooking?",
+          "tr": "Yemek pişirmeyi sever misin?"
+        },
+        {
+          "type": "tf",
+          "q": "I like skateboarding.",
+          "emoji": "🛹",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "I like playing the piano.",
+          "emoji": "🎸",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "b3-u02-g2",
+      "title": "He likes ... / Does he like ...?",
+      "explainTr": "He, she ve it ile 'likes' deriz. Olumsuz: 'doesn't like'. Soru: 'Does he like ...?' Cevap: 'Yes, he does.' ya da 'No, he doesn't.'",
+      "explainAr": "مع he وshe وit نقول likes، وفي النفي doesn't like، وفي السؤال Does he like ...? والجواب Yes, he does. أو No, he doesn't.",
+      "rule": "He / She likes + verb-ing · doesn't like + verb-ing · Does he like ...? Yes, he does. / No, he doesn't.",
+      "examples": [
+        {
+          "en": "She likes cooking.",
+          "tr": "O yemek pişirmeyi sever.",
+          "hl": [
+            [
+              "She",
+              "pron"
+            ],
+            [
+              "likes",
+              "verb"
+            ],
+            [
+              "cooking",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "He doesn't like skateboarding.",
+          "tr": "O kaykay yapmayı sevmez.",
+          "hl": [
+            [
+              "doesn't",
+              "neg"
+            ],
+            [
+              "skateboarding",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Does he like playing chess?",
+          "tr": "O satranç oynamayı sever mi?",
+          "hl": [
+            [
+              "Does",
+              "q"
+            ],
+            [
+              "he",
+              "pron"
+            ],
+            [
+              "playing",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "No, he doesn't.",
+          "tr": "Hayır, sevmez.",
+          "hl": [
+            [
+              "doesn't",
+              "neg"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "Sam ___ playing football.",
+          "options": [
+            "likes",
+            "like",
+            "liking"
+          ],
+          "answer": "likes",
+          "tr": "Sam futbol oynamayı sever."
+        },
+        {
+          "type": "choose",
+          "q": "Mia doesn't ___ shopping.",
+          "options": [
+            "like",
+            "likes",
+            "liking"
+          ],
+          "answer": "like"
+        },
+        {
+          "type": "choose",
+          "q": "___ your dad like fishing?",
+          "options": [
+            "Does",
+            "Do",
+            "Is"
+          ],
+          "answer": "Does"
+        },
+        {
+          "type": "choose",
+          "q": "Does Lily like painting? Yes, she ___.",
+          "options": [
+            "does",
+            "do",
+            "is"
+          ],
+          "answer": "does"
+        },
+        {
+          "type": "choose",
+          "q": "Does he like cooking? No, he ___.",
+          "options": [
+            "doesn't",
+            "don't",
+            "isn't"
+          ],
+          "answer": "doesn't"
+        },
+        {
+          "type": "choose",
+          "q": "My grandma ___ like volleyball.",
+          "options": [
+            "doesn't",
+            "don't",
+            "isn't"
+          ],
+          "answer": "doesn't",
+          "tr": "Büyükannem voleybolu sevmez."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Does",
+            "she",
+            "like",
+            "playing",
+            "the",
+            "piano",
+            "?"
+          ],
+          "answer": "Does she like playing the piano?",
+          "tr": "Piyano çalmayı sever mi?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "He",
+            "doesn't",
+            "like",
+            "doing",
+            "gymnastics",
+            "."
+          ],
+          "answer": "He doesn't like doing gymnastics.",
+          "tr": "Jimnastik yapmayı sevmez."
+        },
+        {
+          "type": "tf",
+          "q": "He likes playing basketball.",
+          "emoji": "🏀",
+          "answer": true
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "long-vowel",
+    "title": "Magic e: a_e i_e o_e u_e",
+    "titleTr": "Sihirli e: a_e i_e o_e u_e",
+    "focus": [
+      {
+        "g": "a_e",
+        "name": "a-e",
+        "sound": "/eɪ/",
+        "words": [
+          "face",
+          "space",
+          "cake",
+          "game",
+          "lake"
+        ],
+        "tip": "Sondaki e okunmaz ama a'yı 'ey' yapar: feys."
+      },
+      {
+        "g": "i_e",
+        "name": "i-e",
+        "sound": "/aɪ/",
+        "words": [
+          "kite",
+          "bike",
+          "five",
+          "ride",
+          "time"
+        ],
+        "tip": "Sondaki e, i'yi 'ay' yapar: kayt."
+      },
+      {
+        "g": "o_e",
+        "name": "o-e",
+        "sound": "/əʊ/",
+        "words": [
+          "rope",
+          "stone",
+          "home",
+          "nose",
+          "bone"
+        ],
+        "tip": "Sondaki e, o'yu 'ou' yapar: roup."
+      },
+      {
+        "g": "u_e",
+        "name": "u-e",
+        "sound": "/uː/ - /juː/",
+        "words": [
+          "June",
+          "cube",
+          "tube",
+          "flute"
+        ],
+        "tip": "Sondaki e, u'yu uzun 'u:' ya da 'yu:' yapar: Cuun, kyuub."
+      }
+    ],
+    "chant": [
+      "I ride my bike to the lake,",
+      "I fly my kite and eat a cake.",
+      "A cube, a rope, a stone at home —",
+      "Magic e makes the vowel long!"
+    ],
+    "minimalPairs": [
+      [
+        "kit",
+        "kite"
+      ],
+      [
+        "cap",
+        "cape"
+      ],
+      [
+        "hop",
+        "hope"
+      ],
+      [
+        "cub",
+        "cube"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "What do you like doing?",
+    "lines": [
+      {
+        "who": "Sam",
+        "en": "It's Saturday! What do you like doing at the weekend, Lily?",
+        "tr": "Bugün cumartesi! Hafta sonu ne yapmayı seversin Lily?"
+      },
+      {
+        "who": "Lily",
+        "en": "I like painting and taking photos.",
+        "tr": "Resim yapmayı ve fotoğraf çekmeyi severim."
+      },
+      {
+        "who": "Sam",
+        "en": "I don't like painting. I like skateboarding!",
+        "tr": "Ben resim yapmayı sevmem. Kaykay yapmayı severim!"
+      },
+      {
+        "who": "Lily",
+        "en": "Does your dad like skateboarding, too?",
+        "tr": "Baban da kaykay yapmayı sever mi?"
+      },
+      {
+        "who": "Sam",
+        "en": "No, he doesn't. He likes fishing and playing chess.",
+        "tr": "Hayır, sevmez. Balık tutmayı ve satranç oynamayı sever."
+      },
+      {
+        "who": "Mia",
+        "en": "I like cooking!",
+        "tr": "Ben yemek yapmayı severim!"
+      },
+      {
+        "who": "Lily",
+        "en": "Yes, Mia likes making cakes with Mum.",
+        "tr": "Evet, Mia annemle kek yapmayı sever."
+      },
+      {
+        "who": "Sam",
+        "en": "Do you like playing volleyball, Lily?",
+        "tr": "Voleybol oynamayı sever misin Lily?"
+      },
+      {
+        "who": "Lily",
+        "en": "Yes, I do! Let's play in the park.",
+        "tr": "Evet, severim! Hadi parkta oynayalım."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What does Sam like doing?",
+        "options": [
+          "skateboarding",
+          "painting",
+          "cooking"
+        ],
+        "answer": "skateboarding"
+      },
+      {
+        "type": "mcq",
+        "q": "What does Sam's dad like doing?",
+        "options": [
+          "fishing and playing chess",
+          "skateboarding",
+          "playing volleyball"
+        ],
+        "answer": "fishing and playing chess"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'I like cooking!'?",
+        "options": [
+          "Mia",
+          "Lily",
+          "Sam"
+        ],
+        "answer": "Mia"
+      },
+      {
+        "type": "mcq",
+        "q": "Does Lily like playing volleyball?",
+        "options": [
+          "Yes, she does.",
+          "No, she doesn't."
+        ],
+        "answer": "Yes, she does."
+      }
+    ]
+  },
+  "reading": {
+    "title": "An email from a penfriend",
+    "kind": "email",
+    "text": [
+      {
+        "en": "Hi Lily!",
+        "tr": "Merhaba Lily!"
+      },
+      {
+        "en": "My name's Nok and I'm nine.",
+        "tr": "Benim adım Nok ve dokuz yaşındayım."
+      },
+      {
+        "en": "I'm from Thailand.",
+        "tr": "Taylandlıyım."
+      },
+      {
+        "en": "I've got a brother and a sister.",
+        "tr": "Bir erkek kardeşim ve bir kız kardeşim var."
+      },
+      {
+        "en": "At the weekend, I like playing volleyball with my friends.",
+        "tr": "Hafta sonu arkadaşlarımla voleybol oynamayı severim."
+      },
+      {
+        "en": "I like cooking, too.",
+        "tr": "Yemek pişirmeyi de severim."
+      },
+      {
+        "en": "My brother likes doing gymnastics, but he doesn't like reading.",
+        "tr": "Erkek kardeşim jimnastik yapmayı sever ama okumayı sevmez."
+      },
+      {
+        "en": "My sister likes playing the piano.",
+        "tr": "Kız kardeşim piyano çalmayı sever."
+      },
+      {
+        "en": "I don't like shopping. It's boring!",
+        "tr": "Alışveriş yapmayı sevmem. Sıkıcı!"
+      },
+      {
+        "en": "What do you like doing?",
+        "tr": "Sen ne yapmayı seversin?"
+      },
+      {
+        "en": "Please write to me!",
+        "tr": "Lütfen bana yaz!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where is Nok from?",
+        "options": [
+          "Thailand",
+          "Spain",
+          "the UK"
+        ],
+        "answer": "Thailand"
+      },
+      {
+        "type": "tf",
+        "q": "Nok likes shopping.",
+        "answer": false
+      },
+      {
+        "type": "complete",
+        "q": "Nok's brother doesn't like ___.",
+        "options": [
+          "reading",
+          "doing gymnastics"
+        ],
+        "answer": "reading"
+      },
+      {
+        "type": "tf",
+        "q": "Nok's sister likes playing the piano.",
+        "answer": true
+      },
+      {
+        "type": "mcq",
+        "q": "What does Nok like doing at the weekend?",
+        "options": [
+          "playing volleyball",
+          "playing chess",
+          "fishing"
+        ],
+        "answer": "playing volleyball"
+      },
+      {
+        "type": "mcq",
+        "q": "How many brothers and sisters has Nok got?",
+        "options": [
+          "two",
+          "one",
+          "three"
+        ],
+        "answer": "two"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write the short forms.",
+      "promptTr": "Kısa biçimleri yaz.",
+      "frame": "I am → I'm · she is → ___ · we are → ___ · does not → ___",
+      "model": "I am → I'm · she is → she's · we are → we're · does not → doesn't"
+    },
+    {
+      "prompt": "Write an email to a penfriend about your hobbies.",
+      "promptTr": "Mektup arkadaşına hobilerini anlatan bir e-posta yaz.",
+      "frame": "Hi ___! My name's ___. I like ___. I don't like ___. What do you like doing?",
+      "model": "Hi Nok! My name's Elif. I like reading comics and skateboarding. I don't like fishing. What do you like doing?"
+    },
+    {
+      "prompt": "Write about a person in your family.",
+      "promptTr": "Ailenden birini anlat.",
+      "frame": "My ___ likes ___. He / She doesn't like ___.",
+      "model": "My dad likes playing chess. He doesn't like shopping."
+    }
+  ],
+  "extras": [],
+  "notes": "Lesson 5 reading is a penfriends website (not copied). Lesson 6 writing: full forms and short forms with the apostrophe (I am → I'm, does not → doesn't, has not → hasn't)."
+}

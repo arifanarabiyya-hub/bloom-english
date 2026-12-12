@@ -1,0 +1,835 @@
+{
+  "id": "b2-u15",
+  "book": "b2",
+  "unit": 15,
+  "title": "Good job!",
+  "titleTr": "Aferin!",
+  "topic": "People; Ordinal numbers",
+  "topicTr": "İnsanlar; Sıra sayıları",
+  "pages": [
+    120,
+    129
+  ],
+  "pdfPages": [
+    121,
+    130
+  ],
+  "objectives": [
+    {
+      "en": "I can say man, men, woman, women, child, children.",
+      "tr": "man, men, woman, women, child, children diyebilirim."
+    },
+    {
+      "en": "I can say first, second, third and fourth.",
+      "tr": "Birinci, ikinci, üçüncü ve dördüncü diyebilirim."
+    },
+    {
+      "en": "I can say 'There were some ...' and 'There weren't any ...'.",
+      "tr": "'There were some ...' ve 'There weren't any ...' diyebilirim."
+    },
+    {
+      "en": "I can read words with ng and nk.",
+      "tr": "ng ve nk ile biten kelimeleri okuyabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "man",
+      "tr": "adam",
+      "emoji": "👨",
+      "ex": "The man is tall.",
+      "exTr": "Adam uzun boylu.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "men",
+      "tr": "adamlar",
+      "emoji": "👬",
+      "ex": "There were two men in the classroom.",
+      "exTr": "Sınıfta iki adam vardı.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "woman",
+      "tr": "kadın",
+      "emoji": "👩",
+      "ex": "The woman is a teacher.",
+      "exTr": "Kadın bir öğretmen.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "women",
+      "tr": "kadınlar",
+      "emoji": "👭",
+      "ex": "There were three women at the party.",
+      "exTr": "Partide üç kadın vardı.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "child",
+      "tr": "çocuk",
+      "emoji": "🧒",
+      "ex": "This child is my cousin.",
+      "exTr": "Bu çocuk benim kuzenim.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "children",
+      "tr": "çocuklar",
+      "emoji": "👫",
+      "ex": "The children are in the school yard.",
+      "exTr": "Çocuklar okul bahçesinde.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "finish line",
+      "tr": "bitiş çizgisi",
+      "emoji": "🏁",
+      "ex": "Run to the finish line!",
+      "exTr": "Bitiş çizgisine koş!",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "first",
+      "tr": "birinci",
+      "emoji": "🥇",
+      "ex": "Sam was first.",
+      "exTr": "Sam birinci oldu.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "second",
+      "tr": "ikinci",
+      "emoji": "🥈",
+      "ex": "Lily was second.",
+      "exTr": "Lily ikinci oldu.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "third",
+      "tr": "üçüncü",
+      "emoji": "🥉",
+      "ex": "I was third.",
+      "exTr": "Ben üçüncü oldum.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "fourth",
+      "tr": "dördüncü",
+      "emoji": "4️⃣",
+      "ex": "My friend was fourth.",
+      "exTr": "Arkadaşım dördüncü oldu.",
+      "lesson": 3,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "There weren't any children.",
+      "tr": "Hiç çocuk yoktu."
+    },
+    {
+      "en": "There were some teachers.",
+      "tr": "Birkaç öğretmen vardı."
+    },
+    {
+      "en": "How many men were there?",
+      "tr": "Kaç adam vardı?"
+    },
+    {
+      "en": "There were two men.",
+      "tr": "İki adam vardı."
+    },
+    {
+      "en": "It was a great day!",
+      "tr": "Harika bir gündü!"
+    },
+    {
+      "en": "Well done!",
+      "tr": "Aferin! / Çok iyi!"
+    },
+    {
+      "en": "What's Suzy doing? She's running.",
+      "tr": "Suzy ne yapıyor? Koşuyor."
+    },
+    {
+      "en": "Is she sad? No, she isn't. She's happy.",
+      "tr": "Üzgün mü? Hayır, değil. Mutlu."
+    },
+    {
+      "en": "Look at the babies.",
+      "tr": "Bebeklere bak."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b2-u15-g1",
+      "title": "There were some ... / There weren't any ...",
+      "explainTr": "Geçmişte bir yerde birden çok şey olduğunu söylemek için 'There were some ...' deriz. Hiç olmadığını söylemek için 'There weren't any ...' deriz.",
+      "explainAr": "نقول There were some ... لأشياء كانت موجودة في الماضي، و There weren't any ... عندما لم يكن هناك أي شيء.",
+      "rule": "There were + some + çoğul · There weren't + any + çoğul",
+      "examples": [
+        {
+          "en": "There were some teachers.",
+          "tr": "Birkaç öğretmen vardı.",
+          "hl": [
+            [
+              "There",
+              "pron"
+            ],
+            [
+              "were",
+              "be"
+            ],
+            [
+              "some",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "There weren't any children.",
+          "tr": "Hiç çocuk yoktu.",
+          "hl": [
+            [
+              "There",
+              "pron"
+            ],
+            [
+              "weren't",
+              "neg"
+            ],
+            [
+              "any",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "There were some women in the school yard.",
+          "tr": "Okul bahçesinde birkaç kadın vardı.",
+          "hl": [
+            [
+              "There",
+              "pron"
+            ],
+            [
+              "were",
+              "be"
+            ],
+            [
+              "some",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "There weren't any men.",
+          "tr": "Hiç adam yoktu.",
+          "hl": [
+            [
+              "There",
+              "pron"
+            ],
+            [
+              "weren't",
+              "neg"
+            ],
+            [
+              "any",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "There were ___ children in the park.",
+          "options": [
+            "some",
+            "any"
+          ],
+          "answer": "some",
+          "tr": "Parkta birkaç çocuk vardı."
+        },
+        {
+          "type": "choose",
+          "q": "There weren't ___ teachers in the classroom.",
+          "options": [
+            "any",
+            "some"
+          ],
+          "answer": "any",
+          "tr": "Sınıfta hiç öğretmen yoktu."
+        },
+        {
+          "type": "choose",
+          "q": "There ___ any cakes at the party.",
+          "options": [
+            "weren't",
+            "were",
+            "wasn't"
+          ],
+          "answer": "weren't",
+          "tr": "Partide hiç pasta yoktu."
+        },
+        {
+          "type": "choose",
+          "q": "There ___ some men at the station.",
+          "options": [
+            "were",
+            "weren't",
+            "was"
+          ],
+          "answer": "were",
+          "tr": "İstasyonda birkaç adam vardı."
+        },
+        {
+          "type": "choose",
+          "q": "There weren't any ___.",
+          "options": [
+            "children",
+            "child",
+            "a child"
+          ],
+          "answer": "children",
+          "tr": "Hiç çocuk yoktu."
+        },
+        {
+          "type": "choose",
+          "q": "How many women were there? There ___ three women.",
+          "options": [
+            "were",
+            "was",
+            "weren't"
+          ],
+          "answer": "were",
+          "tr": "Kaç kadın vardı? Üç kadın vardı."
+        },
+        {
+          "type": "order",
+          "words": [
+            "There",
+            "were",
+            "some",
+            "women",
+            "."
+          ],
+          "answer": "There were some women.",
+          "tr": "Birkaç kadın vardı."
+        },
+        {
+          "type": "order",
+          "words": [
+            "There",
+            "weren't",
+            "any",
+            "men",
+            "."
+          ],
+          "answer": "There weren't any men.",
+          "tr": "Hiç adam yoktu."
+        },
+        {
+          "type": "choose",
+          "q": "There weren't ___ dogs at school.",
+          "options": [
+            "any",
+            "some",
+            "a"
+          ],
+          "answer": "any",
+          "tr": "Okulda hiç köpek yoktu."
+        },
+        {
+          "type": "choose",
+          "q": "___ were some guests at the wedding.",
+          "options": [
+            "There",
+            "They",
+            "It"
+          ],
+          "answer": "There",
+          "tr": "Düğünde birkaç misafir vardı."
+        }
+      ]
+    },
+    {
+      "id": "b2-u15-g2",
+      "title": "Irregular plurals: man → men, woman → women, child → children",
+      "explainTr": "Çoğu kelimeye -s ekleyerek çoğul yaparız: boy → boys. Bazı kelimeler değişir: man → men, woman → women, child → children. Sonu -y olan bazı kelimeler -ies olur: baby → babies.",
+      "explainAr": "نجمع أغلب الكلمات بإضافة s مثل boys. وبعض الكلمات تتغير: man → men و woman → women و child → children. وبعض الكلمات المنتهية بـ y تصبح ies مثل babies.",
+      "rule": "boy → boys · baby → babies · man → men · woman → women · child → children",
+      "examples": [
+        {
+          "en": "one man, two men",
+          "tr": "bir adam, iki adam",
+          "hl": [
+            [
+              "men",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "one woman, three women",
+          "tr": "bir kadın, üç kadın",
+          "hl": [
+            [
+              "women",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "one child, four children",
+          "tr": "bir çocuk, dört çocuk",
+          "hl": [
+            [
+              "children",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "one baby, two babies",
+          "tr": "bir bebek, iki bebek",
+          "hl": [
+            [
+              "babies",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "one monkey, five monkeys",
+          "tr": "bir maymun, beş maymun",
+          "hl": [
+            [
+              "monkeys",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "one man, two ___",
+          "options": [
+            "men",
+            "mans",
+            "mens"
+          ],
+          "answer": "men",
+          "tr": "bir adam, iki adam"
+        },
+        {
+          "type": "choose",
+          "q": "one woman, three ___",
+          "options": [
+            "women",
+            "womans",
+            "woman"
+          ],
+          "answer": "women",
+          "tr": "bir kadın, üç kadın"
+        },
+        {
+          "type": "choose",
+          "q": "one child, four ___",
+          "options": [
+            "children",
+            "childs",
+            "childrens"
+          ],
+          "answer": "children",
+          "tr": "bir çocuk, dört çocuk"
+        },
+        {
+          "type": "choose",
+          "q": "one baby, two ___",
+          "options": [
+            "babies",
+            "babys",
+            "baby"
+          ],
+          "answer": "babies",
+          "tr": "bir bebek, iki bebek"
+        },
+        {
+          "type": "choose",
+          "q": "one boy, five ___",
+          "options": [
+            "boys",
+            "boies",
+            "boyes"
+          ],
+          "answer": "boys",
+          "tr": "bir oğlan, beş oğlan"
+        },
+        {
+          "type": "choose",
+          "q": "one party, two ___",
+          "options": [
+            "parties",
+            "partys",
+            "party"
+          ],
+          "answer": "parties",
+          "tr": "bir parti, iki parti"
+        },
+        {
+          "type": "choose",
+          "q": "Look at the funny ___!",
+          "options": [
+            "monkeys",
+            "monkies",
+            "monkey"
+          ],
+          "answer": "monkeys",
+          "tr": "Komik maymunlara bak!"
+        },
+        {
+          "type": "choose",
+          "q": "There were six ___ at the finish line.",
+          "options": [
+            "children",
+            "child",
+            "childs"
+          ],
+          "answer": "children",
+          "tr": "Bitiş çizgisinde altı çocuk vardı."
+        },
+        {
+          "type": "order",
+          "words": [
+            "The",
+            "women",
+            "are",
+            "singing",
+            "."
+          ],
+          "answer": "The women are singing.",
+          "tr": "Kadınlar şarkı söylüyor."
+        },
+        {
+          "type": "tf",
+          "q": "This is one man.",
+          "emoji": "👨",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "These are two men.",
+          "emoji": "👩",
+          "answer": false
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "other",
+    "title": "Word endings: ng / nk",
+    "titleTr": "Kelime sonları: ng / nk",
+    "focus": [
+      {
+        "g": "ng",
+        "name": "n-g",
+        "sound": "/ŋ/",
+        "words": [
+          "ring",
+          "king",
+          "swing",
+          "sing",
+          "long"
+        ],
+        "tip": "ng genizden çıkan tek bir sestir; sonda 'g'yi ayrıca söyleme: king = 'kiŋ'."
+      },
+      {
+        "g": "nk",
+        "name": "n-k",
+        "sound": "/ŋk/",
+        "words": [
+          "bank",
+          "drink",
+          "pink",
+          "sink",
+          "think"
+        ],
+        "tip": "Önce genizden 'ŋ' sesi, sonra kısa bir 'k': pink = 'piŋk'."
+      }
+    ],
+    "chant": [
+      "The king can sing, sing, sing.",
+      "Look at his pink ring, ring, ring!",
+      "Drink your milk, then swing, swing, swing."
+    ],
+    "minimalPairs": [
+      [
+        "sing",
+        "sink"
+      ],
+      [
+        "wing",
+        "wink"
+      ],
+      [
+        "thing",
+        "think"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "The school race",
+    "lines": [
+      {
+        "who": "Mr. Brown",
+        "en": "Hello, Lily. Was the race fun?",
+        "tr": "Merhaba Lily. Yarış eğlenceli miydi?"
+      },
+      {
+        "who": "Lily",
+        "en": "Yes, it was great! There were some men and women at the finish line.",
+        "tr": "Evet, harikaydı! Bitiş çizgisinde birkaç adam ve kadın vardı."
+      },
+      {
+        "who": "Mr. Brown",
+        "en": "Who was first?",
+        "tr": "Kim birinci oldu?"
+      },
+      {
+        "who": "Lily",
+        "en": "Sam was first. He was very fast!",
+        "tr": "Sam birinci oldu. Çok hızlıydı!"
+      },
+      {
+        "who": "Mr. Brown",
+        "en": "Good job, Sam! And you, Lily?",
+        "tr": "Aferin, Sam! Ya sen, Lily?"
+      },
+      {
+        "who": "Lily",
+        "en": "I was third. Mia was fourth.",
+        "tr": "Ben üçüncü oldum. Mia dördüncü oldu."
+      },
+      {
+        "who": "Sam",
+        "en": "There weren't any sad children. Everyone was happy!",
+        "tr": "Hiç üzgün çocuk yoktu. Herkes mutluydu!"
+      },
+      {
+        "who": "Mr. Brown",
+        "en": "Well done, children!",
+        "tr": "Aferin size, çocuklar!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "who",
+        "q": "Who was first?",
+        "options": [
+          "Sam",
+          "Lily",
+          "Mia"
+        ],
+        "answer": "Sam"
+      },
+      {
+        "type": "mcq",
+        "q": "Lily was ___.",
+        "options": [
+          "third",
+          "first",
+          "fourth"
+        ],
+        "answer": "third"
+      },
+      {
+        "type": "who",
+        "q": "Who was fourth?",
+        "options": [
+          "Mia",
+          "Lily",
+          "Sam"
+        ],
+        "answer": "Mia"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'Good job, Sam!'?",
+        "options": [
+          "Mr. Brown",
+          "Lily",
+          "Mia"
+        ],
+        "answer": "Mr. Brown"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Benny the toy bear",
+    "kind": "story",
+    "text": [
+      {
+        "en": "Benny is a toy bear. He is in a big toy store.",
+        "tr": "Benny bir oyuncak ayı. Büyük bir oyuncak mağazasında duruyor."
+      },
+      {
+        "en": "Every day, there are lots of children in the store.",
+        "tr": "Her gün mağazada bir sürü çocuk oluyor."
+      },
+      {
+        "en": "But Benny is sad. The children don't look at him.",
+        "tr": "Ama Benny üzgün. Çocuklar ona bakmıyor."
+      },
+      {
+        "en": "One day, a little girl comes in. She is wearing a red scarf.",
+        "tr": "Bir gün küçük bir kız içeri giriyor. Kırmızı bir atkı takıyor."
+      },
+      {
+        "en": "She looks at Benny. \"I like this bear!\" she says.",
+        "tr": "Benny'ye bakıyor. \"Bu ayıyı sevdim!\" diyor."
+      },
+      {
+        "en": "Now Benny is in her bedroom, next to her bed.",
+        "tr": "Artık Benny onun yatak odasında, yatağının yanında."
+      },
+      {
+        "en": "He isn't sad. He is very, very happy!",
+        "tr": "Üzgün değil. Çok ama çok mutlu!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where is Benny at first?",
+        "options": [
+          "in a toy store",
+          "in a bedroom",
+          "at the zoo"
+        ],
+        "answer": "in a toy store"
+      },
+      {
+        "type": "tf",
+        "q": "Benny is sad in the store.",
+        "answer": true
+      },
+      {
+        "type": "complete",
+        "q": "The girl is wearing a red ___.",
+        "options": [
+          "scarf",
+          "skirt",
+          "shirt"
+        ],
+        "answer": "scarf"
+      },
+      {
+        "type": "order",
+        "items": [
+          "Benny is sad in the store.",
+          "A little girl comes in.",
+          "Benny is in her bedroom."
+        ]
+      },
+      {
+        "type": "tf",
+        "q": "At the end, Benny is sad.",
+        "answer": false
+      },
+      {
+        "type": "mcq",
+        "q": "Who likes Benny?",
+        "options": [
+          "a little girl",
+          "a man",
+          "a goat"
+        ],
+        "answer": "a little girl"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write the plurals.",
+      "promptTr": "Çoğullarını yaz.",
+      "frame": "one man → two ___ · one child → three ___ · one baby → four ___",
+      "model": "one man → two men · one child → three children · one baby → four babies"
+    },
+    {
+      "prompt": "Write about your school open day.",
+      "promptTr": "Okulunun açık gününü anlat.",
+      "frame": "It was a great day! There were some ___. There weren't any ___.",
+      "model": "It was a great day! There were some moms and dads. There weren't any dogs."
+    },
+    {
+      "prompt": "Write about a race.",
+      "promptTr": "Bir yarışı anlat.",
+      "frame": "There was a race. I was ___. My friend was ___.",
+      "model": "There was a race. I was second. My friend was first."
+    }
+  ],
+  "extras": [
+    {
+      "kind": "review",
+      "title": "Review 5 (Units 13-15)",
+      "pages": [
+        126,
+        127
+      ],
+      "phrases": [
+        {
+          "en": "Hello, welcome. Everyone's in the living room.",
+          "tr": "Merhaba, hoş geldin. Herkes oturma odasında."
+        },
+        {
+          "en": "OK. This is for you, Grandma.",
+          "tr": "Tamam. Bu senin için, büyükanne."
+        },
+        {
+          "en": "Thanks for having me.",
+          "tr": "Beni ağırladığınız için teşekkürler."
+        },
+        {
+          "en": "You're welcome. See you soon.",
+          "tr": "Rica ederim. Yakında görüşürüz."
+        },
+        {
+          "en": "The girl is taller than her brother.",
+          "tr": "Kız, erkek kardeşinden daha uzun."
+        },
+        {
+          "en": "They were in the school yard.",
+          "tr": "Onlar okul bahçesindeydi."
+        },
+        {
+          "en": "Our teacher wasn't sad.",
+          "tr": "Öğretmenimiz üzgün değildi."
+        }
+      ]
+    },
+    {
+      "kind": "endmatter",
+      "title": "End of book (copyright page and back cover)",
+      "pages": [
+        128,
+        129
+      ],
+      "phrases": []
+    }
+  ],
+  "notes": "Book pages 120-125 = Unit 15; 126-127 = Review 5 (Units 13-15). PDF pages 129-130 are the copyright/acknowledgements page and the back cover; they have no printed page numbers (numbers 128-129 are inferred from the +1 offset) and no learning content, so no phrases were taken from them. The Lesson 6 speaking box (cold, happy, scared, sad, hot, brave) only recycles known feelings words, so none are added. The writing skill in the book uses -s / -ies plurals (boys, monkeys, babies, parties); these are included in grammar g2 with the irregular plurals."
+}

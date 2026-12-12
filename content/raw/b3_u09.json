@@ -1,0 +1,888 @@
+{
+  "id": "b3-u09",
+  "book": "b3",
+  "unit": 9,
+  "title": "What's the fastest animal in the world?",
+  "titleTr": "Dünyadaki en hızlı hayvan hangisi?",
+  "topic": "Describing places",
+  "topicTr": "Yerleri tanımlama",
+  "pages": [
+    64,
+    69
+  ],
+  "pdfPages": [
+    65,
+    70
+  ],
+  "objectives": [
+    {
+      "en": "I can name places in nature like lakes, mountains and rivers.",
+      "tr": "Göl, dağ ve nehir gibi doğadaki yerlerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can compare two things with -er than.",
+      "tr": "İki şeyi -er than ile karşılaştırabilirim."
+    },
+    {
+      "en": "I can say which is the biggest, highest or fastest.",
+      "tr": "En büyük, en yüksek ya da en hızlı olanı söyleyebilirim."
+    },
+    {
+      "en": "I can read and say words ending in nd, nt and mp.",
+      "tr": "nd, nt ve mp ile biten kelimeleri okuyup söyleyebilirim."
+    },
+    {
+      "en": "I can put always, sometimes and never in the right place.",
+      "tr": "always, sometimes ve never kelimelerini cümlede doğru yere koyabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "lake",
+      "tr": "göl",
+      "emoji": "🏞️",
+      "ex": "We swim in the lake in summer.",
+      "exTr": "Yazın gölde yüzeriz.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "mountain",
+      "tr": "dağ",
+      "emoji": "⛰️",
+      "ex": "The mountain is very high.",
+      "exTr": "Dağ çok yüksek.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "waterfall",
+      "tr": "şelale",
+      "emoji": "",
+      "ex": "Look at the big waterfall!",
+      "exTr": "Şu büyük şelaleye bak!",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "ocean",
+      "tr": "okyanus",
+      "emoji": "🌊",
+      "ex": "Whales live in the ocean.",
+      "exTr": "Balinalar okyanusta yaşar.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "wide",
+      "tr": "geniş",
+      "emoji": "↔️",
+      "ex": "This river is very wide.",
+      "exTr": "Bu nehir çok geniş.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "big",
+      "tr": "büyük",
+      "emoji": "🐘",
+      "ex": "An elephant is big.",
+      "exTr": "Fil büyüktür.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "deep",
+      "tr": "derin",
+      "emoji": "",
+      "ex": "The lake is very deep.",
+      "exTr": "Göl çok derin.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "high",
+      "tr": "yüksek",
+      "emoji": "🏔️",
+      "ex": "The wall is very high.",
+      "exTr": "Duvar çok yüksek.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "building",
+      "tr": "bina",
+      "emoji": "🏢",
+      "ex": "My school is a big building.",
+      "exTr": "Okulum büyük bir bina.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "country",
+      "tr": "ülke",
+      "emoji": "🗺️",
+      "ex": "Turkey is a big country.",
+      "exTr": "Türkiye büyük bir ülke.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "bridge",
+      "tr": "köprü",
+      "emoji": "🌉",
+      "ex": "We walk over the bridge.",
+      "exTr": "Köprünün üzerinden yürürüz.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "river",
+      "tr": "nehir",
+      "emoji": "",
+      "ex": "There are fish in the river.",
+      "exTr": "Nehirde balıklar var.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "old",
+      "tr": "eski",
+      "emoji": "🏛️",
+      "ex": "This building is very old.",
+      "exTr": "Bu bina çok eski.",
+      "lesson": 5,
+      "src": "book"
+    },
+    {
+      "en": "long",
+      "tr": "uzun",
+      "emoji": "📏",
+      "ex": "The river is long.",
+      "exTr": "Nehir uzun.",
+      "lesson": 5,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "What's the highest mountain in the world?",
+      "tr": "Dünyadaki en yüksek dağ hangisi?"
+    },
+    {
+      "en": "What's the fastest animal in the world?",
+      "tr": "Dünyadaki en hızlı hayvan hangisi?"
+    },
+    {
+      "en": "The fastest animal in the world is the cheetah.",
+      "tr": "Dünyadaki en hızlı hayvan çitadır."
+    },
+    {
+      "en": "Russia is bigger than the UK.",
+      "tr": "Rusya Birleşik Krallık'tan daha büyüktür."
+    },
+    {
+      "en": "The Nile is longer than the Volga.",
+      "tr": "Nil Nehri Volga'dan daha uzundur."
+    },
+    {
+      "en": "My sandcastle is bigger than your sandcastle.",
+      "tr": "Benim kumdan kalem seninkinden daha büyük."
+    },
+    {
+      "en": "What's the biggest lake in Spain?",
+      "tr": "İspanya'daki en büyük göl hangisi?"
+    },
+    {
+      "en": "I've got a quiz for you today!",
+      "tr": "Bugün sizin için bir bilgi yarışmam var!"
+    },
+    {
+      "en": "That's right!",
+      "tr": "Doğru!"
+    },
+    {
+      "en": "I always go to the shopping mall.",
+      "tr": "Her zaman alışveriş merkezine giderim."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b3-u09-g1",
+      "title": "Comparative adjectives: -er than",
+      "explainTr": "İki şeyi karşılaştırırken sıfatın sonuna -er ekleyip 'than' deriz: long → longer than. 'big' gibi kısa kelimelerde son harf ikiye katlanır: bigger. 'wide' gibi e ile bitenlere sadece -r eklenir: wider.",
+      "explainAr": "لنقارن بين شيئين نضيف er إلى الصفة ثم than مثل longer than. في big يتضاعف الحرف الأخير bigger، وفي wide نضيف r فقط wider.",
+      "rule": "long → longer than · big → bigger than · wide → wider than",
+      "examples": [
+        {
+          "en": "The Nile is longer than the Volga.",
+          "tr": "Nil, Volga'dan daha uzundur.",
+          "hl": [
+            [
+              "longer",
+              "key"
+            ],
+            [
+              "than",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Russia is bigger than the UK.",
+          "tr": "Rusya, Birleşik Krallık'tan daha büyüktür.",
+          "hl": [
+            [
+              "bigger",
+              "key"
+            ],
+            [
+              "than",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "The Pacific Ocean is wider than the Atlantic Ocean.",
+          "tr": "Pasifik Okyanusu, Atlas Okyanusu'ndan daha geniştir.",
+          "hl": [
+            [
+              "wider",
+              "key"
+            ],
+            [
+              "than",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "My sandcastle is bigger than your sandcastle.",
+          "tr": "Benim kumdan kalem seninkinden daha büyük.",
+          "hl": [
+            [
+              "bigger",
+              "key"
+            ],
+            [
+              "than",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "An elephant is ___ than a mouse.",
+          "options": [
+            "bigger",
+            "smaller",
+            "biggest"
+          ],
+          "answer": "bigger",
+          "tr": "Fil, fareden daha büyüktür."
+        },
+        {
+          "type": "choose",
+          "q": "A giraffe is ___ than a cat.",
+          "options": [
+            "taller",
+            "shorter",
+            "tallest"
+          ],
+          "answer": "taller",
+          "tr": "Zürafa, kediden daha uzundur."
+        },
+        {
+          "type": "choose",
+          "q": "A car is ___ than a bike.",
+          "options": [
+            "faster",
+            "slower",
+            "fastest"
+          ],
+          "answer": "faster",
+          "tr": "Araba, bisikletten daha hızlıdır."
+        },
+        {
+          "type": "choose",
+          "q": "A mouse is ___ than a cheetah.",
+          "options": [
+            "slower",
+            "faster",
+            "bigger"
+          ],
+          "answer": "slower",
+          "tr": "Fare, çitadan daha yavaştır."
+        },
+        {
+          "type": "choose",
+          "q": "big → ___",
+          "options": [
+            "bigger",
+            "biger",
+            "more big"
+          ],
+          "answer": "bigger"
+        },
+        {
+          "type": "choose",
+          "q": "wide → ___",
+          "options": [
+            "wider",
+            "wideer",
+            "widder"
+          ],
+          "answer": "wider"
+        },
+        {
+          "type": "choose",
+          "q": "A grape is smaller ___ an apple.",
+          "options": [
+            "than",
+            "that",
+            "then"
+          ],
+          "answer": "than",
+          "tr": "Üzüm, elmadan daha küçüktür."
+        },
+        {
+          "type": "order",
+          "words": [
+            "A",
+            "river",
+            "is",
+            "longer",
+            "than",
+            "a",
+            "lake",
+            "."
+          ],
+          "answer": "A river is longer than a lake.",
+          "tr": "Nehir, gölden daha uzundur."
+        },
+        {
+          "type": "order",
+          "words": [
+            "The",
+            "mountain",
+            "is",
+            "higher",
+            "than",
+            "the",
+            "building",
+            "."
+          ],
+          "answer": "The mountain is higher than the building.",
+          "tr": "Dağ, binadan daha yüksektir."
+        },
+        {
+          "type": "tf",
+          "q": "A mouse is bigger than an elephant.",
+          "emoji": "🐭",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "b3-u09-g2",
+      "title": "Superlative adjectives: the -est",
+      "explainTr": "Bir grubun içinde 'en' demek için sıfatın önüne 'the', sonuna -est ekleriz: the fastest (en hızlı). 'big' için son harf ikiye katlanır: the biggest.",
+      "explainAr": "لنقول الأكثر في مجموعة نضع the قبل الصفة ونضيف est مثل the fastest. وفي big يتضاعف الحرف: the biggest.",
+      "rule": "fast → the fastest · high → the highest · big → the biggest",
+      "examples": [
+        {
+          "en": "What's the fastest animal in the world?",
+          "tr": "Dünyadaki en hızlı hayvan hangisi?",
+          "hl": [
+            [
+              "What's",
+              "q"
+            ],
+            [
+              "the fastest",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "The fastest animal in the world is the cheetah.",
+          "tr": "Dünyadaki en hızlı hayvan çitadır.",
+          "hl": [
+            [
+              "The fastest",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "Russia is the biggest country in the world.",
+          "tr": "Rusya dünyadaki en büyük ülkedir.",
+          "hl": [
+            [
+              "the biggest",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "The Pacific Ocean is the widest ocean in the world.",
+          "tr": "Pasifik Okyanusu dünyadaki en geniş okyanustur.",
+          "hl": [
+            [
+              "the widest",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "Mount Everest is the ___ mountain in the world.",
+          "options": [
+            "highest",
+            "higher",
+            "high"
+          ],
+          "answer": "highest",
+          "tr": "Everest Dağı dünyadaki en yüksek dağdır."
+        },
+        {
+          "type": "choose",
+          "q": "The cheetah is the ___ land animal in the world.",
+          "options": [
+            "fastest",
+            "faster",
+            "fast"
+          ],
+          "answer": "fastest",
+          "tr": "Çita dünyadaki en hızlı hayvandır."
+        },
+        {
+          "type": "choose",
+          "q": "A melon is the ___ fruit: a grape, an apple or a melon?",
+          "options": [
+            "biggest",
+            "smallest",
+            "bigger"
+          ],
+          "answer": "biggest",
+          "tr": "Kavun en büyük meyvedir."
+        },
+        {
+          "type": "choose",
+          "q": "A grape is the ___ fruit: a grape, an apple or a melon?",
+          "options": [
+            "smallest",
+            "biggest",
+            "smaller"
+          ],
+          "answer": "smallest",
+          "tr": "Üzüm en küçük meyvedir."
+        },
+        {
+          "type": "choose",
+          "q": "The giraffe is ___ tallest animal.",
+          "options": [
+            "the",
+            "a",
+            "than"
+          ],
+          "answer": "the",
+          "tr": "Zürafa en uzun hayvandır."
+        },
+        {
+          "type": "choose",
+          "q": "big → the ___",
+          "options": [
+            "biggest",
+            "bigest",
+            "most big"
+          ],
+          "answer": "biggest"
+        },
+        {
+          "type": "choose",
+          "q": "What's the ___ river in the world? The Nile.",
+          "options": [
+            "longest",
+            "longer",
+            "long"
+          ],
+          "answer": "longest",
+          "tr": "Dünyadaki en uzun nehir hangisi? Nil."
+        },
+        {
+          "type": "order",
+          "words": [
+            "What's",
+            "the",
+            "biggest",
+            "ocean",
+            "in",
+            "the",
+            "world",
+            "?"
+          ],
+          "answer": "What's the biggest ocean in the world?",
+          "tr": "Dünyadaki en büyük okyanus hangisi?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "Sam",
+            "is",
+            "the",
+            "tallest",
+            "boy",
+            "in",
+            "the",
+            "class",
+            "."
+          ],
+          "answer": "Sam is the tallest boy in the class.",
+          "tr": "Sam sınıftaki en uzun boylu çocuktur."
+        },
+        {
+          "type": "tf",
+          "q": "This is the slowest animal: a cheetah.",
+          "emoji": "🐆",
+          "answer": false
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "blend",
+    "title": "nd, nt and mp endings",
+    "titleTr": "nd, nt ve mp ile biten kelimeler",
+    "focus": [
+      {
+        "g": "nd",
+        "name": "n-d",
+        "sound": "/nd/",
+        "words": [
+          "sand",
+          "pond",
+          "hand",
+          "wind"
+        ],
+        "tip": "Önce 'n' de, sonra hemen yumuşak bir 'd' ekle: sand."
+      },
+      {
+        "g": "nt",
+        "name": "n-t",
+        "sound": "/nt/",
+        "words": [
+          "plant",
+          "tent",
+          "ant",
+          "went"
+        ],
+        "tip": "'n' sesinden sonra kısa ve sert bir 't' söyle: tent."
+      },
+      {
+        "g": "mp",
+        "name": "m-p",
+        "sound": "/mp/",
+        "words": [
+          "lamp",
+          "camp",
+          "jump",
+          "bump"
+        ],
+        "tip": "Dudaklarını kapatıp 'm' de, sonra dudaklarını açarak 'p' patlat: lamp."
+      }
+    ],
+    "chant": [
+      "Jump on the sand, jump by the pond!",
+      "Plant a little plant next to the tent.",
+      "Turn on the lamp at the big, big camp."
+    ],
+    "minimalPairs": [
+      [
+        "tent",
+        "ten"
+      ],
+      [
+        "sand",
+        "sad"
+      ],
+      [
+        "camp",
+        "cap"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "Mr Brown's quiz",
+    "lines": [
+      {
+        "who": "Mr Brown",
+        "en": "Good morning, class! I've got a quiz for you today.",
+        "tr": "Günaydın sınıf! Bugün sizin için bir bilgi yarışmam var."
+      },
+      {
+        "who": "Sam",
+        "en": "Great! I love quizzes!",
+        "tr": "Harika! Bilgi yarışmalarını çok severim!"
+      },
+      {
+        "who": "Mr Brown",
+        "en": "What's the longest river in the world, Lily?",
+        "tr": "Dünyadaki en uzun nehir hangisi, Lily?"
+      },
+      {
+        "who": "Lily",
+        "en": "It's the Nile.",
+        "tr": "Nil Nehri."
+      },
+      {
+        "who": "Mr Brown",
+        "en": "That's right! Sam, what's the biggest country in the world?",
+        "tr": "Doğru! Sam, dünyadaki en büyük ülke hangisi?"
+      },
+      {
+        "who": "Sam",
+        "en": "Is it the USA?",
+        "tr": "ABD mi?"
+      },
+      {
+        "who": "Lily",
+        "en": "No, Sam! Russia is bigger than the USA. Russia is the biggest.",
+        "tr": "Hayır, Sam! Rusya, ABD'den daha büyük. En büyüğü Rusya."
+      },
+      {
+        "who": "Mr Brown",
+        "en": "Very good, Lily. Is a waterfall higher than a mountain?",
+        "tr": "Çok iyi, Lily. Şelale dağdan daha yüksek midir?"
+      },
+      {
+        "who": "Sam",
+        "en": "No, it isn't. The mountain is higher!",
+        "tr": "Hayır, değildir. Dağ daha yüksektir!"
+      },
+      {
+        "who": "Mr Brown",
+        "en": "That's right, Sam. Well done, everyone!",
+        "tr": "Doğru, Sam. Herkes çok iyiydi!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What's the longest river in the world?",
+        "options": [
+          "the Nile",
+          "the Volga",
+          "the Thames"
+        ],
+        "answer": "the Nile"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'Is it the USA?'?",
+        "options": [
+          "Sam",
+          "Lily",
+          "Mr Brown"
+        ],
+        "answer": "Sam"
+      },
+      {
+        "type": "mcq",
+        "q": "What's the biggest country in the world?",
+        "options": [
+          "Russia",
+          "the USA",
+          "the UK"
+        ],
+        "answer": "Russia"
+      },
+      {
+        "type": "mcq",
+        "q": "Which is higher?",
+        "options": [
+          "a mountain",
+          "a waterfall"
+        ],
+        "answer": "a mountain"
+      }
+    ]
+  },
+  "reading": {
+    "title": "Amazing places",
+    "kind": "factfile",
+    "text": [
+      {
+        "en": "Our world has got lots of amazing places.",
+        "tr": "Dünyamızda pek çok harika yer var."
+      },
+      {
+        "en": "Mount Everest is the highest mountain in the world.",
+        "tr": "Everest Dağı dünyanın en yüksek dağıdır."
+      },
+      {
+        "en": "It is higher than all the buildings in the world.",
+        "tr": "Dünyadaki bütün binalardan daha yüksektir."
+      },
+      {
+        "en": "The Pacific is the biggest ocean in the world.",
+        "tr": "Pasifik dünyanın en büyük okyanusudur."
+      },
+      {
+        "en": "It is bigger and deeper than the Atlantic Ocean.",
+        "tr": "Atlas Okyanusu'ndan daha büyük ve daha derindir."
+      },
+      {
+        "en": "Lake Baikal is in Russia.",
+        "tr": "Baykal Gölü Rusya'dadır."
+      },
+      {
+        "en": "It is the deepest lake in the world.",
+        "tr": "Dünyanın en derin gölüdür."
+      },
+      {
+        "en": "The Nile is a very long river in Africa.",
+        "tr": "Nil, Afrika'da çok uzun bir nehirdir."
+      },
+      {
+        "en": "Many people say it is the longest river in the world.",
+        "tr": "Pek çok insan onun dünyanın en uzun nehri olduğunu söyler."
+      },
+      {
+        "en": "In Istanbul, there are bridges over the sea.",
+        "tr": "İstanbul'da denizin üzerinde köprüler var."
+      },
+      {
+        "en": "They are long, and you can see old buildings from them.",
+        "tr": "Uzundurlar ve üzerlerinden eski binaları görebilirsin."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What's the highest mountain in the world?",
+        "options": [
+          "Mount Everest",
+          "Lake Baikal",
+          "the Pacific"
+        ],
+        "answer": "Mount Everest"
+      },
+      {
+        "type": "tf",
+        "q": "The Atlantic is bigger than the Pacific.",
+        "answer": false
+      },
+      {
+        "type": "tf",
+        "q": "Lake Baikal is in Russia.",
+        "answer": true
+      },
+      {
+        "type": "complete",
+        "q": "Lake Baikal is the ___ lake in the world.",
+        "options": [
+          "deepest",
+          "longest",
+          "highest"
+        ],
+        "answer": "deepest"
+      },
+      {
+        "type": "mcq",
+        "q": "Where is the Nile?",
+        "options": [
+          "in Africa",
+          "in Russia",
+          "in Istanbul"
+        ],
+        "answer": "in Africa"
+      },
+      {
+        "type": "complete",
+        "q": "In Istanbul, there are ___ over the sea.",
+        "options": [
+          "bridges",
+          "mountains",
+          "lakes"
+        ],
+        "answer": "bridges"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Put the adverb of frequency before the verb.",
+      "promptTr": "Sıklık zarfını fiilden önce yaz.",
+      "frame": "I ___ (always / sometimes / never) ___.",
+      "model": "I always walk to school."
+    },
+    {
+      "prompt": "Write three sentences about things you do.",
+      "promptTr": "Yaptığın şeyler hakkında üç cümle yaz.",
+      "frame": "I always ___. I sometimes ___. I never ___.",
+      "model": "I always eat breakfast. I sometimes go to the park. I never play football in the house."
+    },
+    {
+      "prompt": "Write about the biggest and highest places in your country.",
+      "promptTr": "Ülkendeki en büyük ve en yüksek yerler hakkında yaz.",
+      "frame": "The biggest lake in ___ is ___. The highest mountain is ___.",
+      "model": "The biggest lake in Turkey is Lake Van. The highest mountain is Mount Ararat."
+    }
+  ],
+  "extras": [
+    {
+      "kind": "review",
+      "title": "Review 3",
+      "pages": [
+        70,
+        71
+      ],
+      "phrases": [
+        {
+          "en": "She always goes swimming at the swimming pool.",
+          "tr": "O her zaman yüzme havuzunda yüzer."
+        },
+        {
+          "en": "There is some pasta and there is an onion.",
+          "tr": "Biraz makarna ve bir soğan var."
+        },
+        {
+          "en": "The monkey is bigger than the mouse.",
+          "tr": "Maymun fareden daha büyüktür."
+        },
+        {
+          "en": "The cheetah is the fastest animal.",
+          "tr": "Çita en hızlı hayvandır."
+        }
+      ]
+    },
+    {
+      "kind": "reading",
+      "title": "Extensive reading: Food (Stone Soup; National dishes)",
+      "pages": [
+        72,
+        73
+      ],
+      "phrases": [
+        {
+          "en": "Let's share our food.",
+          "tr": "Yemeğimizi paylaşalım."
+        },
+        {
+          "en": "It's very tasty!",
+          "tr": "Çok lezzetli!"
+        },
+        {
+          "en": "What's your national dish?",
+          "tr": "Ülkenin milli yemeği ne?"
+        }
+      ]
+    }
+  ],
+  "notes": "Pages 64-69 (PDF 65-70). Lesson 1 word 'big' and Lesson 5 word 'old' are listed as unit words in the book although known from earlier levels. Writing focus on p.69 is placement of adverbs of frequency (always / sometimes / never). Review 3 (pp.70-71) and Extensive reading 'Food' (pp.72-73: Stone Soup, national dishes such as sarma) follow this unit; their extras phrases are short original model sentences, not book text, except review model structures. Lake Van / Mount Ararat in the writing model are extra local facts."
+}

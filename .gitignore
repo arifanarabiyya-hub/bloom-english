@@ -1,0 +1,5 @@
+tools/node_modules/
+tools/tts_jobs.json
+__pycache__/
+*.pdf
+www/dev-helpers.js

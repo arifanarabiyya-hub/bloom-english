@@ -1,0 +1,813 @@
+{
+  "id": "b2-u12",
+  "book": "b2",
+  "unit": 12,
+  "title": "You're sleeping!",
+  "titleTr": "Uyuyorsun!",
+  "topic": "Celebrations; Getting ready",
+  "topicTr": "Kutlamalar; Hazırlanmak",
+  "pages": [
+    96,
+    103
+  ],
+  "pdfPages": [
+    97,
+    104
+  ],
+  "objectives": [
+    {
+      "en": "I can name things at a wedding or party.",
+      "tr": "Düğünde ya da partide olan şeylerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can say what I'm doing now.",
+      "tr": "Şu anda ne yaptığımı söyleyebilirim."
+    },
+    {
+      "en": "I can ask and say what people are doing.",
+      "tr": "İnsanların ne yaptığını sorup söyleyebilirim."
+    },
+    {
+      "en": "I can read words with a magic e (u_e).",
+      "tr": "Sihirli e'li (u_e) kelimeleri okuyabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "wedding",
+      "tr": "düğün",
+      "emoji": "💒",
+      "ex": "We're going to a wedding.",
+      "exTr": "Bir düğüne gidiyoruz.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "guests",
+      "tr": "misafirler, davetliler",
+      "emoji": "👥",
+      "ex": "The guests are dancing.",
+      "exTr": "Misafirler dans ediyor.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "cake",
+      "tr": "pasta",
+      "emoji": "🎂",
+      "ex": "The cake is big and white.",
+      "exTr": "Pasta büyük ve beyaz.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "bride",
+      "tr": "gelin",
+      "emoji": "👰",
+      "ex": "The bride is wearing a white dress.",
+      "exTr": "Gelin beyaz bir elbise giyiyor.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "band",
+      "tr": "müzik grubu",
+      "emoji": "🎸",
+      "ex": "The band is playing music.",
+      "exTr": "Müzik grubu müzik çalıyor.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "invitation",
+      "tr": "davetiye",
+      "emoji": "💌",
+      "ex": "This is an invitation to my party.",
+      "exTr": "Bu, partime bir davetiye.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "make a cake",
+      "tr": "pasta yapmak",
+      "emoji": "🧁",
+      "ex": "Mom and I make a cake.",
+      "exTr": "Annemle pasta yaparız.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "wash the car",
+      "tr": "arabayı yıkamak",
+      "emoji": "🚗",
+      "ex": "Dad is washing the car.",
+      "exTr": "Babam arabayı yıkıyor.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "brush my hair",
+      "tr": "saçımı taramak",
+      "emoji": "💇",
+      "ex": "I brush my hair in the morning.",
+      "exTr": "Sabahleyin saçımı tararım.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "take photos",
+      "tr": "fotoğraf çekmek",
+      "emoji": "📷",
+      "ex": "My sister is taking photos.",
+      "exTr": "Kız kardeşim fotoğraf çekiyor.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "choose a dress",
+      "tr": "elbise seçmek",
+      "emoji": "👗",
+      "ex": "She's choosing a dress for the party.",
+      "exTr": "Parti için bir elbise seçiyor.",
+      "lesson": 3,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "What are you doing?",
+      "tr": "Ne yapıyorsun?"
+    },
+    {
+      "en": "I'm dancing with Dad.",
+      "tr": "Babamla dans ediyorum."
+    },
+    {
+      "en": "We're watching our wedding.",
+      "tr": "Düğünümüzü izliyoruz."
+    },
+    {
+      "en": "What's he doing?",
+      "tr": "O ne yapıyor?"
+    },
+    {
+      "en": "He's eating the cake.",
+      "tr": "Pastayı yiyor."
+    },
+    {
+      "en": "What are they doing?",
+      "tr": "Onlar ne yapıyor?"
+    },
+    {
+      "en": "They're talking.",
+      "tr": "Konuşuyorlar."
+    },
+    {
+      "en": "What's he doing? He's dancing.",
+      "tr": "O ne yapıyor? Dans ediyor."
+    },
+    {
+      "en": "We're getting ready for the party.",
+      "tr": "Partiye hazırlanıyoruz."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b2-u12-g1",
+      "title": "What are you/they doing? I'm / We're / They're ...ing",
+      "explainTr": "Şu anda yapılan işi söylerken 'am / are' ve fiil + -ing kullanırız: 'I'm dancing.' 'They're talking.'",
+      "explainAr": "للحديث عن شيء يحدث الآن نستعمل am / are مع الفعل + ing مثل I'm dancing و They're talking.",
+      "rule": "What are you doing? → I'm / We're ...ing · What are they doing? → They're ...ing",
+      "examples": [
+        {
+          "en": "What are you doing?",
+          "tr": "Ne yapıyorsun?",
+          "hl": [
+            [
+              "What",
+              "q"
+            ],
+            [
+              "are",
+              "be"
+            ],
+            [
+              "you",
+              "pron"
+            ],
+            [
+              "doing",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "I'm dancing with Dad.",
+          "tr": "Babamla dans ediyorum.",
+          "hl": [
+            [
+              "I'm",
+              "pron"
+            ],
+            [
+              "dancing",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "We're watching TV.",
+          "tr": "Televizyon izliyoruz.",
+          "hl": [
+            [
+              "We're",
+              "pron"
+            ],
+            [
+              "watching",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "What are they doing? They're talking.",
+          "tr": "Onlar ne yapıyor? Konuşuyorlar.",
+          "hl": [
+            [
+              "What",
+              "q"
+            ],
+            [
+              "are",
+              "be"
+            ],
+            [
+              "They're",
+              "pron"
+            ],
+            [
+              "talking",
+              "verb"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "What ___ you doing?",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": "are",
+          "tr": "Ne yapıyorsun?"
+        },
+        {
+          "type": "choose",
+          "q": "I'm ___ a cake.",
+          "options": [
+            "making",
+            "make",
+            "makes"
+          ],
+          "answer": "making",
+          "tr": "Pasta yapıyorum."
+        },
+        {
+          "type": "choose",
+          "q": "What are they doing? ___ singing.",
+          "options": [
+            "They're",
+            "I'm",
+            "He's"
+          ],
+          "answer": "They're",
+          "tr": "Ne yapıyorlar? Şarkı söylüyorlar."
+        },
+        {
+          "type": "choose",
+          "q": "Lily and I are at the party. ___ dancing.",
+          "options": [
+            "We're",
+            "They're",
+            "I'm"
+          ],
+          "answer": "We're",
+          "tr": "Lily ve ben partideyiz. Dans ediyoruz."
+        },
+        {
+          "type": "choose",
+          "q": "The guests are ___ the cake.",
+          "options": [
+            "eating",
+            "eat",
+            "eats"
+          ],
+          "answer": "eating",
+          "tr": "Misafirler pastayı yiyor."
+        },
+        {
+          "type": "choose",
+          "q": "📷 What are you doing? I'm ___ photos.",
+          "options": [
+            "taking",
+            "washing",
+            "brushing"
+          ],
+          "answer": "taking",
+          "tr": "Ne yapıyorsun? Fotoğraf çekiyorum."
+        },
+        {
+          "type": "order",
+          "words": [
+            "What",
+            "are",
+            "they",
+            "doing",
+            "?"
+          ],
+          "answer": "What are they doing?",
+          "tr": "Onlar ne yapıyor?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "We're",
+            "washing",
+            "the",
+            "car",
+            "."
+          ],
+          "answer": "We're washing the car.",
+          "tr": "Arabayı yıkıyoruz."
+        },
+        {
+          "type": "tf",
+          "q": "They're dancing.",
+          "emoji": "💃",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "I'm brushing my hair.",
+          "emoji": "🚗",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "id": "b2-u12-g2",
+      "title": "What's he/she doing? He's/She's ...ing",
+      "explainTr": "Bir kişinin şu anda ne yaptığını sormak için 'What's he/she doing?' deriz. Cevap: 'He's eating.' / 'She's reading.'",
+      "explainAr": "نسأل عما يفعله شخص الآن بـ What's he/she doing? والجواب He's eating أو She's reading.",
+      "rule": "What's he/she doing? → He's/She's + fiil-ing",
+      "examples": [
+        {
+          "en": "What's he doing?",
+          "tr": "O ne yapıyor?",
+          "hl": [
+            [
+              "What's",
+              "q"
+            ],
+            [
+              "he",
+              "pron"
+            ],
+            [
+              "doing",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "He's eating the cake.",
+          "tr": "Pastayı yiyor.",
+          "hl": [
+            [
+              "He's",
+              "pron"
+            ],
+            [
+              "eating",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "What's she doing?",
+          "tr": "O ne yapıyor?",
+          "hl": [
+            [
+              "What's",
+              "q"
+            ],
+            [
+              "she",
+              "pron"
+            ],
+            [
+              "doing",
+              "verb"
+            ]
+          ]
+        },
+        {
+          "en": "She's reading the invitation.",
+          "tr": "Davetiyeyi okuyor.",
+          "hl": [
+            [
+              "She's",
+              "pron"
+            ],
+            [
+              "reading",
+              "verb"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "What's he ___?",
+          "options": [
+            "doing",
+            "do",
+            "does"
+          ],
+          "answer": "doing",
+          "tr": "O ne yapıyor?"
+        },
+        {
+          "type": "choose",
+          "q": "What's Mia doing? ___ brushing her hair.",
+          "options": [
+            "She's",
+            "He's",
+            "They're"
+          ],
+          "answer": "She's",
+          "tr": "Mia ne yapıyor? Saçını tarıyor."
+        },
+        {
+          "type": "choose",
+          "q": "What's Sam doing? He's ___ the car.",
+          "options": [
+            "washing",
+            "wash",
+            "washes"
+          ],
+          "answer": "washing",
+          "tr": "Sam ne yapıyor? Arabayı yıkıyor."
+        },
+        {
+          "type": "choose",
+          "q": "The bride is ___ a white dress.",
+          "options": [
+            "wearing",
+            "eating",
+            "reading"
+          ],
+          "answer": "wearing",
+          "tr": "Gelin beyaz bir elbise giyiyor."
+        },
+        {
+          "type": "choose",
+          "q": "🎸 What's he doing? He's ___ music.",
+          "options": [
+            "playing",
+            "eating",
+            "sleeping"
+          ],
+          "answer": "playing",
+          "tr": "O ne yapıyor? Müzik çalıyor."
+        },
+        {
+          "type": "choose",
+          "q": "___ she doing? She's drinking milk.",
+          "options": [
+            "What's",
+            "Where's",
+            "Who's"
+          ],
+          "answer": "What's",
+          "tr": "O ne yapıyor? Süt içiyor."
+        },
+        {
+          "type": "order",
+          "words": [
+            "She's",
+            "choosing",
+            "a",
+            "dress",
+            "."
+          ],
+          "answer": "She's choosing a dress.",
+          "tr": "Bir elbise seçiyor."
+        },
+        {
+          "type": "order",
+          "words": [
+            "What's",
+            "she",
+            "doing",
+            "?"
+          ],
+          "answer": "What's she doing?",
+          "tr": "O ne yapıyor?"
+        },
+        {
+          "type": "tf",
+          "q": "He's sleeping.",
+          "emoji": "😴",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "q": "She's eating cake.",
+          "emoji": "📷",
+          "answer": false
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "long-vowel",
+    "title": "Long vowels: u + magic e",
+    "titleTr": "Uzun ünlüler: u + sihirli e",
+    "focus": [
+      {
+        "g": "u_e",
+        "name": "long u",
+        "sound": "/uː/ – /juː/",
+        "words": [
+          "June",
+          "flute",
+          "tube",
+          "cube",
+          "cute"
+        ],
+        "tip": "Sondaki e okunmaz ama u'yu uzatır: June = 'cuun', cube = 'kyuub'."
+      }
+    ],
+    "chant": [
+      "In June, in June, I play my flute.",
+      "A blue cube, a cube, so cute!",
+      "Paint in a tube, a tube, a tube!"
+    ],
+    "minimalPairs": [
+      [
+        "cub",
+        "cube"
+      ],
+      [
+        "tub",
+        "tube"
+      ],
+      [
+        "cut",
+        "cute"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "Getting ready for Mia's party",
+    "lines": [
+      {
+        "who": "Lily",
+        "en": "Sam, what are you doing?",
+        "tr": "Sam, ne yapıyorsun?"
+      },
+      {
+        "who": "Sam",
+        "en": "I'm making a cake for Mia's party.",
+        "tr": "Mia'nın partisi için pasta yapıyorum."
+      },
+      {
+        "who": "Lily",
+        "en": "Wow! It's a big cake.",
+        "tr": "Vay! Kocaman bir pasta."
+      },
+      {
+        "who": "Sam",
+        "en": "What are you doing, Lily?",
+        "tr": "Sen ne yapıyorsun, Lily?"
+      },
+      {
+        "who": "Lily",
+        "en": "I'm writing the invitations.",
+        "tr": "Davetiyeleri yazıyorum."
+      },
+      {
+        "who": "Sam",
+        "en": "Where's Mia? What's she doing?",
+        "tr": "Mia nerede? Ne yapıyor?"
+      },
+      {
+        "who": "Lily",
+        "en": "She's in her bedroom. She's choosing a dress.",
+        "tr": "Yatak odasında. Bir elbise seçiyor."
+      },
+      {
+        "who": "Mia",
+        "en": "Look! I'm wearing my pink dress!",
+        "tr": "Bakın! Pembe elbisemi giyiyorum!"
+      },
+      {
+        "who": "Mr. Brown",
+        "en": "Hello, children! Smile, please. I'm taking photos.",
+        "tr": "Merhaba çocuklar! Gülümseyin lütfen. Fotoğraf çekiyorum."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What's Sam doing?",
+        "options": [
+          "He's making a cake.",
+          "He's washing the car.",
+          "He's taking photos."
+        ],
+        "answer": "He's making a cake."
+      },
+      {
+        "type": "mcq",
+        "q": "What's Lily doing?",
+        "options": [
+          "She's writing the invitations.",
+          "She's brushing her hair.",
+          "She's choosing a dress."
+        ],
+        "answer": "She's writing the invitations."
+      },
+      {
+        "type": "who",
+        "q": "Who is taking photos?",
+        "options": [
+          "Mr. Brown",
+          "Sam",
+          "Mia"
+        ],
+        "answer": "Mr. Brown"
+      },
+      {
+        "type": "mcq",
+        "q": "What color is Mia's dress?",
+        "options": [
+          "pink",
+          "white",
+          "blue"
+        ],
+        "answer": "pink"
+      }
+    ]
+  },
+  "reading": {
+    "title": "An email to Grandma",
+    "kind": "email",
+    "text": [
+      {
+        "en": "Dear Grandma,",
+        "tr": "Sevgili Büyükanneciğim,"
+      },
+      {
+        "en": "We're getting ready for Mia's birthday party.",
+        "tr": "Mia'nın doğum günü partisine hazırlanıyoruz."
+      },
+      {
+        "en": "Dad is washing the car.",
+        "tr": "Babam arabayı yıkıyor."
+      },
+      {
+        "en": "Mom and I are making a big chocolate cake.",
+        "tr": "Annem ve ben büyük bir çikolatalı pasta yapıyoruz."
+      },
+      {
+        "en": "Sam is taking photos of the cake.",
+        "tr": "Sam pastanın fotoğraflarını çekiyor."
+      },
+      {
+        "en": "Mia is choosing a dress. She likes the pink dress.",
+        "tr": "Mia bir elbise seçiyor. Pembe elbiseyi seviyor."
+      },
+      {
+        "en": "The guests are coming at three o'clock.",
+        "tr": "Misafirler saat üçte geliyor."
+      },
+      {
+        "en": "Can you come to the party? Love from Lily",
+        "tr": "Partiye gelebilir misin? Sevgiler, Lily"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Who is washing the car?",
+        "options": [
+          "Dad",
+          "Mom",
+          "Sam"
+        ],
+        "answer": "Dad"
+      },
+      {
+        "type": "tf",
+        "q": "Mia likes the pink dress.",
+        "answer": true
+      },
+      {
+        "type": "tf",
+        "q": "Sam is washing the car.",
+        "answer": false
+      },
+      {
+        "type": "complete",
+        "q": "The guests are coming at ___ o'clock.",
+        "options": [
+          "three",
+          "two",
+          "four"
+        ],
+        "answer": "three"
+      },
+      {
+        "type": "mcq",
+        "q": "What cake are Mom and Lily making?",
+        "options": [
+          "a chocolate cake",
+          "a banana cake",
+          "a little cake"
+        ],
+        "answer": "a chocolate cake"
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write what you are doing now.",
+      "promptTr": "Şu anda ne yaptığını yaz.",
+      "frame": "I'm ___ing ___.",
+      "model": "I'm reading a book."
+    },
+    {
+      "prompt": "Write about people at a party.",
+      "promptTr": "Bir partideki insanları anlat.",
+      "frame": "My mom is ___ing. My friends are ___ing.",
+      "model": "My mom is taking photos. My friends are dancing."
+    },
+    {
+      "prompt": "Write a party invitation.",
+      "promptTr": "Bir parti davetiyesi yaz.",
+      "frame": "Please come to my party! It's on ___ at ___ o'clock.",
+      "model": "Please come to my party! It's on Saturday at three o'clock."
+    }
+  ],
+  "extras": [
+    {
+      "kind": "review",
+      "title": "Review 4 (Units 10-12)",
+      "pages": [
+        102,
+        103
+      ],
+      "phrases": [
+        {
+          "en": "Is he dancing? Yes, he is.",
+          "tr": "Dans ediyor mu? Evet, ediyor."
+        },
+        {
+          "en": "Are they singing? No, they aren't.",
+          "tr": "Şarkı söylüyorlar mı? Hayır, söylemiyorlar."
+        },
+        {
+          "en": "Are you eating? Yes, I am.",
+          "tr": "Yemek yiyor musun? Evet, yiyorum."
+        },
+        {
+          "en": "Are you free on Friday?",
+          "tr": "Cuma günü boş musun?"
+        },
+        {
+          "en": "No, sorry. I'm not free.",
+          "tr": "Hayır, üzgünüm. Boş değilim."
+        },
+        {
+          "en": "How about on Saturday?",
+          "tr": "Cumartesiye ne dersin?"
+        },
+        {
+          "en": "Great! I'll ask my grandma.",
+          "tr": "Harika! Büyükanneme soracağım."
+        },
+        {
+          "en": "It's seven forty-five. It's cold.",
+          "tr": "Saat sekize çeyrek var. Hava soğuk."
+        }
+      ]
+    }
+  ],
+  "notes": "Book pages 96-101 = Unit 12; 102-103 = Review 4 (covers Units 10-12: weather, times with fifteen/thirty/forty-five, present progressive incl. yes/no questions, a_e i_e o_e u_e). The Lesson 6 speaking box also uses eating, dancing, taking photos, drinking, talking (already known verbs)."
+}

@@ -1,0 +1,604 @@
+{
+  "id": "b1-u05",
+  "book": "b1",
+  "unit": 5,
+  "title": "Where's the ball?",
+  "titleTr": "Top nerede?",
+  "topic": "The park",
+  "topicTr": "Park",
+  "pages": [
+    36,
+    41
+  ],
+  "pdfPages": [
+    37,
+    42
+  ],
+  "objectives": [
+    {
+      "en": "I can name things in the park.",
+      "tr": "Parktaki şeylerin adlarını söyleyebilirim."
+    },
+    {
+      "en": "I can ask 'Where's the ball?'",
+      "tr": "'Where's the ball?' (Top nerede?) diye sorabilirim."
+    },
+    {
+      "en": "I can say in, on and under.",
+      "tr": "in (içinde), on (üstünde) ve under (altında) diyebilirim."
+    },
+    {
+      "en": "I can say the sounds q, r, s, t, u.",
+      "tr": "q, r, s, t, u seslerini söyleyebilirim."
+    },
+    {
+      "en": "I can start names with a capital letter.",
+      "tr": "İsimlere büyük harfle başlayabilirim."
+    }
+  ],
+  "words": [
+    {
+      "en": "seesaw",
+      "tr": "tahterevalli",
+      "emoji": "",
+      "ex": "It's under the seesaw.",
+      "exTr": "Tahterevallinin altında.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "slide",
+      "tr": "kaydırak",
+      "emoji": "🛝",
+      "ex": "The ball is on the slide.",
+      "exTr": "Top kaydırağın üstünde.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "net",
+      "tr": "file (kale ağı)",
+      "emoji": "🥅",
+      "ex": "It's in the net.",
+      "exTr": "Filenin içinde.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "swing",
+      "tr": "salıncak",
+      "emoji": "",
+      "ex": "The teddy is on the swing.",
+      "exTr": "Oyuncak ayı salıncağın üstünde.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "tree",
+      "tr": "ağaç",
+      "emoji": "🌳",
+      "ex": "The kite is in the tree.",
+      "exTr": "Uçurtma ağaçta.",
+      "lesson": 1,
+      "src": "book"
+    },
+    {
+      "en": "pool",
+      "tr": "havuz",
+      "emoji": "🏊",
+      "ex": "The ball is in the pool.",
+      "exTr": "Top havuzda.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "armbands",
+      "tr": "kolluk",
+      "emoji": "",
+      "ex": "These are my armbands.",
+      "exTr": "Bunlar benim kolluklarım.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "ice cream",
+      "tr": "dondurma",
+      "emoji": "🍦",
+      "ex": "It's a pink ice cream.",
+      "exTr": "Bu pembe bir dondurma.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "frisbee",
+      "tr": "frizbi",
+      "emoji": "🥏",
+      "ex": "The frisbee is under the tree.",
+      "exTr": "Frizbi ağacın altında.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "climbing frame",
+      "tr": "tırmanma oyuncağı",
+      "emoji": "",
+      "ex": "Sam is on the climbing frame.",
+      "exTr": "Sam tırmanma oyuncağının üstünde.",
+      "lesson": 3,
+      "src": "book"
+    },
+    {
+      "en": "park",
+      "tr": "park",
+      "emoji": "🏞️",
+      "ex": "Look! This is a park.",
+      "exTr": "Bak! Burası bir park.",
+      "lesson": 5,
+      "src": "book"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Where's the ball?",
+      "tr": "Top nerede?"
+    },
+    {
+      "en": "It's in the net.",
+      "tr": "Filenin içinde."
+    },
+    {
+      "en": "It's on the slide.",
+      "tr": "Kaydırağın üstünde."
+    },
+    {
+      "en": "It's under the seesaw.",
+      "tr": "Tahterevallinin altında."
+    },
+    {
+      "en": "Is it under the seesaw?",
+      "tr": "Tahterevallinin altında mı?"
+    },
+    {
+      "en": "Good try!",
+      "tr": "Güzel deneme!"
+    },
+    {
+      "en": "Goal!",
+      "tr": "Gol!"
+    },
+    {
+      "en": "Where's the kite?",
+      "tr": "Uçurtma nerede?"
+    },
+    {
+      "en": "Can you see it?",
+      "tr": "Onu görebiliyor musun?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-u05-g1",
+      "title": "Where's the ...? It's in / on / under the ...",
+      "explainTr": "Bir şeyin yerini sormak için 'Where's the ...?' (... nerede?) deriz. in = içinde, on = üstünde, under = altında.",
+      "explainAr": "نسأل عن مكان الشيء بـ Where's the ...? و in = في داخل، on = على، under = تحت.",
+      "rule": "Where's = Where is · in · on · under",
+      "examples": [
+        {
+          "en": "Where's the ball?",
+          "tr": "Top nerede?",
+          "hl": [
+            [
+              "Where's",
+              "q"
+            ]
+          ]
+        },
+        {
+          "en": "It's in the net.",
+          "tr": "Filenin içinde.",
+          "hl": [
+            [
+              "It's",
+              "pron"
+            ],
+            [
+              "in",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "It's on the slide.",
+          "tr": "Kaydırağın üstünde.",
+          "hl": [
+            [
+              "It's",
+              "pron"
+            ],
+            [
+              "on",
+              "key"
+            ]
+          ]
+        },
+        {
+          "en": "It's under the seesaw.",
+          "tr": "Tahterevallinin altında.",
+          "hl": [
+            [
+              "It's",
+              "pron"
+            ],
+            [
+              "under",
+              "key"
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "type": "choose",
+          "q": "___ the ball? It's in the pool.",
+          "options": [
+            "Where's",
+            "What's",
+            "It's"
+          ],
+          "answer": "Where's",
+          "tr": "Top nerede? Havuzda."
+        },
+        {
+          "type": "choose",
+          "q": "Where's the ball? It's ___ the net. (filenin içinde)",
+          "options": [
+            "in",
+            "on",
+            "under"
+          ],
+          "answer": "in"
+        },
+        {
+          "type": "choose",
+          "q": "Where's the teddy? It's ___ the slide. (kaydırağın üstünde)",
+          "options": [
+            "on",
+            "in",
+            "under"
+          ],
+          "answer": "on"
+        },
+        {
+          "type": "choose",
+          "q": "Where's the frisbee? It's ___ the tree. (ağacın altında)",
+          "options": [
+            "under",
+            "on",
+            "in"
+          ],
+          "answer": "under"
+        },
+        {
+          "type": "choose",
+          "q": "Where's the kite? It's ___ the tree. (ağacın içinde, dalların arasında)",
+          "options": [
+            "in",
+            "under",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "type": "choose",
+          "q": "Where's the ice cream? ___ on the swing.",
+          "options": [
+            "It's",
+            "Where's",
+            "Is"
+          ],
+          "answer": "It's",
+          "tr": "Dondurma nerede? Salıncağın üstünde."
+        },
+        {
+          "type": "choose",
+          "q": "Is the ball under the seesaw? No, it ___.",
+          "options": [
+            "isn't",
+            "is",
+            "it's"
+          ],
+          "answer": "isn't",
+          "tr": "Top tahterevallinin altında mı? Hayır, değil."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Where's",
+            "the",
+            "ball",
+            "?"
+          ],
+          "answer": "Where's the ball?",
+          "tr": "Top nerede?"
+        },
+        {
+          "type": "order",
+          "words": [
+            "It's",
+            "under",
+            "the",
+            "swing",
+            "."
+          ],
+          "answer": "It's under the swing.",
+          "tr": "Salıncağın altında."
+        }
+      ]
+    }
+  ],
+  "phonics": {
+    "type": "initial",
+    "title": "Initial sounds: q r s t u",
+    "titleTr": "Baş sesler: q r s t u",
+    "focus": [
+      {
+        "g": "q",
+        "name": "kyoo",
+        "sound": "/kw/",
+        "words": [
+          "queen",
+          "quiz",
+          "quiet"
+        ],
+        "tip": "q hemen hep u ile gelir ve 'ku' gibi başlar, dudaklar yuvarlak: kw (queen = 'kuiin', 'kvin' değil)"
+      },
+      {
+        "g": "r",
+        "name": "ar",
+        "sound": "/r/",
+        "words": [
+          "rabbit",
+          "red",
+          "ruler",
+          "rubber"
+        ],
+        "tip": "Dilin hiçbir yere değmeden yumuşak bir 'r' söyle: r"
+      },
+      {
+        "g": "s",
+        "name": "es",
+        "sound": "/s/",
+        "words": [
+          "sofa",
+          "sister",
+          "six",
+          "socks"
+        ],
+        "tip": "Yılan gibi 'sss' de: s"
+      },
+      {
+        "g": "t",
+        "name": "tee",
+        "sound": "/t/",
+        "words": [
+          "teddy",
+          "tree",
+          "ten",
+          "train"
+        ],
+        "tip": "Dilini üst dişlerinin arkasına vur: t"
+      },
+      {
+        "g": "u",
+        "name": "yoo",
+        "sound": "/ʌ/",
+        "words": [
+          "umbrella",
+          "up",
+          "under",
+          "uncle"
+        ],
+        "tip": "Kısa ve açık bir 'a' gibi söyle: ʌ"
+      }
+    ],
+    "chant": [
+      "A queen on a sofa, q, q, s, s!",
+      "A red rabbit, r, r, r!",
+      "Ten teddies in a tree, t, t, t!",
+      "Up, up, umbrella, u, u, u!"
+    ],
+    "minimalPairs": [
+      [
+        "sock",
+        "rock"
+      ],
+      [
+        "rat",
+        "sat"
+      ]
+    ]
+  },
+  "dialogue": {
+    "title": "Where's my frisbee?",
+    "lines": [
+      {
+        "who": "Sam",
+        "en": "Lily! Where's my frisbee?",
+        "tr": "Lily! Frizbim nerede?"
+      },
+      {
+        "who": "Lily",
+        "en": "Is it under the slide?",
+        "tr": "Kaydırağın altında mı?"
+      },
+      {
+        "who": "Sam",
+        "en": "No, it isn't.",
+        "tr": "Hayır, değil."
+      },
+      {
+        "who": "Lily",
+        "en": "Is it in the pool?",
+        "tr": "Havuzda mı?"
+      },
+      {
+        "who": "Sam",
+        "en": "No, it isn't. Oh no! Where's my frisbee?",
+        "tr": "Hayır, değil. Eyvah! Frizbim nerede?"
+      },
+      {
+        "who": "Mia",
+        "en": "Look, Sam! It's in the tree!",
+        "tr": "Bak Sam! Ağaçta!"
+      },
+      {
+        "who": "Sam",
+        "en": "Thank you, Mia!",
+        "tr": "Teşekkürler, Mia!"
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where's the frisbee?",
+        "options": [
+          "in the tree",
+          "in the pool",
+          "under the slide"
+        ],
+        "answer": "in the tree"
+      },
+      {
+        "type": "who",
+        "q": "Who says 'It's in the tree!'?",
+        "options": [
+          "Mia",
+          "Lily",
+          "Sam"
+        ],
+        "answer": "Mia"
+      },
+      {
+        "type": "mcq",
+        "q": "Is the frisbee in the pool?",
+        "options": [
+          "No, it isn't.",
+          "Yes, it is."
+        ],
+        "answer": "No, it isn't."
+      },
+      {
+        "type": "who",
+        "q": "Who says 'Is it under the slide?'?",
+        "options": [
+          "Lily",
+          "Mia",
+          "Sam"
+        ],
+        "answer": "Lily"
+      }
+    ]
+  },
+  "reading": {
+    "title": "In the park",
+    "kind": "description",
+    "text": [
+      {
+        "en": "Look at the park!",
+        "tr": "Parka bak!"
+      },
+      {
+        "en": "The ball is under the seesaw.",
+        "tr": "Top tahterevallinin altında."
+      },
+      {
+        "en": "The kite is in the tree.",
+        "tr": "Uçurtma ağaçta."
+      },
+      {
+        "en": "The teddy is on the swing.",
+        "tr": "Oyuncak ayı salıncağın üstünde."
+      },
+      {
+        "en": "The ice cream is on the slide! Oh no!",
+        "tr": "Dondurma kaydırağın üstünde! Eyvah!"
+      },
+      {
+        "en": "Where's the frisbee? It's in the pool.",
+        "tr": "Frizbi nerede? Havuzda."
+      }
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where's the ball?",
+        "options": [
+          "under the seesaw",
+          "in the tree",
+          "on the swing"
+        ],
+        "answer": "under the seesaw"
+      },
+      {
+        "type": "complete",
+        "q": "The kite is ___ the tree.",
+        "options": [
+          "in",
+          "under",
+          "on"
+        ],
+        "answer": "in"
+      },
+      {
+        "type": "tf",
+        "q": "The teddy is on the slide.",
+        "answer": false
+      },
+      {
+        "type": "tf",
+        "q": "The frisbee is in the pool.",
+        "answer": true
+      },
+      {
+        "type": "mcq",
+        "q": "What's on the slide?",
+        "options": [
+          "the ice cream",
+          "the teddy",
+          "the ball"
+        ],
+        "answer": "the ice cream"
+      },
+      {
+        "type": "order",
+        "items": [
+          "The ball is under the seesaw.",
+          "The kite is in the tree.",
+          "The teddy is on the swing."
+        ]
+      }
+    ]
+  },
+  "writing": [
+    {
+      "prompt": "Write the name with a capital letter: this is sam.",
+      "promptTr": "İsmi büyük harfle başlatarak yaz: this is sam.",
+      "frame": "This is ___.",
+      "model": "This is Sam."
+    },
+    {
+      "prompt": "Write where the ball is.",
+      "promptTr": "Topun nerede olduğunu yaz.",
+      "frame": "The ball is ___ the ___.",
+      "model": "The ball is under the tree."
+    },
+    {
+      "prompt": "Write about a park.",
+      "promptTr": "Bir parkı anlat.",
+      "frame": "This is a park. The ___ is ___ the ___.",
+      "model": "This is a park. The kite is in the tree."
+    }
+  ],
+  "extras": [],
+  "notes": "Lesson 1 words: seesaw, slide, net, swing, tree. Lesson 3 (song 'At the park!') words: pool, armbands, ice cream, frisbee, climbing frame. Lesson 5 is a puzzle text about children's toys in a park (uses His/Her name is ...). Speaking: Where's the girl? She's under the tree. Writing skill: capital letters at the start of names. All pages readable. Fluency Time 2 follows Unit 6 and is stored in b1_u06.json."
+}
