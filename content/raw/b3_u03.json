@@ -33,7 +33,7 @@
     { "en": "collection", "tr": "koleksiyon", "emoji": "🗂️", "ex": "I've got a shell collection.", "exTr": "Deniz kabuğu koleksiyonum var.", "lesson": 5, "src": "extra" }
   ],
   "sentences": [
-    { "en": "This is your CD.", "tr": "Bu senin CD'n." },
+    { "en": "This is your CD player.", "tr": "Bu senin CD çaların." },
     { "en": "That's our computer.", "tr": "Şu bizim bilgisayarımız." },
     { "en": "That's their CD player.", "tr": "Şu onların CD çaları." },
     { "en": "Can I use your computer?", "tr": "Bilgisayarını kullanabilir miyim?" },

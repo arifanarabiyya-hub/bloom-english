@@ -1,6 +1,6 @@
 """Render all audio clips with Kokoro TTS (Apache-2.0, runs locally, no API key).
 usage: python tts.py <model_dir> <shard> <shards>"""
-import json, os, sys, time
+import json, os, re, sys, time
 import numpy as np, lameenc
 from kokoro_onnx import Kokoro
 
@@ -15,6 +15,9 @@ for j in all_jobs:
     if key not in seen: seen.add(key); uniq.append(j)
 jobs = uniq[shard::shards]
 k = Kokoro(os.path.join(model_dir, 'kokoro-v1.0.onnx'), os.path.join(model_dir, 'voices-v1.0.bin'))
+
+# blended voices (a distinct, clear voice for a second girl character)
+MIX = {'mix_lily_isabella': 0.6 * k.get_voice_style('bf_lily') + 0.4 * k.get_voice_style('bf_isabella')}
 
 def trim(a, sr, thr=0.008):
     idx = np.where(np.abs(a) > thr)[0]
@@ -34,8 +37,17 @@ for j in jobs:
     os.makedirs(os.path.dirname(out), exist_ok=True)
     words = len(j['say'].split())
     speed = 0.85 if words <= 2 else 0.92
+    say = j['say'].strip(); lang = j['lang']
+    if lang == 'en-gb' and re.search(r'\b(CD|DVD|PE)\b', say):
+        # the British letter rules misread these abbreviations ("CD" -> "say day"); the US rules spell them correctly
+        lang = 'en-us'
+        say = {'DVD player': 'D V D player', 'PE kit': 'P E kit'}.get(say, say)
+    elif say.endswith('.') and not say.endswith('...'):
+        # a final '...' instead of '.' stops some voices adding a short vowel after the last consonant ("fish" -> "fishy")
+        say = say[:-1] + '...'
+    voice = MIX.get(j['voice'], j['voice'])
     try:
-        a, sr = k.create(j['say'], voice=j['voice'], speed=speed, lang=j['lang'])
+        a, sr = k.create(say, voice=voice, speed=speed, lang=lang)
         a = trim(a, sr)
         pad = np.zeros(int(0.05 * sr), dtype=a.dtype)
         with open(out + '.tmp', 'wb') as fh: fh.write(mp3(np.concatenate([pad, a, pad]), sr))

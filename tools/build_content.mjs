@@ -18,8 +18,9 @@ const LEVELS = [
 ];
 // Voices (Kokoro TTS, Apache-2.0). British voices for British books, American for the American book.
 const VOICES = {
-  'en-gb': { narrator: 'bf_emma', Lily: 'bf_emma', Mia: 'bf_isabella', Sam: 'bm_george', 'Mr Brown': 'bm_fable', female: 'bf_isabella', male: 'bm_george' },
-  'en-us': { narrator: 'af_heart', Lily: 'af_bella', Mia: 'af_kore', Sam: 'am_puck', 'Mr. Brown': 'am_michael', 'Mr Brown': 'am_michael', female: 'af_sarah', male: 'am_michael' },
+  // Voices chosen by a Whisper round-trip test (14 test sentences each): the clearest voices for each accent.
+  'en-gb': { narrator: 'bm_fable', Lily: 'bf_lily', Mia: 'mix_lily_isabella', Sam: 'bm_lewis', 'Mr Brown': 'bm_fable', female: 'bf_lily', male: 'bm_lewis' },
+  'en-us': { narrator: 'af_heart', Lily: 'af_bella', Mia: 'af_nicole', Sam: 'am_eric', 'Mr. Brown': 'am_michael', 'Mr Brown': 'am_michael', female: 'af_nicole', male: 'am_eric' },
 };
 const FEMALE = /^(Mrs|Ms|Miss|Grandma|Mum|Mom|Aunt|Lily|Mia|Rosy|Holly|Anna|Emma|Zoe|Amy|Kate|Lucy|Sara|Ayşe|Elif|Zeynep|Jenny|Lisa)\b/i;
 
